@@ -1008,19 +1008,19 @@
    "base_rate": 1334.9,
    "dir": "up",
    "today_band": [
-    1332,
-    1341
+    1333,
+    1340
    ],
    "week_band": [
-    1329,
-    1349
+    1330,
+    1347
    ],
    "actual": null,
    "hit": null,
    "dir_hit": null
   }
  ],
- "updated": "2026-11-28 00:46",
+ "updated": "2026-11-30 12:13",
  "summary": {
   "scored": 59,
   "hit": 32,
