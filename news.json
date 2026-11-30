@@ -1,98 +1,17 @@
 {
- "updated": "2026-11-30 12:13",
+ "updated": "2026-11-30 13:56",
  "summary": {
-  "up": 6,
-  "down": 4,
+  "up": 0,
+  "down": 0,
   "neutral": 0
  },
  "outlook": {
-  "dir": "up",
+  "dir": "neutral",
   "lines": [
-   "상승요인 우세 (상승 6 vs 하락 4).",
-   "원화 약세·달러 강세 압력 → 조달비용 상승 방향.",
-   "환율 오름세 대비, 필요분 조기 확보 검토."
+   "상승·하락 요인 혼재 (상승 0 vs 하락 0).",
+   "뚜렷한 방향성 없이 등락 반복 가능성.",
+   "평소 페이스 유지하며 지표 발표 주시."
   ]
  },
- "items": [
-  {
-   "title": "한은 기준금리 인상에 시중은행 예·적금 금리 줄인상",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tcWR5ekxPNnlFaUd4bFZ6NWF3SnlDNzljOWpFM0lVdUVyQUZqVGRpSWNWZ1ZiQmlJLUtUTXk2dWVHWE90YVdlNkZ2bVZyRW11YmoxcXlfUHJtdnkycXRyODNFcGY?oc=5",
-   "source": "서울경제TV",
-   "time": "11/30 09:08",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "기준금리 인상에 은행권 예금금리 ‘들썩’…국민·우리은행 줄인상",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5qOTVfV0h3TENWbDh0ZmFtd0Y1Sm5BeTBKYl9DZ0dPTnM5YjYxSGVhMnlKQlk0elNsLXlqZXZHM1AxRVBQZHJUbnVmWUJDaHB0UkFMMXgwRQ?oc=5",
-   "source": "헤럴드경제",
-   "time": "11/30 08:47",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "“고용 탄탄, 물가는 여전”…연준, 12월 기준금리 인상 무게｜Global Money Club",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lQ1JNWUdNMm95WnhOc1otZUdSVHdfdDlNSTlHXy0ySWo5Rm1KVEJHQjgzUTVjNHhFb0JuUVM5eXoyQjB0Q3VkY19la2NBYkZfYVhhNy16OWp5QVk?oc=5",
-   "source": "중앙일보",
-   "time": "11/30 08:15",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "SG \"연준 금리 인상 종료되는 내년 3월전까지 증시 상승 어려워\"",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aMlFfUVhGUEd1VjV1RjE0NDZMdTdRVHQwMndGbVFKNmVRVFM3UXBpOEw0aHVPeGcxb0RQOUJQSUJUUTA4akhoY0JMQW8zWVlON2lsTzlNbXlWVkhrdmZ6TjhIWXdtX29wbk42bWo1dng?oc=5",
-   "source": "연합인포맥스",
-   "time": "11/30 07:42",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "“12월 코스피 탈탈 털릴 수도?”…젠슨 황 청문회·연준 금리 인상 주목 [잇슈 머니]",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1kbUJmU2VpNnh4WmM3dDJHaU9IOF8waXp2MnhFZWdKQ2tibFQ3bW0zdlFFSl9Wb01hZ3pZcXcycWhkS2tQTWVuR2M2MVRja2FmVnZWVnpNT1QzT2s?oc=5",
-   "source": "KBS 뉴스",
-   "time": "11/30 06:53",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "고용지표, 연준 매파 기조 누그러질까…AI 투자심리 가 젠슨 황 의회 증언[이번주 美 증시는] - 머니투데이",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkQkdmNkRLdmVrTUdRMXhHQXI1Q0Y3OGE4ZmpxTmd5c21OZ0hrMndzOFVKQzBGbXFJbE9ybHBxay00bnpGUlo2UFNRX3A3VFAzeVhGV2xDMlZFS2lOUU1hZzM5SHlaRUhH0gFuQVVfeXFMUF8tZ05NT1ZUc3ZqNl9WRGlpVkg3aVphaWV6bUpXdEMwSzhvRzRvcExqWTdiTkxlNHREeWYxSXBxNzAwUDR3VnJQUS1LYTRISVY5TkJ4YXdkZWo1b1RLV09jNFV6OWg1OGEtandqYlE?oc=5",
-   "source": "머니투데이",
-   "time": "11/30 05:35",
-   "dir": "up",
-   "strength": 2
-  },
-  {
-   "title": "원달러-원엔 환율 하락세",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE90ZE1xSzY3ZHdzcmk3OFpmRXpJN2FkcThodzN3bndRR2lCalFTMGRwUGdOVnA0NUxuUk0wa3RReHROcHZwODRXR19raEQwVXJMa0tMY1ZlaFJ1cV80VnA5UA?oc=5",
-   "source": "뉴시스",
-   "time": "11/29 15:30",
-   "dir": "down",
-   "strength": 1
-  },
-  {
-   "title": "원·엔 환율 하락세…100엔당 830원",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE12ekdSU3ZMYTM1ZGw1NEg2RXdVTkxFSU9sYTBzUUt6NzgzV2tlUGNueEVDSnRfZVhMSnNPd0JCTlIyTUdxTzhDTWFvRQ?oc=5",
-   "source": "뉴스1",
-   "time": "11/29 14:48",
-   "dir": "down",
-   "strength": 1
-  },
-  {
-   "title": "역대 최대 15.8조 외국인 배당에도 환율 하락…연말 23조 고비 넘을까 [세모금]",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE84dE1nYUluZTJfV1pGNGo2N0J3YmZjMVQ2TXhacDYtemsyMDNxTVZrcGR6YWxTeWxya3FXVkxWb1VBNXFZRHFXS0c4SWx3ZUctbUFyWEF3?oc=5",
-   "source": "헤럴드경제",
-   "time": "11/28 09:00",
-   "dir": "down",
-   "strength": 1
-  },
-  {
-   "title": "中 인민은행, 금안보고서 발표…\"유동성 충분히 공급·환율 안정\"",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLbS15TUZLNGRETkZLcVVEZTlMRzlPaXZJd3RqYndCanJwenlVTjktQ1JMMDJRRlB3X0pHcVpIeXRxRmtjWjlKa29rY0RLMVVFZW0zcG9ucjl2UF9fWUlQWXFKYldLWkgtZUVnMW90VlU?oc=5",
-   "source": "연합인포맥스",
-   "time": "11/28 00:49",
-   "dir": "down",
-   "strength": 1
-  }
- ]
+ "items": []
 }
