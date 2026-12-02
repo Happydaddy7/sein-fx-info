@@ -1,19 +1,59 @@
 {
- "updated": "2026-12-01 21:49",
+ "updated": "2026-12-03 02:18",
  "summary": {
-  "up": 6,
-  "down": 4,
+  "up": 8,
+  "down": 2,
   "neutral": 0
  },
  "outlook": {
   "dir": "up",
   "lines": [
-   "상승요인 우세 (상승 6 vs 하락 4).",
+   "상승요인 우세 (상승 8 vs 하락 2).",
    "원화 약세·달러 강세 압력 → 조달비용 상승 방향.",
    "환율 오름세 대비, 필요분 조기 확보 검토."
   ]
  },
  "items": [
+  {
+   "title": "글로벌 달러 강세에도 원·달러 보합…원·엔 환율 19년 만에 최저 [김혜란의 FX]",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45U05pb01ya1FlcG85OWV1OC1GMDdYX0ZXZldUdjZTN3ExR2tFZGUzQlpwQlg2TEZpOHdnRW9DSUNUOXk5cXl0akFhXzM4QjI5MVHSAVNBVV95cUxQNkY1RXRRd1RQYmFKbmJ2T0VFb3hiVGQ4aExiWlJfdVBTLWZJU0w1V0V6RTNPcmVmWDB1VXQ2OTNkWTFvSEJaQW1hVFFqWGtpak9qMA?oc=5",
+   "source": "서울경제",
+   "time": "12/02 16:11",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "달러 강세에도 원/달러 환율 보합권…원/엔 또 최저치",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1b0xIYlp3YnBfdmFhN2NoeXV4bzR1N0dCOWNHOGJldW1EbjlkR3dfQzhwZ0hPTTRFdWM5MnBmLWd1YlBkUkc5QW1NVXUtQnAweXUxQ3BnTlZWT2PSAWBBVV95cUxQbWx2UVY0QWltbUs3ZFdINTlOQ0NkUV96aENhY3V0WHpkMkZwQzNLUDVkdUVJRHNIWl96RENNZnBGdk5mWHp1RldsYmtxUmsxMDZtOHBhWDJkaWpQdkh3cG8?oc=5",
+   "source": "연합뉴스",
+   "time": "12/02 15:51",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "美 증시 랠리에도 강달러…환율 상승 압력[외환브리핑]",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOM0lIek9DNG5vaGN1bTdaUXIyYUljR2V3LUJBX3hEejk2M2plT3MyLUlyT3hBMU1XZUYzaVJPa1ltV0hpOUNDaHp3SEZFV0swSGg3V25XQThBMEhIMTlnN2tMXzZQVmY5MkFkVlZSc1I3U3lHLXE3N1Znd1ZNZnRYMA?oc=5",
+   "source": "이데일리",
+   "time": "12/02 08:05",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "월가 전문가 \"다음 주 FOMC, 사이클 마지막 금리 인상될 것\"",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3X0dYUG5YNlRuaXdaMVR4YlZ4VHFOZXlENENQcjJSd25ITnJBWUQ2cGVjZ01jWDZFampqaTJ5YlVzZnpuUnBuQ29WMmxEWDNMZ0dMaXhSQmk4b1RtbVNIczFCNk9QdGpHQTVOdm9nVGg?oc=5",
+   "source": "연합인포맥스",
+   "time": "12/02 07:50",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "[재정운용] 연준 12월 금리 인상 전망: HELOC, 모기지, CD 금리는 어떻게 달라지나",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5MDFfYjFVLTVnX1J6dUpzS2ZoQ3puVk02ajJtWVRKTVpxcXNncng3UHZuVFdHYkRyR09kVlJmZUFNRDF2Z015R2kwZThXUEgwT0VHVnp4aVREN3JXeEFoZnNpZC11ODNFY1JsWmxSX2x4c0ZpQXc?oc=5",
+   "source": "미주조선일보",
+   "time": "12/01 17:34",
+   "dir": "up",
+   "strength": 1
+  },
   {
    "title": "월가 전문가 \"내년 원유 공급 과잉 심화…연준 금리 인상 논의 시대착오적\"",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxN1VZR2pXTm9GVVh1YUxYUjQ4TVRzaUVEdUFZX1RTb1NuUHI5TzQ5RzdLTjZMQ19zZUVuX2dOdEVhaEJoVndDSEl5ZHd2Y3BXM29sZlE4ckx5R1hBdGx2RmItN3ZMeW9pN0J4NEdjdDjSAXRBVV95cUxNa2MtQ0trV3Fja0M4QlRDcVV0aExwV2RJbzYyWjI0ckR0MkpsS0pqZFRBU0RXN0dWVnlFdXUzYXQ5bk5COUdlcUJqSWQzTlF4dkNvbVZjbi1JX0Ntd3pGRGtWdkVrck1PZVVvRXdBY0tTakdReQ?oc=5",
@@ -45,46 +85,6 @@
    "time": "12/01 08:51",
    "dir": "up",
    "strength": 2
-  },
-  {
-   "title": "[재정운용] 연준 12월 금리 인상 전망: HELOC, 모기지, CD 금리는 어떻게 달라지나",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5MDFfYjFVLTVnX1J6dUpzS2ZoQ3puVk02ajJtWVRKTVpxcXNncng3UHZuVFdHYkRyR09kVlJmZUFNRDF2Z015R2kwZThXUEgwT0VHVnp4aVREN3JXeEFoZnNpZC11ODNFY1JsWmxSX2x4c0ZpQXc?oc=5",
-   "source": "미주조선일보",
-   "time": "12/01 08:12",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "美 기술주 랠리에 환율 하락 압력…달러 저가매수 변수[외환브리핑]",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPQUF6RGVpTTEwVlRUWlhMcy1ZNzVLR3ZXOE9tNEFfV3hpemYtS09VbUotamRKSGtXWGRLeG9VRTRGd3JZMEZUV0hLczVtQlo1SndSZjRsTWFnM2VVUGNia3BtQWh2aThrS3h0Q3hwaDhBOHdfSFZ6Nkd2cThzSFNVTQ?oc=5",
-   "source": "이데일리",
-   "time": "12/01 08:04",
-   "dir": "down",
-   "strength": 1
-  },
-  {
-   "title": "환율 1320원대로 하락…국내증시 급등·월말 달러 매도",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZUxULWdiTGo3U3RlVDVuRnZrSG9kLVZDWTVFLVJHQzRObmRPb2Y2V1NCN0ZleERVZFBlbnNZU2pVa056dGhrdGstRmM1QmFMVzNScG9LTjBqQlc2TUlaTnIzZ2JFcmhmbHdic1NrUlhCSnhERGxDYzBod1Fhc011Qg?oc=5",
-   "source": "이데일리",
-   "time": "11/30 14:33",
-   "dir": "down",
-   "strength": 1
-  },
-  {
-   "title": "한은 기준금리 인상에 시중은행 예·적금 금리 줄인상",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tcWR5ekxPNnlFaUd4bFZ6NWF3SnlDNzljOWpFM0lVdUVyQUZqVGRpSWNWZ1ZiQmlJLUtUTXk2dWVHWE90YVdlNkZ2bVZyRW11YmoxcXlfUHJtdnkycXRyODNFcGY?oc=5",
-   "source": "서울경제TV",
-   "time": "11/30 09:08",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "“고용 탄탄, 물가는 여전”…연준, 12월 기준금리 인상 무게｜Global Money Club",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lQ1JNWUdNMm95WnhOc1otZUdSVHdfdDlNSTlHXy0ySWo5Rm1KVEJHQjgzUTVjNHhFb0JuUVM5eXoyQjB0Q3VkY19la2NBYkZfYVhhNy16OWp5QVk?oc=5",
-   "source": "중앙일보",
-   "time": "11/30 08:15",
-   "dir": "up",
-   "strength": 1
   },
   {
    "title": "고용지표, 연준 매파기조 누그러질까…AI 투심 가를 젠슨황 의회 증언[이번주 美 증시는]",
