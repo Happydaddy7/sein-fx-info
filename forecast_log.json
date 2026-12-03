@@ -1006,21 +1006,21 @@
   {
    "made_on": "2026-12-03",
    "base_rate": 1321.5,
-   "dir": "up",
+   "dir": "neutral",
    "today_band": [
-    1319,
-    1327
+    1317,
+    1326
    ],
    "week_band": [
-    1317,
-    1334
+    1312,
+    1331
    ],
    "actual": null,
    "hit": null,
    "dir_hit": null
   }
  ],
- "updated": "2026-12-04 06:24",
+ "updated": "2026-12-04 07:41",
  "summary": {
   "scored": 59,
   "hit": 30,
