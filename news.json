@@ -1,19 +1,43 @@
 {
- "updated": "2026-12-03 03:59",
+ "updated": "2026-12-04 06:24",
  "summary": {
-  "up": 8,
-  "down": 2,
-  "neutral": 0
+  "up": 6,
+  "down": 3,
+  "neutral": 1
  },
  "outlook": {
   "dir": "up",
   "lines": [
-   "상승요인 우세 (상승 8 vs 하락 2).",
+   "상승요인 우세 (상승 6 vs 하락 3).",
    "원화 약세·달러 강세 압력 → 조달비용 상승 방향.",
    "환율 오름세 대비, 필요분 조기 확보 검토."
   ]
  },
  "items": [
+  {
+   "title": "트럼프 \"워시 연준 의장과 통화…美 경제 강한 만큼 금리 내려야\"",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5JT3AxNUFRbU9od0MtbzY1bC0yMVdSa25aQzlWbEFDWkVNVV9vODdzc0lWWUFGazQ0Y0luWnJNaUktSW1NU1N0LVVDYl9BeEZwd2ZEc25FdE8?oc=5",
+   "source": "뉴스1",
+   "time": "12/04 06:16",
+   "dir": "neutral",
+   "strength": 0
+  },
+  {
+   "title": "달러·원 환율 1321.3원 '26개월만 최저'…수출기업 달러 매도(종합)",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Zb3otaUtFX3V1cFFSb3Q1MVpQMndmcnd2UV9GTnhuRzRILXZSQWdLemJlVzNXRHBwQmc3T1NBOEt5OTJpOHdxQUhIdDhUTnBzemE3Zm1LSHp2VDNGN2NR?oc=5",
+   "source": "뉴스1",
+   "time": "12/03 16:45",
+   "dir": "down",
+   "strength": 1
+  },
+  {
+   "title": "연준이 더 무겁게 보는 변수가 있다 금리 인상 너무 겁먹을 필요 없습니다",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DX2ViOVM4SW9DS2JXSmRZSFI0c2VEeER5T0lFZHRsdzJjNkM3YVh3YWtKX2RJeC05d2U3UzR5d3VneTZjV1FIbnRnd2F2YjVfMWtTcFFJZlhhUjNGa1FoeTdWZk4zTGQ3QWhHYVFPREzSAXRBVV95cUxOU3lIMTNJNHZ5bnRoTzlpRkE5NGRyMkVBWjI4SUJvTXQwaFN6a3J2cVAtTzJyVnNUdTJOWFlFdDdhNUdYcnVYZklFNk5nRkxULUcwcVJBSjMzd25OODNpZWVmdUhZb0pyWXU2NUtXbm9SVGhscQ?oc=5",
+   "source": "연합인포맥스",
+   "time": "12/03 08:50",
+   "dir": "up",
+   "strength": 1
+  },
   {
    "title": "글로벌 달러 강세에도 원·달러 보합…원·엔 환율 19년 만에 최저 [김혜란의 FX]",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45U05pb01ya1FlcG85OWV1OC1GMDdYX0ZXZldUdjZTN3ExR2tFZGUzQlpwQlg2TEZpOHdnRW9DSUNUOXk5cXl0akFhXzM4QjI5MVHSAVNBVV95cUxQNkY1RXRRd1RQYmFKbmJ2T0VFb3hiVGQ4aExiWlJfdVBTLWZJU0w1V0V6RTNPcmVmWDB1VXQ2OTNkWTFvSEJaQW1hVFFqWGtpak9qMA?oc=5",
@@ -55,14 +79,6 @@
    "strength": 1
   },
   {
-   "title": "월가 전문가 \"내년 원유 공급 과잉 심화…연준 금리 인상 논의 시대착오적\"",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxN1VZR2pXTm9GVVh1YUxYUjQ4TVRzaUVEdUFZX1RTb1NuUHI5TzQ5RzdLTjZMQ19zZUVuX2dOdEVhaEJoVndDSEl5ZHd2Y3BXM29sZlE4ckx5R1hBdGx2RmItN3ZMeW9pN0J4NEdjdDjSAXRBVV95cUxNa2MtQ0trV3Fja0M4QlRDcVV0aExwV2RJbzYyWjI0ckR0MkpsS0pqZFRBU0RXN0dWVnlFdXUzYXQ5bk5COUdlcUJqSWQzTlF4dkNvbVZjbi1JX0Ntd3pGRGtWdkVrck1PZVVvRXdBY0tTakdReQ?oc=5",
-   "source": "연합인포맥스",
-   "time": "12/01 11:37",
-   "dir": "up",
-   "strength": 1
-  },
-  {
    "title": "원달러 환율 하락, 증시 상승세로 출발",
    "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4ZC1CLXNDa1hXU3pwU0xnc1liMDloRFQtX2Zrc0lQMjZhVzFtdlc2b19JYkJwQzJacjMwXzYwTno2V0xCZTFReHptYw?oc=5",
    "source": "뉴스1",
@@ -77,22 +93,6 @@
    "time": "12/01 09:44",
    "dir": "down",
    "strength": 1
-  },
-  {
-   "title": "\"연준 매파적이지 않을 것…헤지펀드 매수 복귀, 연말까지 강세장\"",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9UN3VPR1RkZzJvUXZYMGJVNTczWG5DWEpmLXRqRF9kUlZ2aVdCZ19mWGJKRWJReElLMHJRdGVYTk9EdFdPTFJTSW5RTWtMUjRaLUpYLUpRLS1TQnBWRzhrXzZmLThFQ2kx0gFuQVVfeXFMTXRSZnJUUC1NVld6YUNjbFNvRXF0NHd1bVZtRDFzb1VfYVBnWTN2U3Z6WHQ3WG1jSzVoNjlVMWpOMU0taUJxRGZYbE1zMk1nOFdoSGxzM2JGOUFJQjQ2d0pDWDZnOWhwd2dUelNLTnc?oc=5",
-   "source": "머니투데이",
-   "time": "12/01 08:51",
-   "dir": "up",
-   "strength": 2
-  },
-  {
-   "title": "고용지표, 연준 매파기조 누그러질까…AI 투심 가를 젠슨황 의회 증언[이번주 美 증시는]",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBkQkdmNkRLdmVrTUdRMXhHQXI1Q0Y3OGE4ZmpxTmd5c21OZ0hrMndzOFVKQzBGbXFJbE9ybHBxay00bnpGUlo2UFNRX3A3VFAzeVhGV2xDMlZFS2lOUU1hZzM5SHlaRUhH0gFuQVVfeXFMUF8tZ05NT1ZUc3ZqNl9WRGlpVkg3aVphaWV6bUpXdEMwSzhvRzRvcExqWTdiTkxlNHREeWYxSXBxNzAwUDR3VnJQUS1LYTRISVY5TkJ4YXdkZWo1b1RLV09jNFV6OWg1OGEtandqYlE?oc=5",
-   "source": "머니투데이",
-   "time": "11/30 05:35",
-   "dir": "up",
-   "strength": 2
   }
  ]
 }
