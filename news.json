@@ -1,26 +1,66 @@
 {
- "updated": "2026-12-04 07:40",
+ "updated": "2026-12-04 19:57",
  "summary": {
-  "up": 5,
-  "down": 4,
-  "neutral": 1
+  "up": 7,
+  "down": 3,
+  "neutral": 0
  },
  "outlook": {
-  "dir": "neutral",
+  "dir": "up",
   "lines": [
-   "상승·하락 요인 혼재 (상승 5 vs 하락 4).",
-   "뚜렷한 방향성 없이 등락 반복 가능성.",
-   "평소 페이스 유지하며 지표 발표 주시."
+   "상승요인 우세 (상승 7 vs 하락 3).",
+   "원화 약세·달러 강세 압력 → 조달비용 상승 방향.",
+   "환율 오름세 대비, 필요분 조기 확보 검토."
   ]
  },
  "items": [
   {
-   "title": "트럼프 \"연준의장과 통화…'인플레 입스' 말고 금리 내려야\"",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Pa21XMUJOTmpNdUZhV2cweS1kUjNQZWlJLXg1dFpLZDBLVGkzVl9pd21CYVhfRmR5TFNWNEZKd1I5UzNyUjlZMkRZUFZ2Sl9lN0lkbF9PdHdMcTTSAWBBVV95cUxPUzZZa2RHRVhfTkFlbFNxY2VIZk5zNk9JR3RJbTNCZXIyNTRRTkR4RThGbmhtNDE3X3QxSlBJTE1NazNpNHo5LTNUR1AydkctdjNkdkRVN1NHaTIwYTMyYnQ?oc=5",
-   "source": "연합뉴스",
-   "time": "12/04 07:05",
-   "dir": "neutral",
-   "strength": 0
+   "title": "820원대 원·엔 환율 19년만에 '최저'…\"당분간 엔화 약세 불가피\"",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5X1pldE9qNUl0ZUpTUWZZdnk1Y3h6YmVTaVNxTDV4clE0ZmVvYTRLYnk2aF9VWDNaYkVGUlNfZnBpNmxtLUpxdnRXNHgzQ1BneGNOdndOc19aQTZVZC00atIBeEFVX3lxTFBneHk5TjFBZmhNbExQbXhlY3ZwVjBTQWNKZjJhZnpYRGtJZlNwMDY2NnQ4cHRRZGUtTTVRcm5JLWE0Y0E0WWRkRldFZ3g1NVdPc2lMbFg2QnVORGtoYXpPV0RLcTdxYUNzeWVMTUM5ZDlxSC1GR0swSg?oc=5",
+   "source": "뉴시스",
+   "time": "12/04 10:51",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "누버거 CIO \"연준, 12월·1월 금리 인상한 뒤 3월에 또 할 수도\"",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Gb21HdmtCZm9ZTGpPakp4WXNDV1BfcVJ4cmp6ZTl6SVExZmdNZW1jejBRR1l0MXMtYzBjTnRJdzZYaGlPaXNYU25GeWdjQWJuZjFkMm9ELURGaGZXd043bmFmSWY3cXIwOE0yOUZTWXY?oc=5",
+   "source": "연합인포맥스",
+   "time": "12/04 10:38",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "[포토] 원/달러 환율 하락",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43RVhueTFDR21uS2c2Tm5kTERLclk5dmY0ZUIyc2UtaFZBaGxZYnV0Q1hnYks2dS13Ykd3c1VJYU1qMWhRR0dQWDY2TzdYVk9POEFUNmlGSmYteDRGMkdOSQ?oc=5",
+   "source": "아시아경제",
+   "time": "12/04 09:52",
+   "dir": "down",
+   "strength": 1
+  },
+  {
+   "title": "\"12월 FOMC 25bp 인상은 선반영…점도표 매파적 여부 관건\"- IBK",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbEJfZ1dXb2QzdTg2cUVpV3ppTlFDWFI3LVlGMTdnRU0xZk1lVk5rQ2I3QmUwejFDRzlHR2xlT3o0eDJqTUZjXzdfOFlKLUJzcVA2V2FkU3NLcF80b0RCeWttcGpPTUpFdWNtLUF1d05zNXVXWXlSUWtDMzljMTRlVg?oc=5",
+   "source": "이데일리",
+   "time": "12/04 08:10",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "트럼프 \"워시 연준 의장과 통화…금리 인하해야\"",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YQmd6T0Jsd1ZSeVpkd1RlTFp2NXJyRGxzM0FYb3FmTzFKQ2pUc1Jkd2JEMXRhX2NadG9mNVZrOG52eGxNNDVkdFdTalpaS3VDdXE0Sy05aC1hMGZwd05VZNIBeEFVX3lxTE5UUkc1WUg1ei1hak5IRVotOHNFczJzajQ4aVZRckJHT0xZc0lRbFdFcjVBUTNFdEF3aWNNZEFZWGQ5V3NRR190ZmpVOG1rVDNvODJ6NEt5dnR5bmNTMG5DdWpYc2l2RWhYRlA5VExQUUtRRGYzb0dueQ?oc=5",
+   "source": "뉴시스",
+   "time": "12/04 07:58",
+   "dir": "down",
+   "strength": 1
+  },
+  {
+   "title": "[광화문에서/지민구]끝나지 않은 기준금리 인상… 年8%대 시대까지 대비해야",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxTjdKSDE2OExqRVkxZ0VkRTBOX25RU0t1c25PZExJb3N2ZWdtNXpCSXBfUElRWmFfQXNMb240V3EyZDhWTVpBSXFQYW56R29TWDV3RHhNQ1BXdlk5bWIycFhqOHh5Rlk3dThhWkxZMzJmSHBLdEHSAWZBVV95cUxPUGU5MWxubjd6emdFSGlaalNQWTY5RkZaVzI5RWNaNEdsb0NsU04xOFRDQjVYaTZiU0k0OGZKOVNob3hGNHJCaG0zZDY3U1pMUkhWVTNTS2dPZDM3S2pDQzYybDg4WWc?oc=5",
+   "source": "동아일보",
+   "time": "12/03 23:09",
+   "dir": "up",
+   "strength": 1
   },
   {
    "title": "달러·원 환율 1321.3원 '26개월만 최저'…수출기업 달러 매도(종합)",
@@ -47,51 +87,11 @@
    "strength": 1
   },
   {
-   "title": "월가 전문가 \"다음 주 FOMC, 사이클 마지막 금리 인상될 것\"",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3X0dYUG5YNlRuaXdaMVR4YlZ4VHFOZXlENENQcjJSd25ITnJBWUQ2cGVjZ01jWDZFampqaTJ5YlVzZnpuUnBuQ29WMmxEWDNMZ0dMaXhSQmk4b1RtbVNIczFCNk9QdGpHQTVOdm9nVGg?oc=5",
-   "source": "연합인포맥스",
-   "time": "12/02 07:50",
+   "title": "달러 강세에도 원/달러 환율 보합권…원/엔 또 최저치",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1b0xIYlp3YnBfdmFhN2NoeXV4bzR1N0dCOWNHOGJldW1EbjlkR3dfQzhwZ0hPTTRFdWM5MnBmLWd1YlBkUkc5QW1NVXUtQnAweXUxQ3BnTlZWT2PSAWBBVV95cUxQbWx2UVY0QWltbUs3ZFdINTlOQ0NkUV96aENhY3V0WHpkMkZwQzNLUDVkdUVJRHNIWl96RENNZnBGdk5mWHp1RldsYmtxUmsxMDZtOHBhWDJkaWpQdkh3cG8?oc=5",
+   "source": "연합뉴스",
+   "time": "12/02 15:51",
    "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "[재정운용] 연준 12월 금리 인상 전망: HELOC, 모기지, CD 금리는 어떻게 달라지나",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5MDFfYjFVLTVnX1J6dUpzS2ZoQ3puVk02ajJtWVRKTVpxcXNncng3UHZuVFdHYkRyR09kVlJmZUFNRDF2Z015R2kwZThXUEgwT0VHVnp4aVREN3JXeEFoZnNpZC11ODNFY1JsWmxSX2x4c0ZpQXc?oc=5",
-   "source": "미주조선일보",
-   "time": "12/01 17:34",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "월가 전문가 \"내년 원유 공급 과잉 심화…연준 금리 인상 논의 시대착오적\"",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAxN1VZR2pXTm9GVVh1YUxYUjQ4TVRzaUVEdUFZX1RTb1NuUHI5TzQ5RzdLTjZMQ19zZUVuX2dOdEVhaEJoVndDSEl5ZHd2Y3BXM29sZlE4ckx5R1hBdGx2RmItN3ZMeW9pN0J4NEdjdDjSAXRBVV95cUxNa2MtQ0trV3Fja0M4QlRDcVV0aExwV2RJbzYyWjI0ckR0MkpsS0pqZFRBU0RXN0dWVnlFdXUzYXQ5bk5COUdlcUJqSWQzTlF4dkNvbVZjbi1JX0Ntd3pGRGtWdkVrck1PZVVvRXdBY0tTakdReQ?oc=5",
-   "source": "연합인포맥스",
-   "time": "12/01 11:37",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "원달러 환율 하락, 증시 상승세로 출발",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB4ZC1CLXNDa1hXU3pwU0xnc1liMDloRFQtX2Zrc0lQMjZhVzFtdlc2b19JYkJwQzJacjMwXzYwTno2V0xCZTFReHptYw?oc=5",
-   "source": "뉴스1",
-   "time": "12/01 09:49",
-   "dir": "down",
-   "strength": 1
-  },
-  {
-   "title": "달러·원 환율, 1324원선 소폭 하락…위험선호 회복에 하락 압력",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBKZmg0MWp4TnFPTm9KNWlRMHZjbHFQZXZtbVNGblZ5bldsVHkxaUdROEZESjQ3eDRKRXVGdFhDNlVaeEZ5Uk9FaDlIUmVmUWNZUDlqeWVuQVBXTGduTXNpSHEwSzdWMi1sRnNtYjZ6YWl2Zy1SYVHSAWZBVV95cUxPdEUtdEFRaXFJVEgxZDlDVXBJYnRQZ0lPWGtnSVkyVFQ4ZHpXQUdobkQ2SWNjaTdOb0JjcmJLd29KdlBmeU40WmFzWkNKMzQtUnRHQWZoWE55WnAtVGcyR0N0eXF1ZVE?oc=5",
-   "source": "동아일보",
-   "time": "12/01 09:44",
-   "dir": "down",
-   "strength": 1
-  },
-  {
-   "title": "코스피 상승, 원달러 환율 하락세로 출발",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE5Fc19OREtyMkIxMWxiZ3FfZ0tOWDh5THVHTTR1VDVBOGk0dGw2YjlvN2VJQnpVMzBqRk1nTDE2UXpwVk1pczJKVHdOaw?oc=5",
-   "source": "뉴스1",
-   "time": "12/01 09:14",
-   "dir": "down",
    "strength": 1
   }
  ]
