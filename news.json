@@ -1,19 +1,27 @@
 {
- "updated": "2026-12-07 12:08",
+ "updated": "2026-12-07 14:00",
  "summary": {
-  "up": 5,
-  "down": 5,
+  "up": 6,
+  "down": 4,
   "neutral": 0
  },
  "outlook": {
-  "dir": "neutral",
+  "dir": "up",
   "lines": [
-   "상승·하락 요인 혼재 (상승 5 vs 하락 5).",
-   "뚜렷한 방향성 없이 등락 반복 가능성.",
-   "평소 페이스 유지하며 지표 발표 주시."
+   "상승요인 우세 (상승 6 vs 하락 4).",
+   "원화 약세·달러 강세 압력 → 조달비용 상승 방향.",
+   "환율 오름세 대비, 필요분 조기 확보 검토."
   ]
  },
  "items": [
+  {
+   "title": "월가 전문가 \"매파 연준에 시장 변동성 확대…긴축 지속 의문\"",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ybHA5U3RDTEFGNlgxRXlNUlFNeU9qLTQwLTF5V2tkUHQ4TU83U25UMUV6X253Q1JoTG1fSFJfbUg2NGljdi1FVU1wVHFhb3J6eC15cURBZWpMVHhrTWJ1Q0J5LXBqc1dMUW1mUDdNRVk?oc=5",
+   "source": "연합인포맥스",
+   "time": "12/07 12:52",
+   "dir": "up",
+   "strength": 2
+  },
   {
    "title": "월가 전문가 \"연준, 역사적 생산성 향상 간과…12월 금리 인상은 실수\"",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLYXRZNl9hTm1BSEVMRko0M2JpT0ozTVZRVVJOOFZFNzluT25xZlYydlBoYl9iSDZsbmN5RmlMdHFKR3RMdGZ3YzBzTF9ydmh4OWJmX1QwQ3ZDdWFIeDZNendPQ2VwTGI3T1VWQ2FoaU7SAXRBVV95cUxORTZKLXFfb2xPN3hlVHhUMU9BMGtpWVR6Y1EzVTFoSDkzZlZGdllfTldzRnMxYjFVeVB1ajhodWxoYkl4N0lIWEo1NTA4U2ZSMDhwdHRIa25hb2d0STVfTnBjMUJkVlZGR3VldEI2QlU4dlotSA?oc=5",
@@ -83,14 +91,6 @@
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDUXQ4eDJ2bmNwQ2FxaUQwMmNkZmZOcXpteTFYUURpb2x0TENnMktqNVczTnZ2bWFadFJBQUhMbUhKZTRVa2pvSGRvUHdPYk40cjBiQ0ktNEh2TUZhT0E?oc=5",
    "source": "YTN",
    "time": "12/05 14:13",
-   "dir": "down",
-   "strength": 1
-  },
-  {
-   "title": "트럼프, 연준 금리 인하 재차 압박…“성장률 20% 달할 것”",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40Y2Qzb0RxSWYxc01DN2dsVTU3NkRVZzhGOFVhWDdzc241QnROV0o0YzNtdVBHSENIQmNnNkxtVkF5TURUOE90MS14bXRpSzBhNFE2WV9sd05QQ3hXZHM0bVREOXQ?oc=5",
-   "source": "서울경제TV",
-   "time": "12/05 09:40",
    "dir": "down",
    "strength": 1
   }
