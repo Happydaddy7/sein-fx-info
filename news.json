@@ -1,19 +1,75 @@
 {
- "updated": "2026-12-07 14:00",
+ "updated": "2026-12-08 02:47",
  "summary": {
-  "up": 6,
-  "down": 4,
+  "up": 7,
+  "down": 3,
   "neutral": 0
  },
  "outlook": {
   "dir": "up",
   "lines": [
-   "상승요인 우세 (상승 6 vs 하락 4).",
+   "상승요인 우세 (상승 7 vs 하락 3).",
    "원화 약세·달러 강세 압력 → 조달비용 상승 방향.",
    "환율 오름세 대비, 필요분 조기 확보 검토."
   ]
  },
  "items": [
+  {
+   "title": "반도체發 달러 매도에 환율 1314원 마감…2년 2개월만 ‘최저’",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNdEVJNmliZFdWRGNRU2Y0Q0lvSlI1ZF9xVDFrazdjTjZuS3V5NW0td0NVYmhpLUxSUkROSmpQQk95Uk5QQWVnOE5MLXQtVmNKQTAzUy1yTGh2RXJWQTJVeGJCZkJlc0l4bVM4aWZkTEVsY0prWFlwVkp1SG1tU0JlRQ?oc=5",
+   "source": "이데일리",
+   "time": "12/07 17:12",
+   "dir": "down",
+   "strength": 1
+  },
+  {
+   "title": "수출기업 '달러 매도세'…환율 1314.4원 26개월만 최저",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2blp4WFg4U1JnNDRIODU4VmtvQ0xPRkFBcWdtM0NuT1JHci1GRFZWNnFNbFZGMW50cmRTMjdsVXp6WkloS0ZYcU9pYl9CZUFUZzJSWWU3ajBLWGs?oc=5",
+   "source": "뉴스1",
+   "time": "12/07 16:33",
+   "dir": "down",
+   "strength": 1
+  },
+  {
+   "title": "美 연준 오래된 데이터에 집착·금리 인상 시도 지적",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82aHJicGhiSkl4VmVtenpRZTBfRGpxUnFCN1Bkei1BaTBjTGpKZkh6VUZVOTBoanJTaWNVVEp5OXlfNmdYTzlXSGpGRm5ZTVRvUGFfSVhtb29XQQ?oc=5",
+   "source": "파이낸셜뉴스",
+   "time": "12/07 16:33",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "나스닥 9% 빠졌지만…美 경제학자 71% \"연준, 내년 1월도 금리 인상\"",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XQ3JPSDRYaUEtRkQwY3dNenA5cm02X1lHc2k0SFZPc25LRVRGYnFoUVNNdnczVFl4SFdqbW43Si0xQURXZk41QU1yX1U5V2RaTHlBbllpV20zSnpjcFNHdtIBeEFVX3lxTFBKTUZQYW5kLVpqbUNSaEp3dlMtZzBxRWRjcXdPQ3dmOGRMaVc2YVROV1N6ZWtlRUx1QnNUZzdEcjR6cl9Sb285elllZnJsOVR5bHd5NUdJVzFmYVFBclNMaktteHhQR0lVYmo1a1lfOUpTVTlEUVFJdA?oc=5",
+   "source": "뉴시스",
+   "time": "12/07 15:49",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "강달러의 귀환...AI 붐·매파 연준에 올해 10% 상승",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1jOUE4RWVKX2xvQkQ0dExMNkFSSmplWUVDTlpsWWZ0Y0J3YW5XWk5PM0RoQjZ4VHhDd3dNUGE1MmZLTFJ0V3ltd0lNek9LYVhCNkE4cXYxc3FvOXQ5dUE?oc=5",
+   "source": "YTN",
+   "time": "12/07 15:45",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "\"경제학자 84%, 12월 美연준 25bp 금리 인상 예상\"",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPekRHb09oaDB0VzZFVU42Rjlic0Y3Vjl1eGxDS1luNkhJakpKdXRlSmh4U0ZPNzJ0TWFTZXgxM1hKZ3hmeDNMYkdhSHNJel8tZjJjSEFpdW5LN2Z4VmN4QTZwbVRqWS15alF1WU5IRTZTbTdZczlkeEFmY19VV25ZTg?oc=5",
+   "source": "이데일리",
+   "time": "12/07 15:33",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "'더 떨어진다' 달러 하락에 베팅…하루아침에 날벼락 맞았다",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE0ydFRDUU9tS3JnRXRKYXJRY3RJNEdLdVliYnp6Y3dxOFNkaEowYlYxcXkwd3lYSnlxaU9tLWdhbDVkY20xekhJdXpyRDBMcVc3dFdXbG00VEV0QQ?oc=5",
+   "source": "한국경제",
+   "time": "12/07 15:31",
+   "dir": "down",
+   "strength": 1
+  },
   {
    "title": "월가 전문가 \"매파 연준에 시장 변동성 확대…긴축 지속 의문\"",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ybHA5U3RDTEFGNlgxRXlNUlFNeU9qLTQwLTF5V2tkUHQ4TU83U25UMUV6X253Q1JoTG1fSFJfbUg2NGljdi1FVU1wVHFhb3J6eC15cURBZWpMVHhrTWJ1Q0J5LXBqc1dMUW1mUDdNRVk?oc=5",
@@ -21,46 +77,6 @@
    "time": "12/07 12:52",
    "dir": "up",
    "strength": 2
-  },
-  {
-   "title": "월가 전문가 \"연준, 역사적 생산성 향상 간과…12월 금리 인상은 실수\"",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLYXRZNl9hTm1BSEVMRko0M2JpT0ozTVZRVVJOOFZFNzluT25xZlYydlBoYl9iSDZsbmN5RmlMdHFKR3RMdGZ3YzBzTF9ydmh4OWJmX1QwQ3ZDdWFIeDZNendPQ2VwTGI3T1VWQ2FoaU7SAXRBVV95cUxORTZKLXFfb2xPN3hlVHhUMU9BMGtpWVR6Y1EzVTFoSDkzZlZGdllfTldzRnMxYjFVeVB1ajhodWxoYkl4N0lIWEo1NTA4U2ZSMDhwdHRIa25hb2d0STVfTnBjMUJkVlZGR3VldEI2QlU4dlotSA?oc=5",
-   "source": "연합인포맥스",
-   "time": "12/07 11:01",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "달러·원 환율, 1316원대 하락…美 고용 부진에 달러 약세",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIMWl6Zlc3RWxiSnVVSFNNaTMwazROZDRaNzc3RXdHaGdhVjJhbjV1U19GSWVPVHFCX3lSUlBCTmV3TVY1RERzcXl3X2ZQTTByaF9XYVB3ejNGLTQ?oc=5",
-   "source": "뉴스1",
-   "time": "12/07 09:29",
-   "dir": "down",
-   "strength": 1
-  },
-  {
-   "title": "\"코스피 5000 아래선 매수…금리 5% 뒤 연준 규제 완화 봐야\"",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUVRMVTFKUnNoYzA1WFZNbTR0VFcyZ2tzMUF4TDJ4Q01ZNzVFX0Z0ZGxvTkpiS2JTb3ZnZGNGYi1qM1lLdnVFbnk3c3VrOUhmOUxhRU5XYjNqWDFObURUUHRyeXcySGxrNTV6WExhblZtd1UwTjVPNl9naDlwTjJFMg?oc=5",
-   "source": "이데일리",
-   "time": "12/07 07:48",
-   "dir": "down",
-   "strength": 1
-  },
-  {
-   "title": "美 연준 추가 긴축 전망…내년 3월까지 3차례 인상 관측도",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rMVE4LWdNYnRuNnV4RWtnZXZfeTN0LWV3ZGVyTmRfQjJWd1dDQmRXSlR3RmdmZHZjaUpzZ2lJSnRMSkUyTGkteUJIWnJXR1VDdWfSAVNBVV95cUxNTEZPUEtxY3BGRjk1ZUJ5a3N1ZndDZlVncnlaX0UtRnJSYXRJR3hLdXA3MnRSaUdFenJQbm1XYlBwcjdwYkR3T0FjcTE0VHJTTkpiNA?oc=5",
-   "source": "서울경제",
-   "time": "12/07 06:30",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "'지금이라도 달러 사야 되나'…환율 내리자 달러 매수 급증 [주末머니]",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKS0prYUN3S0lEaE02OGhGb0hzWkVpWFV1bVUta25hSUdXR0VyckxqUGdydDV0TXhKM0I4anV5d1FoVk5lQlAxcTBDZ3RGN1lGM3BPZWJKbTNCbm5fS3JlVg?oc=5",
-   "source": "아시아경제",
-   "time": "12/06 18:07",
-   "dir": "up",
-   "strength": 1
   },
   {
    "title": "美 연준, 이번 주 금리 인상 유력…고용 충격에 내년 긴축 경로 안갯속",
@@ -77,22 +93,6 @@
    "time": "12/06 05:37",
    "dir": "up",
    "strength": 2
-  },
-  {
-   "title": "달러 약세에 ＂훌륭하다＂던 트럼프…지금은 사정이 달라졌다, 왜",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1RelhuTmdXSkFhajRxd3hQTHhETUtUN1ZxYzE5OWNvdXNadVRDUVM3OWxSc1hQS0VHWXJxZnZSaHRFekFTaUdXV0h6Nngtc293ODQtOVFCWTZ2WTNRa0R3aGhwUzFjdHpNLTJyZzBkcmlpR2Job2Z3?oc=5",
-   "source": "한국경제TV",
-   "time": "12/06 01:10",
-   "dir": "down",
-   "strength": 1
-  },
-  {
-   "title": "뉴욕 증시 일제히 하락...트럼프 \"연준 금리 인하해야\"",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDUXQ4eDJ2bmNwQ2FxaUQwMmNkZmZOcXpteTFYUURpb2x0TENnMktqNVczTnZ2bWFadFJBQUhMbUhKZTRVa2pvSGRvUHdPYk40cjBiQ0ktNEh2TUZhT0E?oc=5",
-   "source": "YTN",
-   "time": "12/05 14:13",
-   "dir": "down",
-   "strength": 1
   }
  ]
 }
