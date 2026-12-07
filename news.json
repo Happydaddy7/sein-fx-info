@@ -1,97 +1,97 @@
 {
- "updated": "2026-12-04 20:55",
+ "updated": "2026-12-07 12:08",
  "summary": {
-  "up": 7,
-  "down": 3,
+  "up": 5,
+  "down": 5,
   "neutral": 0
  },
  "outlook": {
-  "dir": "up",
+  "dir": "neutral",
   "lines": [
-   "상승요인 우세 (상승 7 vs 하락 3).",
-   "원화 약세·달러 강세 압력 → 조달비용 상승 방향.",
-   "환율 오름세 대비, 필요분 조기 확보 검토."
+   "상승·하락 요인 혼재 (상승 5 vs 하락 5).",
+   "뚜렷한 방향성 없이 등락 반복 가능성.",
+   "평소 페이스 유지하며 지표 발표 주시."
   ]
  },
  "items": [
   {
-   "title": "820원대 원·엔 환율 19년만에 '최저'…\"당분간 엔화 약세 불가피\"",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5X1pldE9qNUl0ZUpTUWZZdnk1Y3h6YmVTaVNxTDV4clE0ZmVvYTRLYnk2aF9VWDNaYkVGUlNfZnBpNmxtLUpxdnRXNHgzQ1BneGNOdndOc19aQTZVZC00atIBeEFVX3lxTFBneHk5TjFBZmhNbExQbXhlY3ZwVjBTQWNKZjJhZnpYRGtJZlNwMDY2NnQ4cHRRZGUtTTVRcm5JLWE0Y0E0WWRkRldFZ3g1NVdPc2lMbFg2QnVORGtoYXpPV0RLcTdxYUNzeWVMTUM5ZDlxSC1GR0swSg?oc=5",
-   "source": "뉴시스",
-   "time": "12/04 10:51",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "누버거 CIO \"연준, 12월·1월 금리 인상한 뒤 3월에 또 할 수도\"",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Gb21HdmtCZm9ZTGpPakp4WXNDV1BfcVJ4cmp6ZTl6SVExZmdNZW1jejBRR1l0MXMtYzBjTnRJdzZYaGlPaXNYU25GeWdjQWJuZjFkMm9ELURGaGZXd043bmFmSWY3cXIwOE0yOUZTWXY?oc=5",
+   "title": "월가 전문가 \"연준, 역사적 생산성 향상 간과…12월 금리 인상은 실수\"",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLYXRZNl9hTm1BSEVMRko0M2JpT0ozTVZRVVJOOFZFNzluT25xZlYydlBoYl9iSDZsbmN5RmlMdHFKR3RMdGZ3YzBzTF9ydmh4OWJmX1QwQ3ZDdWFIeDZNendPQ2VwTGI3T1VWQ2FoaU7SAXRBVV95cUxORTZKLXFfb2xPN3hlVHhUMU9BMGtpWVR6Y1EzVTFoSDkzZlZGdllfTldzRnMxYjFVeVB1ajhodWxoYkl4N0lIWEo1NTA4U2ZSMDhwdHRIa25hb2d0STVfTnBjMUJkVlZGR3VldEI2QlU4dlotSA?oc=5",
    "source": "연합인포맥스",
-   "time": "12/04 10:38",
+   "time": "12/07 11:01",
    "dir": "up",
    "strength": 1
   },
   {
-   "title": "[포토] 원/달러 환율 하락",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE43RVhueTFDR21uS2c2Tm5kTERLclk5dmY0ZUIyc2UtaFZBaGxZYnV0Q1hnYks2dS13Ykd3c1VJYU1qMWhRR0dQWDY2TzdYVk9POEFUNmlGSmYteDRGMkdOSQ?oc=5",
-   "source": "아시아경제",
-   "time": "12/04 09:52",
-   "dir": "down",
-   "strength": 1
-  },
-  {
-   "title": "\"12월 FOMC 25bp 인상은 선반영…점도표 매파적 여부 관건\"- IBK",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQbEJfZ1dXb2QzdTg2cUVpV3ppTlFDWFI3LVlGMTdnRU0xZk1lVk5rQ2I3QmUwejFDRzlHR2xlT3o0eDJqTUZjXzdfOFlKLUJzcVA2V2FkU3NLcF80b0RCeWttcGpPTUpFdWNtLUF1d05zNXVXWXlSUWtDMzljMTRlVg?oc=5",
-   "source": "이데일리",
-   "time": "12/04 08:10",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "트럼프 \"워시 연준 의장과 통화…금리 인하해야\"",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5YQmd6T0Jsd1ZSeVpkd1RlTFp2NXJyRGxzM0FYb3FmTzFKQ2pUc1Jkd2JEMXRhX2NadG9mNVZrOG52eGxNNDVkdFdTalpaS3VDdXE0Sy05aC1hMGZwd05VZNIBeEFVX3lxTE5UUkc1WUg1ei1hak5IRVotOHNFczJzajQ4aVZRckJHT0xZc0lRbFdFcjVBUTNFdEF3aWNNZEFZWGQ5V3NRR190ZmpVOG1rVDNvODJ6NEt5dnR5bmNTMG5DdWpYc2l2RWhYRlA5VExQUUtRRGYzb0dueQ?oc=5",
-   "source": "뉴시스",
-   "time": "12/04 07:58",
-   "dir": "down",
-   "strength": 1
-  },
-  {
-   "title": "[광화문에서/지민구]끝나지 않은 기준금리 인상… 年8%대 시대까지 대비해야",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxTjdKSDE2OExqRVkxZ0VkRTBOX25RU0t1c25PZExJb3N2ZWdtNXpCSXBfUElRWmFfQXNMb240V3EyZDhWTVpBSXFQYW56R29TWDV3RHhNQ1BXdlk5bWIycFhqOHh5Rlk3dThhWkxZMzJmSHBLdEHSAWZBVV95cUxPUGU5MWxubjd6emdFSGlaalNQWTY5RkZaVzI5RWNaNEdsb0NsU04xOFRDQjVYaTZiU0k0OGZKOVNob3hGNHJCaG0zZDY3U1pMUkhWVTNTS2dPZDM3S2pDQzYybDg4WWc?oc=5",
-   "source": "동아일보",
-   "time": "12/03 23:09",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "달러·원 환율 1321.3원 '26개월만 최저'…수출기업 달러 매도(종합)",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Zb3otaUtFX3V1cFFSb3Q1MVpQMndmcnd2UV9GTnhuRzRILXZSQWdLemJlVzNXRHBwQmc3T1NBOEt5OTJpOHdxQUhIdDhUTnBzemE3Zm1LSHp2VDNGN2NR?oc=5",
+   "title": "달러·원 환율, 1316원대 하락…美 고용 부진에 달러 약세",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIMWl6Zlc3RWxiSnVVSFNNaTMwazROZDRaNzc3RXdHaGdhVjJhbjV1U19GSWVPVHFCX3lSUlBCTmV3TVY1RERzcXl3X2ZQTTByaF9XYVB3ejNGLTQ?oc=5",
    "source": "뉴스1",
-   "time": "12/03 16:45",
+   "time": "12/07 09:29",
    "dir": "down",
    "strength": 1
   },
   {
-   "title": "연준이 더 무겁게 보는 변수가 있다 금리 인상 너무 겁먹을 필요 없습니다",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1DX2ViOVM4SW9DS2JXSmRZSFI0c2VEeER5T0lFZHRsdzJjNkM3YVh3YWtKX2RJeC05d2U3UzR5d3VneTZjV1FIbnRnd2F2YjVfMWtTcFFJZlhhUjNGa1FoeTdWZk4zTGQ3QWhHYVFPREzSAXRBVV95cUxOU3lIMTNJNHZ5bnRoTzlpRkE5NGRyMkVBWjI4SUJvTXQwaFN6a3J2cVAtTzJyVnNUdTJOWFlFdDdhNUdYcnVYZklFNk5nRkxULUcwcVJBSjMzd25OODNpZWVmdUhZb0pyWXU2NUtXbm9SVGhscQ?oc=5",
-   "source": "연합인포맥스",
-   "time": "12/03 08:50",
-   "dir": "up",
+   "title": "\"코스피 5000 아래선 매수…금리 5% 뒤 연준 규제 완화 봐야\"",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUVRMVTFKUnNoYzA1WFZNbTR0VFcyZ2tzMUF4TDJ4Q01ZNzVFX0Z0ZGxvTkpiS2JTb3ZnZGNGYi1qM1lLdnVFbnk3c3VrOUhmOUxhRU5XYjNqWDFObURUUHRyeXcySGxrNTV6WExhblZtd1UwTjVPNl9naDlwTjJFMg?oc=5",
+   "source": "이데일리",
+   "time": "12/07 07:48",
+   "dir": "down",
    "strength": 1
   },
   {
-   "title": "글로벌 달러 강세에도 원·달러 보합…원·엔 환율 19년 만에 최저 [김혜란의 FX]",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45U05pb01ya1FlcG85OWV1OC1GMDdYX0ZXZldUdjZTN3ExR2tFZGUzQlpwQlg2TEZpOHdnRW9DSUNUOXk5cXl0akFhXzM4QjI5MVHSAVNBVV95cUxQNkY1RXRRd1RQYmFKbmJ2T0VFb3hiVGQ4aExiWlJfdVBTLWZJU0w1V0V6RTNPcmVmWDB1VXQ2OTNkWTFvSEJaQW1hVFFqWGtpak9qMA?oc=5",
+   "title": "美 연준 추가 긴축 전망…내년 3월까지 3차례 인상 관측도",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5rMVE4LWdNYnRuNnV4RWtnZXZfeTN0LWV3ZGVyTmRfQjJWd1dDQmRXSlR3RmdmZHZjaUpzZ2lJSnRMSkUyTGkteUJIWnJXR1VDdWfSAVNBVV95cUxNTEZPUEtxY3BGRjk1ZUJ5a3N1ZndDZlVncnlaX0UtRnJSYXRJR3hLdXA3MnRSaUdFenJQbm1XYlBwcjdwYkR3T0FjcTE0VHJTTkpiNA?oc=5",
    "source": "서울경제",
-   "time": "12/02 16:11",
+   "time": "12/07 06:30",
    "dir": "up",
    "strength": 1
   },
   {
-   "title": "달러 강세에도 원/달러 환율 보합권…원/엔 또 최저치",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1b0xIYlp3YnBfdmFhN2NoeXV4bzR1N0dCOWNHOGJldW1EbjlkR3dfQzhwZ0hPTTRFdWM5MnBmLWd1YlBkUkc5QW1NVXUtQnAweXUxQ3BnTlZWT2PSAWBBVV95cUxQbWx2UVY0QWltbUs3ZFdINTlOQ0NkUV96aENhY3V0WHpkMkZwQzNLUDVkdUVJRHNIWl96RENNZnBGdk5mWHp1RldsYmtxUmsxMDZtOHBhWDJkaWpQdkh3cG8?oc=5",
-   "source": "연합뉴스",
-   "time": "12/02 15:51",
+   "title": "'지금이라도 달러 사야 되나'…환율 내리자 달러 매수 급증 [주末머니]",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBKS0prYUN3S0lEaE02OGhGb0hzWkVpWFV1bVUta25hSUdXR0VyckxqUGdydDV0TXhKM0I4anV5d1FoVk5lQlAxcTBDZ3RGN1lGM3BPZWJKbTNCbm5fS3JlVg?oc=5",
+   "source": "아시아경제",
+   "time": "12/06 18:07",
    "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "美 연준, 이번 주 금리 인상 유력…고용 충격에 내년 긴축 경로 안갯속",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4waENET1JjcEZLajVjTmRyN1lZc19Qdzd2V3VYVXpMdjZIdVhnay1nWVlLdHF1bU9pcWtTNjZLWWhlVzd5RllqRHBqZkRtdUlmU09zZWhXaDFZRGtTV1hPVmdCeG5EQmc?oc=5",
+   "source": "뉴스1",
+   "time": "12/06 09:49",
+   "dir": "up",
+   "strength": 2
+  },
+  {
+   "title": "미 연준 추가 긴축 전망…내년 3월까지 3차례 금리 인상 관측도",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9oQ3h3Mll6dFhyODhrdjI5UnBUOVRZU3Z5QXJQeXA1RU1XYjM1Y2Z2c2hVVUNzM25ReFdLNzhZeWpLV1ZlSDdxREo5MDd1V2Jqd01YU2hGWUFYLUtwejFsam5ncE4yQQ?oc=5",
+   "source": "KBS 뉴스",
+   "time": "12/06 05:37",
+   "dir": "up",
+   "strength": 2
+  },
+  {
+   "title": "달러 약세에 ＂훌륭하다＂던 트럼프…지금은 사정이 달라졌다, 왜",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1RelhuTmdXSkFhajRxd3hQTHhETUtUN1ZxYzE5OWNvdXNadVRDUVM3OWxSc1hQS0VHWXJxZnZSaHRFekFTaUdXV0h6Nngtc293ODQtOVFCWTZ2WTNRa0R3aGhwUzFjdHpNLTJyZzBkcmlpR2Job2Z3?oc=5",
+   "source": "한국경제TV",
+   "time": "12/06 01:10",
+   "dir": "down",
+   "strength": 1
+  },
+  {
+   "title": "뉴욕 증시 일제히 하락...트럼프 \"연준 금리 인하해야\"",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBDUXQ4eDJ2bmNwQ2FxaUQwMmNkZmZOcXpteTFYUURpb2x0TENnMktqNVczTnZ2bWFadFJBQUhMbUhKZTRVa2pvSGRvUHdPYk40cjBiQ0ktNEh2TUZhT0E?oc=5",
+   "source": "YTN",
+   "time": "12/05 14:13",
+   "dir": "down",
+   "strength": 1
+  },
+  {
+   "title": "트럼프, 연준 금리 인하 재차 압박…“성장률 20% 달할 것”",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE40Y2Qzb0RxSWYxc01DN2dsVTU3NkRVZzhGOFVhWDdzc241QnROV0o0YzNtdVBHSENIQmNnNkxtVkF5TURUOE90MS14bXRpSzBhNFE2WV9sd05QQ3hXZHM0bVREOXQ?oc=5",
+   "source": "서울경제TV",
+   "time": "12/05 09:40",
+   "dir": "down",
    "strength": 1
   }
  ]
