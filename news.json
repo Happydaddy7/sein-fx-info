@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 16:27",
+ "updated": "2026-12-08 17:55",
  "summary": {
   "up": 6,
   "down": 4,
@@ -15,6 +15,14 @@
  },
  "items": [
   {
+   "title": "'킹달러'가 돌아왔다…신흥국 부채 부담 눈덩이",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vMk1Sa0FVXzlKR09SN081VjllQ1F5U2pONlU1aF84LU41cTNYX04zaXZIS2ZJVktsZ3hXNE1ZOUJoZjlWTFJMNkpBM3VZdWNMdWl4bHR3VmdkQQ?oc=5",
+   "source": "한국경제",
+   "time": "12/08 17:40",
+   "dir": "up",
+   "strength": 1
+  },
+  {
    "title": "기업 달러 쌓고 개인은 엔화 저가매수…환율 하락에 외화예금 급증",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9GSW9pdGNjaEN5Snc4Und2WFMwUDBnRU9UWTZVZlc4cHFFWVJkYVpVUUpoMXFCVER0NnNCUXpZcEJDOU5IeG85T2J5U3BYRFhObmJtazNzaU90V0lyaVVJQmg4U1MzYzZJRzNz0gFwQVVfeXFMUEdPVEVjTFVRLU40SU02UkxfeWJETzRaVnpuNG56RjBWc3N4azRHajRZTkIzSXpPdlJVZzA1ZWhXLWpWVjYtNlEtNzlKaFJ2M3g5UnEzYlk3YzhkVHBJMVFZY1dOcWJpR0lRYlhua1diaw?oc=5",
    "source": "머니투데이",
@@ -29,6 +37,14 @@
    "time": "12/08 13:48",
    "dir": "down",
    "strength": 2
+  },
+  {
+   "title": "달러 약세에 환율 2년 2개월 만에 최저",
+   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1iTHhSMWVIdUNuYm95a3Z1Z0RiemctazloWlQzaXpJZkZ6dkFhYnZNMGxPdmZyXy1ZNnM5WGljOEduUEpfQ19lTUxaVQ?oc=5",
+   "source": "뉴스1",
+   "time": "12/08 13:48",
+   "dir": "down",
+   "strength": 1
   },
   {
    "title": "트럼프 \"셧다운 땐 우크라·韓·日에 영향\"…연준 금리 인상 땐 불쾌\"(종합)",
@@ -55,26 +71,10 @@
    "strength": 1
   },
   {
-   "title": "월가 \"연준 금리 인상은 쉬운 선택…진짜 문제는 그다음\" |",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1oZUFTMUVKNTRsVjVSd24ycjdPLUhrNW1iSmhrSEZUdTgwZ1c4LTJMcW1NQnhCc3hmLTBsTHlpQV9UYXlseWpCNGotSm8wNmhmRjNjQk51aUU5SG5lbjFYaFp4aG9lWlF1UnVJZ0ZoTEs3Wmhh?oc=5",
+   "title": "월가 \"연준 금리 인상은 쉬운 선택…진짜 문제는 그다음\"",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9zd2pqU1p3YkZRQ01uN3BOWko1anNmSEFoRnJJWDZVbkNkcmtZTGVJSm1HaHBlRUlqaVY4dTRoR2hfTUpFUkpYMW1JZ0xveF9kY0ZpRUJFVHpOZGhUQ0JBWGUzV29LaURHbzBGbVZ4c0o?oc=5",
    "source": "연합인포맥스",
-   "time": "12/08 09:56",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "달러·원 환율, 1313원으로 하락…美 금리 결정 앞두고 달러 약세",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE05LWxLSnlEbUljVERJVWlMVDBkMGZiczUzRTRoZnVyejR5Yk1zMVJwSHJxSEliM1VPeUpPeXdxWmJSc2txVk9LRXhDOGlVc0MxRjJLZnkxZTZGTTQ?oc=5",
-   "source": "뉴스1",
-   "time": "12/08 09:43",
-   "dir": "down",
-   "strength": 1
-  },
-  {
-   "title": "\"미 달러, 내년 하반기까지 강세...연준 3연속 금리 인상\"",
-   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9ZNElrM0RxNE9ZdmwwVFVNSnQ1dnBqTEV5YmhuQjdyT3lDcmhKNFdUMHZIMWdLUVpNVkJNUmNIendYVUZ1U0dkRXc3OVZJcnNibF8zN1NtSFp1cXRuWFE?oc=5",
-   "source": "YTN",
-   "time": "12/08 08:53",
+   "time": "12/08 09:48",
    "dir": "up",
    "strength": 1
   },
