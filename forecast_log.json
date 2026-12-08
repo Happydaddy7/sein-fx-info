@@ -1,23 +1,6 @@
 {
  "records": [
   {
-   "made_on": "2026-09-14",
-   "base_rate": 1346.24,
-   "dir": "up",
-   "today_band": [
-    1343,
-    1353
-   ],
-   "week_band": [
-    1340,
-    1362
-   ],
-   "actual": 1359.15,
-   "hit": false,
-   "dir_hit": true,
-   "actual_on": "2026-09-15"
-  },
-  {
    "made_on": "2026-09-15",
    "base_rate": 1359.15,
    "dir": "up",
@@ -1015,16 +998,33 @@
     1307,
     1326
    ],
+   "actual": 1318.96,
+   "hit": true,
+   "dir_hit": true,
+   "actual_on": "2026-12-08"
+  },
+  {
+   "made_on": "2026-12-08",
+   "base_rate": 1318.96,
+   "dir": "neutral",
+   "today_band": [
+    1314,
+    1324
+   ],
+   "week_band": [
+    1308,
+    1330
+   ],
    "actual": null,
    "hit": null,
    "dir_hit": null
   }
  ],
- "updated": "2026-12-08 17:55",
+ "updated": "2026-12-09 06:38",
  "summary": {
   "scored": 59,
-  "hit": 29,
-  "hit_rate": 49,
+  "hit": 30,
+  "hit_rate": 51,
   "dir_scored": 50,
   "dir_hit": 21,
   "dir_rate": 42
