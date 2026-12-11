@@ -1,26 +1,58 @@
 {
- "updated": "2026-12-11 01:06",
+ "updated": "2026-12-11 20:27",
  "summary": {
-  "up": 9,
-  "down": 1,
-  "neutral": 0
+  "up": 7,
+  "down": 0,
+  "neutral": 3
  },
  "outlook": {
   "dir": "up",
   "lines": [
-   "상승요인 우세 (상승 9 vs 하락 1).",
+   "상승요인 우세 (상승 7 vs 하락 0).",
    "원화 약세·달러 강세 압력 → 조달비용 상승 방향.",
    "환율 오름세 대비, 필요분 조기 확보 검토."
   ]
  },
  "items": [
   {
-   "title": "트럼프, 연준 금리 인상에 \"실망…워시, 이사회와 맞서야\"",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5XUm5iWEVsMUVYVjFIbHBGN0hhZ1ZzbzZ5LXpJazBxWDVxcE05aUhVNGtWSlpHdlBLN2JaZ045VnBDcUh0ZDF5UUFqMkxKV3VZTVZwbnJTeFZsQQ?oc=5",
-   "source": "파이낸셜뉴스",
-   "time": "12/11 00:51",
+   "title": "달러 강세·외국인 이탈에도 원화 선방…환율 1,200원대 갈까",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBYUW13QmZOT3h0bXQ1bHZucVkxZlNKZWRqbFlkY2p3MXRwTjRlZzJZZmVUUzFtaE5HRl9Meks5MTM0Z1lrclFKOXJEZXJJcTJkOUE?oc=5",
+   "source": "매일경제 마켓",
+   "time": "12/11 17:59",
    "dir": "up",
    "strength": 1
+  },
+  {
+   "title": "강달러·외국인 이탈에 원·달러 6.5원 상승 [김혜란의 FX]",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5NSjlFWDlDNENBQWpzOEJUVUNsUFJCc3NickpxNVh5X3pndHFLcjUxVExIUWtpRFNYZ1VTMy1LLVBzanBJSVZ6QnlSYThOV29id1HSAVNBVV95cUxNVlo1WVluTVk5VTBjQmNKYTdxM1pGSFFyQTNYamJJb0VORVBGRnNWR3pRQjdIU2UycUpHbk1pVWtyZ1dhWnU2WE1vTmIzVzBDa003SQ?oc=5",
+   "source": "서울경제",
+   "time": "12/11 17:28",
+   "dir": "neutral",
+   "strength": 0
+  },
+  {
+   "title": "원/달러 환율, 강달러·위험회피에 6.5원↑…한때 1,335원 돌파",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIeTdjcndvTzJEci1DbllOTFBGY0ZaMUcxX05HZ2tab0x2OUJMZDAyaUVFNlg2Uk5hUjBsNlF2dWdWTnpRY2ZSSkNVT0pYS0l4UXMwSzR5ZVBOTHfSAWBBVV95cUxQS1o0VktlWE9NTWRuUHM3Mk51bDNBV05wbVFneVc1RWRhdlREeGlQV1pPTmdzNGVxRFhkWU43NzhYVXJ0dUpGb1pLdG1oaHFhOG1iNUFvYTdaaENiSlF1MWk?oc=5",
+   "source": "연합뉴스",
+   "time": "12/11 16:05",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "달러·원 환율, AI 투심 위축에 상승…반도체 네고에 1330원 하회(종합)",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ranplSmcyWnRKblJya2NnRlIyMlVCNHFUcGRtNkoxTjl0VkVLYkRNZVRqT0R6UGZCekdjcWVDQUdKSWg3OVZRWGV5Q2lHdkNGQ1I5X1ctOExjR1U?oc=5",
+   "source": "뉴스1",
+   "time": "12/11 15:55",
+   "dir": "neutral",
+   "strength": 0
+  },
+  {
+   "title": "[외환] 원/달러 환율 6.5원 오른 1,327.7원(15:30 기준가)",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VNjYyelVFNWplZEExZk5BMW9aUHBnbDJhZGlSejJKZXF4NkcxUWsyM3pPdXhDWS15aVd1NHpSTmJ1OUFfVlVEWUZ3NVRUQ2JXRHc?oc=5",
+   "source": "매일경제 마켓",
+   "time": "12/11 15:33",
+   "dir": "neutral",
+   "strength": 0
   },
   {
    "title": "美연준, 금리 0.25%p 인상… 워시 \"동시다발 긴축 시대\"",
@@ -31,52 +63,12 @@
    "strength": 1
   },
   {
-   "title": "기준금리 인상에도… 은행 가계대출, 지난달 4조7000억 증가",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBkMG00T3hOMGxCcmpwMGI5bDFHdmRhaV94bXh2RTJLcklkUG15Mi1peXowRHhNckxLblptZHczanVoUmtoR09iak1GNGxFU0dTNUo3Z3piN19oME1CRFJ0RGZhanVHYW0zWktqdlhLd2R3YVdSclHSAWZBVV95cUxPeEFDeDJKUjNEVUduSFJiSkV4U3VJb1lhamNRZDBkMU5nR2lOdWtGenJlaWNuNTZQX0k2RWpDNE9rb3dtS01wQVNaMEJaVGlHXzRFTXdlLWtGUWVuZ3FpOUJxNWsxWVE?oc=5",
-   "source": "동아일보",
-   "time": "12/11 00:30",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "미 달러화 상승…연준 매파적 금리 인상에 DXY 104.8선 후반",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9qeWRwQlprTVpPN3dLZUVjTUV1Q0tsOXlNYnVzNU1zOWJKTHVYZ2lhWllGMW5wdGFZYnN4VTdhWEljU0dMMVpZTV8tOU55YUhVclNrZWZCdUpIZWYxTzhIUXVzdDlQeGROdmg3X1A2Ujk?oc=5",
-   "source": "연합인포맥스",
-   "time": "12/11 00:23",
-   "dir": "up",
-   "strength": 3
-  },
-  {
-   "title": "\"연준이 시장을 따라가는 형국\"…美 긴축 기조에도 시장금리 하락세 전망",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIOGxncG9qRFgxUEFzUVU4MFQwQ0h5X0MyVEtlNXRzOFlQdFpNSGlMTC1RSWlyN3RGUXFnZG1wZWxpTVB6aEpHRmx3bFFQUlVzbnIySndlVmVuYkJmc1dReNIBeEFVX3lxTE1KYzF1OUVIbmRENXpyR3hOYldWMjdXTVgtcE8zSmcxMVplcGZvS2liNXBrT2dTNlUtelZGYkVxdFdDT1hUZVRUeldnQTVkRWNHMWZJSkhGT1ZHNlhEWjdZT2RBOEJwUDU0VkdkRVpiZDNZREtlQk13Mg?oc=5",
-   "source": "뉴시스",
-   "time": "12/11 00:00",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "[사설]美 연준 내년도 금리 인상 예고… 트럼프보다 두려운 인플레",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9PUTlyX0E4UkJzc1d5Z1BJR1lMNVAtdFNhVXVEUzBmT1h4UlVUT3RJYlpJS0d6MFFxalh1R0lib21sVVRlR2p4ekt0VnNnVng3TERHd09QckpHd2psZ1Z1ZmtTZ0txRlV4MGhia1FHTV9xUjBIZGfSAWZBVV95cUxNQ0h4MmFwSzJMMHpQQURqdDAzMVVLQzFVN0dZVkdISGpIT2ZBd2cxTFJIbXE3dHNpQkxDWFJfUVl1NDRKZ3pZVmtxenJKUWpDcUcxenVINDlCLUllMmMwMWRaMWF3Z2c?oc=5",
-   "source": "동아일보",
-   "time": "12/10 23:24",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "매파적 연준 버텼지만 …\"금리 인상 2번이면 증시 20% 급락?\"[오미주]",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE83UXVkYlNlTk9RNVdFZDZLeF85MXpiaHZHck0wdGc2OElPTzJWYmFwMTdSV2dpM0ZsQWN0YzIzMTVFV1o3cGQxR0pZc2hidmczUVNNUjF4eGMtYWNkeHE4NFZZZ1lPMzAy?oc=5",
-   "source": "머니투데이",
-   "time": "12/10 17:36",
+   "title": "미국 기준금리 인상…한은, 추가 긴축 나서나",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBWUDJ5eHVpMGFLUXotYS1jNUtET3poS3RDNUhmY3Q5WGU4bGNaRnpRbHhtem0tT0tPOTMtczBtWmwycWR1T0RoYkdob1FCbzJhQmdnZlVtUVJ3TmhPTzNUM3hnUTJmREk?oc=5",
+   "source": "연합뉴스TV",
+   "time": "12/10 21:18",
    "dir": "up",
    "strength": 2
-  },
-  {
-   "title": "미국 내년 기준금리 두 번 더 올린다는데 한국도 “동반 긴축 예상”",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9YaWswYWpfS1VGM1VFSHhIZ2pGYm1rMHo5SDRXQWdSU2hQR3M0VkNvMk10U3lhWUduYThHRjN5SkhNaEhISWEzc2JPUTM5TFkzcUFZR3R5VVVTZw?oc=5",
-   "source": "경향신문",
-   "time": "12/10 17:18",
-   "dir": "up",
-   "strength": 1
   },
   {
    "title": "원/달러 환율, 미국 금리 인상에도 소폭 상승…1,321.2원",
@@ -87,12 +79,20 @@
    "strength": 1
   },
   {
-   "title": "달러 약세에 원화 강세…환율 1310원대",
-   "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9Zd0Q1YzJJVnpvQmV4elRGa2s2UU00V1M2THBwLXZMVlFRckdfVnpsUkx3T1pPUTZibkYyaFc1T1pFMVZnT0tFVGd4bw?oc=5",
-   "source": "뉴스1",
-   "time": "12/08 13:48",
-   "dir": "down",
-   "strength": 2
+   "title": "연준 금리 인상에 원/달러 환율은",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAxZ2JnUTdiQzJxbjZFS0Rid1hWS0dGVml3S2gyOEpqcW1HcWRIclVDQ0U0YlF0aXFKQk9HUzVXVVVudVBZVVZDWkhQeFg2dFUxdEhXMktKbjFTTURtaUdMclVnbktGUVpKMnZlLVY0N0RqWWFo?oc=5",
+   "source": "연합뉴스 한민족센터",
+   "time": "12/10 13:18",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "美기준금리 인상 기조에…새해 대출금리 더 오르나",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5oeGNCc2RIeDRMamZhM2hLZUJDaVNkVGVheUpzOTU2UWo2amVhY09TOE5vR3N0aUNOajhza2c3dnF5Vjd4ZU1XUXFuX0hOek9DenNhMVBGallWT1ZhZ25VMNIBeEFVX3lxTE9PZ003S0YzVExIUEZhbjJVbUxRSXFMU2Y3bHJmNzRwLTZkaWJOTmRJTTVKSjNOa0Fab1puX245UV91ZWFWQVRNYjFCN1lUM2hReDJkOThzeEJ2dTlwb0ptZzhMejlmTjBsaDVacHRuZ25RSWhOaWw3MQ?oc=5",
+   "source": "뉴시스",
+   "time": "12/10 11:24",
+   "dir": "up",
+   "strength": 1
   }
  ]
 }
