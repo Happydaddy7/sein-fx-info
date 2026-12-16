@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 02:27",
+ "updated": "2026-12-16 18:43",
  "summary": {
   "up": 8,
   "down": 2,
@@ -15,11 +15,67 @@
  },
  "items": [
   {
-   "title": "신현송, FOMC 후 환율 안정에 한은 '호미질' 효과 묻자 \"어느 정도 작용\"",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9pQW02a3BkVjVLLVlUSHRWTXEzdTEwZFlKV1JubUh3emJ3R05NMlZpOEMxd1dUVzZWUndyeHFtX2tQSVZ2dmhIb0lhWm9xWW9XYXlnbG9HTVpWbWdlUzdPTnN5WGNHYkVhRkI4NF9nS0k?oc=5",
+   "title": "골드만, 연준 마지막 금리 인상 전망 내년 3월→1월로 앞당겨",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vNGpHUmZyM2Y3LXktOVVscmh6R2R3WUVlM1AzbVFYX0FXb3U2aDNrTWJDRWZ2VWVUdG8tcjFta3F1Z2lYdEU2elRFVTBEWW1EaU9zWnphYkFLV3B0ZVk2WW9kSjljOU8wZEllUUFvN3TSAXRBVV95cUxOdVNPVmRERmo2bjkyMUFOYl84dHh2WkNhYXQtblY2NFRDbmNkZGNya0N2ZFVuT2N3X2l4c0l2dlYwcHFibkRSakczTm9NN0tFT2hkZGZ0LVNLUVAyNUxKMVBSbTIzeDIyNllTY3MzOGVhX0hjNA?oc=5",
    "source": "연합인포맥스",
-   "time": "12/15 17:37",
+   "time": "12/16 16:19",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "韓·日·대만 ‘테크노달러’의 역설…“AI 거품 꺼지면 달러 급락”",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4RE1GMUM1RGFLLTdOd2d5YXFRcVB1eXhwUldHUTc4T1JZQjhsdUlCYTRxNzZvRHR4VTVuMEhfdk8ydWtUUkZxRldLWWh6ZlltQU1yalpR?oc=5",
+   "source": "중앙일보",
+   "time": "12/16 15:55",
    "dir": "down",
+   "strength": 1
+  },
+  {
+   "title": "월가 전문가 \"美 국채금리 역전, 침체 경고…연준 금리 인상은 실수\"",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBULXNtTDk1U0dHMkU0aF8xY3hqelRWVDQ0UlJTWlVFaXdDVmlXTUxnaWFNMlQ0ZzR4TV9BYkFYRFhxSGpMMnM1cVR3M2pKakM4S2E3MG5ONW9BeElsalJZNXo4SEhpUlRhd2g5RE54UEo?oc=5",
+   "source": "연합인포맥스",
+   "time": "12/16 12:55",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "달러·원 환율 1345원대로 상승…美 긴축 우려에 외인 이탈 경계",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hY21Bb1A2eEl5MTJBQi14WTJVaGJyaTgtY0liWjB6MmYwVmJuTkF5c3ZlUHM4U1dqSDBRSEdxU2NtM2VabEZKajV4dDZ6alhJanBYTUV1MFVDOXM?oc=5",
+   "source": "뉴스1",
+   "time": "12/16 09:27",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "하루 새 22원 뛴 환율…외국인 매도에 상승 압력 여전[외환브리핑]",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWXdWS2o2aVFQcGtMTW9hcGJMMi03V1lZMXVONFZiR0d4Z0lYVnNSaEVpWkRGNmdzWnpucEU3VzJOZlFZVG02Zmt2RjJkRFhGVkZOT3I5MGVnTjZnUlNQbXNoaUVjSll4SEkycEQ5elhWX0pFanRTcU1icDZTQVU5QQ?oc=5",
+   "source": "이데일리",
+   "time": "12/16 08:05",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "저가 매수·달러 약세에 국제 금값 1.3% 반등",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96TXZLM1hGQ2RCMXFXY2M1M1plbGdNVXVXSDVuc2tadGxEVDd0N1VkMmVTdzZfQnBxQndiVWl2WUtXSVR5T3pJSXl5YlJ2WU1GUFVpSWZvUjVoQQ?oc=5",
+   "source": "한국경제",
+   "time": "12/16 07:41",
+   "dir": "down",
+   "strength": 1
+  },
+  {
+   "title": "연준 3인자의 경고 \"AI가 물가 밀어올린다\"…내년 추가 긴축 시사",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaVptdzd3UF90d3JGOFl5VG9YQmpRbkN2M0RNM211UmVfNk4yWUlrcXNCZTBMR3BHX29ZdHRUR1FodnJUNW5uRXBpUWJFWGZjOEhSdkY0d3gzVW9HNWdxWUFKZTRxVHBPLW1ta2FwdkJZNDhPUUdkbkFNUHdfclpxUQ?oc=5",
+   "source": "이데일리",
+   "time": "12/16 05:37",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "한은, 기준금리 3%로 연속 인상…물가 우려에 긴축 속도(종합)",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBrRmhLZmxsR0tsNUxyRWpFVHJLU1U4TzJwbXVsWG82aGtTLU9CY3p6bXU4Um0zODV6UWdNT0FENGFaOFZ2MXVHcGpEb2NxeFpObmc?oc=5",
+   "source": "매일경제 마켓",
+   "time": "12/15 19:42",
+   "dir": "up",
    "strength": 1
   },
   {
@@ -35,62 +91,6 @@
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9heHFoVU1pTjVNQ21KcmVtS2dpVEJfUTlZb1JjbUxxNDk5Y2c4ZGJ3QnEzcmxHczY0ZVhOUWIwNDd3ZjVnLVNuOEF5MjY4bzMtWExpZ3lwMWxTRndyQUc5StIBYEFVX3lxTE9heHFoVU1pTjVNQ21KcmVtS2dpVEJfUTlZb1JjbUxxNDk5Y2c4ZGJ3QnEzcmxHczY0ZVhOUWIwNDd3ZjVnLVNuOEF5MjY4bzMtWExpZ3lwMWxTRndyQUc5Sg?oc=5",
    "source": "연합뉴스",
    "time": "12/15 16:13",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "원·달러 환율 상승",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBWY3VnNVlwYTFZRUhUQkZ5bjd4ckx0VEhuY0NCMG9mSnMtZXlUMDliOUstdjllYVhIdW8xSEZMaHI1elBpN3ZqdDFyXzZMbEFEdjAyd1JaRVpSdTloSUFhdg?oc=5",
-   "source": "뉴시스",
-   "time": "12/15 16:02",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "원화 강세에 수출기업 '한숨'…국책은행 지원축 이동하나",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRGc5UnplVlFHUEQ0MVFwNjFRU3R1M25OTU1URzYwZnlvdVFueWxIUjljN1BDa1JPeWhJdzB4Q1JzdGRXOVI5RVAyQkUzeEJ1TG1RRDBURV84M2dMMjlGSTEzdmFtd0JzX0k0a29EMDNHSTVLR3FsV1R5dUFvZXBoSg?oc=5",
-   "source": "이데일리",
-   "time": "12/15 15:03",
-   "dir": "down",
-   "strength": 1
-  },
-  {
-   "title": "기업 34% “외부 수혈 없인 버티기 힘들어” … 한은, 기준금리 인상 후폭풍",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9pVnl2VF81eGdNRHBxa29kVjJSR2p2eVhEcDZQTXE1QnhqTktHQmRITU9kY0lGUV9ETVlMMGdaR0tDejhrb3hKalJNaVQ3ckdmc1pOV2x3?oc=5",
-   "source": "매일경제",
-   "time": "12/15 11:20",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "'페트로달러'에서 '테크노달러'로…한·일·대만 AI 호황發 달러 강세",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05RHBCVzBRZWE1WTJ5cEVIbUJ4amFTemZzMFlDeWpydmhsYUo1eDRXNGZhbFJkRHE0LWFrNEJ2eEtfS1p6WVNiWVFUN0RYVGx0a3JJNDVaSlRoNlUzTGlaTXRBcjhRck0?oc=5",
-   "source": "뉴스1",
-   "time": "12/15 11:08",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "달러·원 환율, 1324원으로 소폭 상승…美 추가 긴축에 '강달러'",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5URExfa2liWWtyWXRyajg5T1oxeTBvRU9sQU1VeGN1U3I2YnZ5aTdMQzNWQkxMcnZsY2NnZzhpM1NIYTF6RF9yZUNROVV2d21pQVhONGVsaWwtS2s?oc=5",
-   "source": "뉴스1",
-   "time": "12/15 09:41",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "달러 21개월 만에 최고…연준 긴축에 강세 지속",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4xUUdXU1JGTW5qOGh0VFRRVmo3Q2NMdTdCdXI5MWpQQS15RjB2bzdLUHlXaGZBM2hVTk16MHdTbFdVMXFPLWRhYnYySkVvanoyUXc?oc=5",
-   "source": "매일경제 마켓",
-   "time": "12/15 08:29",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "강달러에 뉴욕증시도 급락…환율 상승 압력[외환브리핑]",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc1E2akVVMy1nMVJ5cFR3Y3NsakxMM3NZeHR3RUhRY3RoMHFzcnl1cVBTU3dMR3lRWGp5OXIxOU9yd0FINWJKS3hYYmlOeWRzdEpGcGdvLWNzaGVBeUxhVUpWS1Z4Tm9tM3RnR0wtYnB0R0Q0a3dseUxJNTE5MXlRQg?oc=5",
-   "source": "이데일리",
-   "time": "12/15 08:04",
    "dir": "up",
    "strength": 1
   }
