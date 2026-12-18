@@ -1,98 +1,17 @@
 {
- "updated": "2026-12-18 12:01",
+ "updated": "2026-12-18 19:09",
  "summary": {
-  "up": 9,
-  "down": 1,
+  "up": 0,
+  "down": 0,
   "neutral": 0
  },
  "outlook": {
-  "dir": "up",
+  "dir": "neutral",
   "lines": [
-   "상승요인 우세 (상승 9 vs 하락 1).",
-   "원화 약세·달러 강세 압력 → 조달비용 상승 방향.",
-   "환율 오름세 대비, 필요분 조기 확보 검토."
+   "상승·하락 요인 혼재 (상승 0 vs 하락 0).",
+   "뚜렷한 방향성 없이 등락 반복 가능성.",
+   "평소 페이스 유지하며 지표 발표 주시."
   ]
  },
- "items": [
-  {
-   "title": "NH농협은행, 예·적금 기본금리 0.15%p 인상…기준금리 인상 반영",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhalpQaVZWbmthanFxaURUTklsRVp3UHJhWl8xcWxkNndKQUtyZlhZT2l4R0hwajNLY2wxLXhsQlBfWFI3SFliRmx2ZUlsY05mUnB6MnJSSzJhTk5nR25ROVd3?oc=5",
-   "source": "뉴스1",
-   "time": "12/18 10:21",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "달러·원 환율 1336원대 하락…美 국채금리 5% 육박에도 달러 약세",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yRTZvaGhYZmVQc1lWdDV5WDNPMFNmejZ1UGlybzNGU1VSdHk2eEtfYkJLNEFRYWN3UWJKM0xZUHluUDg0dG1OX1NGZHh1alRaSEVYcE8yUmNNODA?oc=5",
-   "source": "뉴스1",
-   "time": "12/18 09:48",
-   "dir": "down",
-   "strength": 1
-  },
-  {
-   "title": "연준, 12월 기준금리 25bp 인상…추가 긴축 예고 [투자 노하우]",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE91UzkwbFVoLXdOYXNNV2lqNllWNFhiNWJvT0IwaGc4dnAwRk9SQlNEbXJSNl8tekRDc2JmVDNCTzVNY05RUzFkQjgxZEFSMU80U2dv0gFYQVVfeXFMT0NqaDMwVEU4NFRScnBDU2VYaVBGOHpXeG4waWJRQl9NOXk0SEJMTVZzMGhoVzNjZXhjR19kVmhvRG9HNXBLWmR0ZDhJcUh0clRaVU1DQnNpbA?oc=5",
-   "source": "SBS Biz",
-   "time": "12/17 16:41",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "美재무 \"백미러 너무 본다\"…연준에 과잉긴축 경계 촉구",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1IRDdTZVMyNUNUQ0ZzZExIT2tvOXFxZWZqUTNGU2dkM2dOcm45YkVXclNwVVVxdjNKaGdyLWdtX0szMHpJdmh3dFVXa0Z4RklYa3c?oc=5",
-   "source": "매일경제 마켓",
-   "time": "12/17 14:48",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "월가 전문가 \"연준, 내년 1월 마지막 금리 인상…추가 긴축은 정책 실수\"",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40ZnlhaGg4cFJNd3JXTDZFRHBsZTgyTTZuZGllTk5NTnplNU8xaHdfZ3ZSZjBMZVVhTTRZTjVVRDRCSWtBT1FObThjX0hRa3N0SXdqUHVuSWl5QmdHSHNHT0gxTnF2RVkxbWRtb3puUVPSAXRBVV95cUxPVVVRcktxZWFVQUxYYjd1NXpGZ3FXVEt4cXcyelRiZ0JTREp0WjZoV0padVp0Y19GdHpXNHI0TnpzYmgwNWF1ZE5McGhMdU4wck8tVHJidmJWU1hBVEdxakdFTENQclZ2MGRBbGlMR1JPX2RTVw?oc=5",
-   "source": "연합인포맥스",
-   "time": "12/17 12:32",
-   "dir": "up",
-   "strength": 2
-  },
-  {
-   "title": "MUFG \"내년 1분기 연준 매파 기조 정점…이후로 채권금리 하락\"",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1uTnRxMGY5RUVTWHNVQmZzclpTcGFqc0hjWnAySGVwMVFTR3Z5S24tcUNvUFRjREY5UEZ4cUJlSU8xUVJHTHQzbE9rekZNQnRXamc0VVhxeTZaZnpPQkhyZTg0Q053NjJMQXloMUoxclk?oc=5",
-   "source": "연합인포맥스",
-   "time": "12/17 10:33",
-   "dir": "up",
-   "strength": 2
-  },
-  {
-   "title": "美 재무, 연준 금리 인상 비난 \"달러는 25년 뒤에도 기축통화\"",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBlN3p1dlVBSG5fWW9WT29BN1dNcG45WjJsdE1GNy1RWnphRm9jcjNVVTFxSE8tSVlfNGJVeEpSdF9EM0RVTFRJUWZkYUNscEhxVUMzR0l3d1RrZw?oc=5",
-   "source": "파이낸셜뉴스",
-   "time": "12/17 08:41",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "보우먼 연준 부의장 \"물가 안정 최우선…금리 인상은 점진적으로\"",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9VdHp5Y1FBRXZrUC00TzF3MUJKcURBUnZlbE5iZ0gzdDJaUVlXZXE0NktDaXJqdGlmRmZlbVk3QXd3UG9VM1ZQakVUcG5WZ3BhNjVXcjUtS09MQQ?oc=5",
-   "source": "파이낸셜뉴스",
-   "time": "12/17 03:51",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "골드만, 연준 마지막 금리 인상 전망 내년 3월→1월로 앞당겨",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vNGpHUmZyM2Y3LXktOVVscmh6R2R3WUVlM1AzbVFYX0FXb3U2aDNrTWJDRWZ2VWVUdG8tcjFta3F1Z2lYdEU2elRFVTBEWW1EaU9zWnphYkFLV3B0ZVk2WW9kSjljOU8wZEllUUFvN3TSAXRBVV95cUxOdVNPVmRERmo2bjkyMUFOYl84dHh2WkNhYXQtblY2NFRDbmNkZGNya0N2ZFVuT2N3X2l4c0l2dlYwcHFibkRSakczTm9NN0tFT2hkZGZ0LVNLUVAyNUxKMVBSbTIzeDIyNllTY3MzOGVhX0hjNA?oc=5",
-   "source": "연합인포맥스",
-   "time": "12/16 16:19",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "월가 전문가 \"美 국채금리 역전, 침체 경고…연준 금리 인상은 실수\"",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBULXNtTDk1U0dHMkU0aF8xY3hqelRWVDQ0UlJTWlVFaXdDVmlXTUxnaWFNMlQ0ZzR4TV9BYkFYRFhxSGpMMnM1cVR3M2pKakM4S2E3MG5ONW9BeElsalJZNXo4SEhpUlRhd2g5RE54UEo?oc=5",
-   "source": "연합인포맥스",
-   "time": "12/16 12:55",
-   "dir": "up",
-   "strength": 1
-  }
- ]
+ "items": []
 }
