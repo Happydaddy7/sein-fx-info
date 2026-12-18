@@ -1,19 +1,27 @@
 {
- "updated": "2026-12-18 10:17",
+ "updated": "2026-12-18 12:01",
  "summary": {
-  "up": 7,
-  "down": 3,
+  "up": 9,
+  "down": 1,
   "neutral": 0
  },
  "outlook": {
   "dir": "up",
   "lines": [
-   "상승요인 우세 (상승 7 vs 하락 3).",
+   "상승요인 우세 (상승 9 vs 하락 1).",
    "원화 약세·달러 강세 압력 → 조달비용 상승 방향.",
    "환율 오름세 대비, 필요분 조기 확보 검토."
   ]
  },
  "items": [
+  {
+   "title": "NH농협은행, 예·적금 기본금리 0.15%p 인상…기준금리 인상 반영",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBhalpQaVZWbmthanFxaURUTklsRVp3UHJhWl8xcWxkNndKQUtyZlhZT2l4R0hwajNLY2wxLXhsQlBfWFI3SFliRmx2ZUlsY05mUnB6MnJSSzJhTk5nR25ROVd3?oc=5",
+   "source": "뉴스1",
+   "time": "12/18 10:21",
+   "dir": "up",
+   "strength": 1
+  },
   {
    "title": "달러·원 환율 1336원대 하락…美 국채금리 5% 육박에도 달러 약세",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4yRTZvaGhYZmVQc1lWdDV5WDNPMFNmejZ1UGlybzNGU1VSdHk2eEtfYkJLNEFRYWN3UWJKM0xZUHluUDg0dG1OX1NGZHh1alRaSEVYcE8yUmNNODA?oc=5",
@@ -21,22 +29,6 @@
    "time": "12/18 09:48",
    "dir": "down",
    "strength": 1
-  },
-  {
-   "title": "[뉴욕환시] 금리보다 '반도체'…필리지수 급등에 달러 약세",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1SZDdjQ0szQWY3cXp6RFJJV0U3QVk0NVhRREtXRGZMUUdPeWp2aW5mQXVlVnh6cDNkbGt1R1Axa1N3WlV1RDJLOEpmQ3lQaUJjOTFETjFOd3Rzdmh5RHBIaWM1d2JycDRkdk5kRmViYTI?oc=5",
-   "source": "연합인포맥스",
-   "time": "12/18 08:32",
-   "dir": "down",
-   "strength": 1
-  },
-  {
-   "title": "[뉴욕 금가격] 위험선호 달러 약세에 상승…2%↑",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5aYnpvajd1d0JQOFZXdmVSYkMtR3VFdk9XV2xxV0YybTFDRFFobUNmdFNfYlNueW5XVkhmLW5OQmNadGhjWkg2YzhmM09sRFU3UFNjR3FIME1oSkM1cUY5bmVyTWNWWFNqejlfOE04NTg?oc=5",
-   "source": "연합인포맥스",
-   "time": "12/18 04:39",
-   "dir": "down",
-   "strength": 2
   },
   {
    "title": "연준, 12월 기준금리 25bp 인상…추가 긴축 예고 [투자 노하우]",
@@ -91,6 +83,14 @@
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5vNGpHUmZyM2Y3LXktOVVscmh6R2R3WUVlM1AzbVFYX0FXb3U2aDNrTWJDRWZ2VWVUdG8tcjFta3F1Z2lYdEU2elRFVTBEWW1EaU9zWnphYkFLV3B0ZVk2WW9kSjljOU8wZEllUUFvN3TSAXRBVV95cUxOdVNPVmRERmo2bjkyMUFOYl84dHh2WkNhYXQtblY2NFRDbmNkZGNya0N2ZFVuT2N3X2l4c0l2dlYwcHFibkRSakczTm9NN0tFT2hkZGZ0LVNLUVAyNUxKMVBSbTIzeDIyNllTY3MzOGVhX0hjNA?oc=5",
    "source": "연합인포맥스",
    "time": "12/16 16:19",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "월가 전문가 \"美 국채금리 역전, 침체 경고…연준 금리 인상은 실수\"",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBULXNtTDk1U0dHMkU0aF8xY3hqelRWVDQ0UlJTWlVFaXdDVmlXTUxnaWFNMlQ0ZzR4TV9BYkFYRFhxSGpMMnM1cVR3M2pKakM4S2E3MG5ONW9BeElsalJZNXo4SEhpUlRhd2g5RE54UEo?oc=5",
+   "source": "연합인포맥스",
+   "time": "12/16 12:55",
    "dir": "up",
    "strength": 1
   }
