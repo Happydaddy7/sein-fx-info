@@ -1,65 +1,65 @@
 {
- "updated": "2026-12-21 20:19",
+ "updated": "2026-12-22 12:08",
  "summary": {
-  "up": 3,
-  "down": 3,
+  "up": 4,
+  "down": 2,
   "neutral": 4
  },
  "outlook": {
-  "dir": "neutral",
+  "dir": "up",
   "lines": [
-   "상승·하락 요인 혼재 (상승 3 vs 하락 3).",
-   "뚜렷한 방향성 없이 등락 반복 가능성.",
-   "평소 페이스 유지하며 지표 발표 주시."
+   "상승요인 우세 (상승 4 vs 하락 2).",
+   "원화 약세·달러 강세 압력 → 조달비용 상승 방향.",
+   "환율 오름세 대비, 필요분 조기 확보 검토."
   ]
  },
  "items": [
+  {
+   "title": "[올댓차이나] 위안화 기준치 1달러=6.7060위안…0.034% 절상",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lazRhdk9DU3NJR1RTVC1KSW9QbF9kV2NnSDBMS2prak81Mmo4TDBna2E5WF9oeUxQSVdpOWt2UVNYamFpbmFJa3hFOEdWV2hvclQ4ajVUYVFySXRQSi1oadIBeEFVX3lxTE95VlFIM1hUTUh1cFlwcmVXenp1VWhaQ2gyWDRtb3A0ejhBdkNFd0FabmdOUThPMnJQNDhVSVhwbTlyV3BkX2FoN1RkTzBiaUlNckFQQ3JqNW9sRjVPbllHaGk5eGxhTzM5a3E3TGxrek1na2sxcDZoRA?oc=5",
+   "source": "뉴시스",
+   "time": "12/22 10:37",
+   "dir": "neutral",
+   "strength": 0
+  },
+  {
+   "title": "환율, 연말 수출업체 네고에 하락 압력…1330원대 초반 등락[외환브리핑]",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMDgzczFUN1BKWWtoMVNUa0Y4YmFMVkdnV2ZRZVdFX2RGdGtiX1A5VlJPZVB6cVBnSTBfcXNLMUN0QUJVdUNpb2ZxVzBRSmVxSzVEVHFxOFN2a0lIcEdQbnE3VGFaaFNYX3pDSVR0SkZ2c2J1UVhMd1RRU0pGaG9HQw?oc=5",
+   "source": "이데일리",
+   "time": "12/22 08:14",
+   "dir": "neutral",
+   "strength": 0
+  },
+  {
+   "title": "말 줄인 워시 연준…\"시장 변동성 키우는 요인\"",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM1YxX2YyRk84WFFCSEJieXhwZS03OVNTcC1WUENRRmZ6RVAwajhfcmQ2WGRZejZ2cEp5M09NU1JDeTRPbzdvdk5MVjhSZDAyV3V1RjFueUwxSm9Mc25odTJfWG1fa0J1dGJIMWtYWl9Ob2RMN3RDRWZyWGFNeGRkOA?oc=5",
+   "source": "이데일리",
+   "time": "12/22 08:11",
+   "dir": "neutral",
+   "strength": 0
+  },
+  {
+   "title": "한은 \"달러, 내년 하반기로 갈수록 현재보다는 약세 전망\"",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3VDVBOERJekhwek5HeU5yamx4SldiMmdnTjFmdVZqU3g3ZDVrdnZ4QzFTMF82cXQxMzdrRWp0YjdyeUtJWmxiUDdvSnNXNjVnUmZJQVVrQXRJaFJ5UHJidHFwLTRKWThFVU05YTFSQnY?oc=5",
+   "source": "연합인포맥스",
+   "time": "12/22 05:49",
+   "dir": "neutral",
+   "strength": 0
+  },
+  {
+   "title": "“내년 1월 연준 금리 인상 없다”…매파 총재들 투표권 상실과 ‘구두 개입’의 숨은 의도 [ 매크로 인사이트]",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51X2pkMndwdDk1TUlEQ0VubEVBaVFxbWU3OEdlb3MtRFY2Z3NoLWNXRDBFejJJZzBFNVV0WEJ3WE1qcE1LOU82eEpUanNuazliUkxJYkt1bGdvZXZfdmhvdkJkLXdySGc3M1JTaUFTUnBtZnVVaDRN?oc=5",
+   "source": "한국경제TV",
+   "time": "12/21 19:00",
+   "dir": "up",
+   "strength": 2
+  },
   {
    "title": "엘-에리언 \"연준 인사들, 1월 금리 인상 기대 강화…정책 딜레마 심화\"",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zR1ZZUklRRkpCTVdPREdGQkdyelhRQU5fa3BoQTVQU1VDeHVWX0lfQnNyckRncVBWa1FwOUlwb0d4b05ReFNidWEzZjNLWFg1WTFhSnRXUGlkbHNxNUpRbmZzN0pXNE5SelpFRkVkaHA?oc=5",
    "source": "연합인포맥스",
    "time": "12/21 16:11",
    "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "내년 일본 기준금리 얼마나 오를까 … 3번째 인상 이후의 행보는?",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1nTDVNdVI1VlNsbEp4dTFlelktMnhEanV1anNENUVsamFWbFBhaFdzVVhuMHVJOGMxRXVGdUFrMHlaVlNia1I0UHJiNGJVTEdLc2c?oc=5",
-   "source": "매일경제",
-   "time": "12/21 16:05",
-   "dir": "neutral",
-   "strength": 0
-  },
-  {
-   "title": "원/달러 환율, 반도체 수출 훈풍에 3거래일째 하락…1,332.4원",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE54dHpPakhOSnU4YXZWZGNPTThib284aUpWRW9jR0JkaTZyamk3Y3RHVVQ0Z1ZHUnMxNnlrWXJUX0lpVEtUNjQySXY2eWZXSjVxUXVaS0VmWDlUMURTWklpMtIBYEFVX3lxTE54dHpPakhOSnU4YXZWZGNPTThib284aUpWRW9jR0JkaTZyamk3Y3RHVVQ0Z1ZHUnMxNnlrWXJUX0lpVEtUNjQySXY2eWZXSjVxUXVaS0VmWDlUMURTWklpMg?oc=5",
-   "source": "연합뉴스",
-   "time": "12/21 16:04",
-   "dir": "neutral",
-   "strength": 0
-  },
-  {
-   "title": "원·달러 환율, 5.7원 내린 1332.4원 (오후 3시30분)",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1PT0doSXdmd0p4WFliRVFkcjBfREV2TlFrNHAxTnBudlFXR09ndlAzWGkzNnI4dGkxR2pRYzRONFZZektEQ0FOZmZBX08xeEE0MDduZWZ5TmFwVTQ1N0ZJaA?oc=5",
-   "source": "아시아경제",
-   "time": "12/21 15:59",
-   "dir": "neutral",
-   "strength": 0
-  },
-  {
-   "title": "원·달러 환율, 5.7원 내린 1332.4원 마감",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xZ0N2aGdMZWdzMVJZWVpJSzA2Z21CUkdvRmNQbDZWci02RVE1SGxXWDFha0FpaC16QUhFNkR6SlFVNHdmZ1p0TktVczNSc1RyMXlSOEtMWTZ1N3JGcmNQSdIBeEFVX3lxTE1wZGEzZ2N0TThLTHNOcG50RkU2d2dWQmJpNnlwMGlyRkpjVHJiWWcxSmRyb0doUzVTaE1MNG1oZGJjWUJfbUp2YzctX3ZaQVlydWFEc3E5ZWVNTVNqM1pXZWJWdXUzQ0s4OGw0OWNlQU1iOXhCckJrTw?oc=5",
-   "source": "뉴시스",
-   "time": "12/21 15:48",
-   "dir": "neutral",
-   "strength": 0
-  },
-  {
-   "title": "외국인 '셀 코리아' 잦아드나…연말연초 환율 하락 기대감",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQTGo5cXUyQ1Zrc29YczVvZF92WmxSNFZ1Qk1RcXZrS0NPeE9CMFg0ejlyVndGSnRrcUJ1M1lmMlVmZVQyMENUSlhxRy10ZHczUzJsOGdfQVZROHdMVk5WV0h4cmhPMHdfQ3lGN3YtUE91X3JsN19sN2ZBMUd6ZjUwYw?oc=5",
-   "source": "이데일리",
-   "time": "12/21 13:22",
-   "dir": "down",
    "strength": 1
   },
   {
