@@ -1,50 +1,50 @@
 {
- "updated": "2026-12-22 13:44",
+ "updated": "2026-12-22 22:07",
  "summary": {
-  "up": 4,
+  "up": 5,
   "down": 2,
-  "neutral": 4
+  "neutral": 3
  },
  "outlook": {
   "dir": "up",
   "lines": [
-   "상승요인 우세 (상승 4 vs 하락 2).",
+   "상승요인 우세 (상승 5 vs 하락 2).",
    "원화 약세·달러 강세 압력 → 조달비용 상승 방향.",
    "환율 오름세 대비, 필요분 조기 확보 검토."
   ]
  },
  "items": [
   {
-   "title": "[올댓차이나] 위안화 기준치 1달러=6.7060위안…0.034% 절상",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9lazRhdk9DU3NJR1RTVC1KSW9QbF9kV2NnSDBMS2prak81Mmo4TDBna2E5WF9oeUxQSVdpOWt2UVNYamFpbmFJa3hFOEdWV2hvclQ4ajVUYVFySXRQSi1oadIBeEFVX3lxTE95VlFIM1hUTUh1cFlwcmVXenp1VWhaQ2gyWDRtb3A0ejhBdkNFd0FabmdOUThPMnJQNDhVSVhwbTlyV3BkX2FoN1RkTzBiaUlNckFQQ3JqNW9sRjVPbllHaGk5eGxhTzM5a3E3TGxrek1na2sxcDZoRA?oc=5",
-   "source": "뉴시스",
-   "time": "12/22 10:37",
-   "dir": "neutral",
-   "strength": 0
-  },
-  {
-   "title": "환율, 연말 수출업체 네고에 하락 압력…1330원대 초반 등락[외환브리핑]",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNMDgzczFUN1BKWWtoMVNUa0Y4YmFMVkdnV2ZRZVdFX2RGdGtiX1A5VlJPZVB6cVBnSTBfcXNLMUN0QUJVdUNpb2ZxVzBRSmVxSzVEVHFxOFN2a0lIcEdQbnE3VGFaaFNYX3pDSVR0SkZ2c2J1UVhMd1RRU0pGaG9HQw?oc=5",
-   "source": "이데일리",
-   "time": "12/22 08:14",
-   "dir": "neutral",
-   "strength": 0
-  },
-  {
-   "title": "말 줄인 워시 연준…\"시장 변동성 키우는 요인\"",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM1YxX2YyRk84WFFCSEJieXhwZS03OVNTcC1WUENRRmZ6RVAwajhfcmQ2WGRZejZ2cEp5M09NU1JDeTRPbzdvdk5MVjhSZDAyV3V1RjFueUwxSm9Mc25odTJfWG1fa0J1dGJIMWtYWl9Ob2RMN3RDRWZyWGFNeGRkOA?oc=5",
-   "source": "이데일리",
-   "time": "12/22 08:11",
-   "dir": "neutral",
-   "strength": 0
-  },
-  {
-   "title": "한은 \"달러, 내년 하반기로 갈수록 현재보다는 약세 전망\"",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB3VDVBOERJekhwek5HeU5yamx4SldiMmdnTjFmdVZqU3g3ZDVrdnZ4QzFTMF82cXQxMzdrRWp0YjdyeUtJWmxiUDdvSnNXNjVnUmZJQVVrQXRJaFJ5UHJidHFwLTRKWThFVU05YTFSQnY?oc=5",
+   "title": "[외환-마감] 연말휴가에 거래량 줄고, 환율은 뛰고…6.90원↑",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zOV9LdE9tcnhGOVlDcWtMNXdPbVhTWGoxSGtzT2FCcnZwSlBMV21FQnJmTGM4U1ZwTWRkRVRvY0QzMGdQZ1RaLXlwRDNhTmZ4MWlYWlF2ODY4MW0zVGtwWjFHcWRWeE5uQTFLVHFFZlE?oc=5",
    "source": "연합인포맥스",
-   "time": "12/22 05:49",
+   "time": "12/22 18:34",
    "dir": "neutral",
    "strength": 0
+  },
+  {
+   "title": "코스피, 2%대 하락 마감... 원/달러 환율은 상승",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13MlMzc1hscmYyeVp3NW1WNm1jQUVaNlBtUWVpUzBnZUFSVFhpTEdZOWZHRjQwR3NPNks2dFpIUXZuTDFzTFFYcmRyc3p1QUE5NUdsdUtoVVhNUknSAWBBVV95cUxQdzhSMzROcDNqektaWXFlQ3BjWDIzN3VCcXpyQVFWM0xYbEhCaV95ZUJNcHF6bENmV0dvRl85eVl3SGFXOUg4QVBOUnpmZEcxQWMyTW5mN3B5UnhNeF9ZWE4?oc=5",
+   "source": "연합뉴스",
+   "time": "12/22 15:55",
+   "dir": "neutral",
+   "strength": 0
+  },
+  {
+   "title": "원·달러 환율, 6.9원 오른 1339.3원 마감",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHMTdiWkJpMEZrMW1nT1NQemZuZVhRMkZCd2U5TjZCZzlBNHZ5OHRPV2VnVUJ2MldLMlVSZHc1NURkMG96WGRIUmgySXRnaV9pS0k5WmRRbE1iN0tGVGJZetIBeEFVX3lxTE54V20yVW9zdUE1SVBGQ3BkX0gzUDYwSk55Q0NnUUh6eThXV3VQcnd6Rl9XMDh1Y2NvTmJVRzVGTEFGZVhDV05oMzZKdnJtcFk1aHNtSjNCbzhyTmF5N2VmMVd1OWxQZkY0UU5RRnZVYWpFak5qb296VQ?oc=5",
+   "source": "뉴시스",
+   "time": "12/22 15:51",
+   "dir": "neutral",
+   "strength": 0
+  },
+  {
+   "title": "한은 “내년 연준 2회 긴축…美성장률, AI덕에 2%대 예상”[마켓무버]",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95YTQzS1pPNzBZcHVFY1Nvd0xjWTFHZGM4VnVoQlNMTXVSUkNrUXRtM2R4X2FBVHJ2UVhwejA5MXA4MThfdFFibXEzUlpfWi13RHfSAVNBVV95cUxQUlRjaUE3RnBOS1VVM015WnFtcF9kQlV6MUZrOWdXeEFxNmdGU1JYNGFtUHF5ZmpVNVRjVENUOWRsT2g2NUQ5SE9sdGF5Q01kc1htYw?oc=5",
+   "source": "서울경제",
+   "time": "12/22 14:24",
+   "dir": "up",
+   "strength": 1
   },
   {
    "title": "“내년 1월 연준 금리 인상 없다”…매파 총재들 투표권 상실과 ‘구두 개입’의 숨은 의도 [ 매크로 인사이트]",
