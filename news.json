@@ -1,42 +1,50 @@
 {
- "updated": "2026-12-22 22:07",
+ "updated": "2026-12-23 11:00",
  "summary": {
-  "up": 5,
+  "up": 6,
   "down": 2,
-  "neutral": 3
+  "neutral": 2
  },
  "outlook": {
   "dir": "up",
   "lines": [
-   "상승요인 우세 (상승 5 vs 하락 2).",
+   "상승요인 우세 (상승 6 vs 하락 2).",
    "원화 약세·달러 강세 압력 → 조달비용 상승 방향.",
    "환율 오름세 대비, 필요분 조기 확보 검토."
   ]
  },
  "items": [
   {
-   "title": "[외환-마감] 연말휴가에 거래량 줄고, 환율은 뛰고…6.90원↑",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4zOV9LdE9tcnhGOVlDcWtMNXdPbVhTWGoxSGtzT2FCcnZwSlBMV21FQnJmTGM4U1ZwTWRkRVRvY0QzMGdQZ1RaLXlwRDNhTmZ4MWlYWlF2ODY4MW0zVGtwWjFHcWRWeE5uQTFLVHFFZlE?oc=5",
+   "title": "환율 22원 급등한 날, 블랙록 ETF 달러 매수 계약 2.4조원↑",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2NzBZNFkzTFBibGIta1lSeUJBbkZPZlFfMkZ2TVI4cHJMSlo1LTdOLWZycVFWYmw3dFhCQ3VvR1JnUDY1WDlhVXFlR2IzX2xzMUg3dXdaVnAtbDd4SEcyTGYxd3VkVVRZbjhGSGVPOE0?oc=5",
    "source": "연합인포맥스",
-   "time": "12/22 18:34",
+   "time": "12/23 10:54",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "1인당 GDP 5만달러 넘본다…‘K자 성장’ 숙제",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VbFZ1anFJcERHaklSY003bF9wUnlwbVQ4WU9SN3Q2SzZ0ZDJjaE8yWUpVcWdOVXdUd1NDdXl3X0dlOHRyWXhPUGl2NklGWjhjX2xMcUV3NUh1X1NUR3I5SHBXTUk?oc=5",
+   "source": "서울경제TV",
+   "time": "12/23 08:43",
    "dir": "neutral",
    "strength": 0
   },
   {
-   "title": "코스피, 2%대 하락 마감... 원/달러 환율은 상승",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13MlMzc1hscmYyeVp3NW1WNm1jQUVaNlBtUWVpUzBnZUFSVFhpTEdZOWZHRjQwR3NPNks2dFpIUXZuTDFzTFFYcmRyc3p1QUE5NUdsdUtoVVhNUknSAWBBVV95cUxQdzhSMzROcDNqektaWXFlQ3BjWDIzN3VCcXpyQVFWM0xYbEhCaV95ZUJNcHF6bENmV0dvRl85eVl3SGFXOUg4QVBOUnpmZEcxQWMyTW5mN3B5UnhNeF9ZWE4?oc=5",
-   "source": "연합뉴스",
-   "time": "12/22 15:55",
+   "title": "[뉴욕환시] 달러, PCE 대기·연말 장세에 소폭 약세",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYbUZkajhBYTBzVVNmYi1Ib2p4VHpZbFhMdEtjc3laZU5jNDk5enp5eHZWRzdQRlBBbUxnT3NydHBocGFlUF9iSm5jNkV6WVlHVGp6MWJ1Q2NveEI2dm5aT2tuRHB5a1V6ak9OdEVyQlg?oc=5",
+   "source": "연합인포맥스",
+   "time": "12/23 08:22",
    "dir": "neutral",
    "strength": 0
   },
   {
-   "title": "원·달러 환율, 6.9원 오른 1339.3원 마감",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBHMTdiWkJpMEZrMW1nT1NQemZuZVhRMkZCd2U5TjZCZzlBNHZ5OHRPV2VnVUJ2MldLMlVSZHc1NURkMG96WGRIUmgySXRnaV9pS0k5WmRRbE1iN0tGVGJZetIBeEFVX3lxTE54V20yVW9zdUE1SVBGQ3BkX0gzUDYwSk55Q0NnUUh6eThXV3VQcnd6Rl9XMDh1Y2NvTmJVRzVGTEFGZVhDV05oMzZKdnJtcFk1aHNtSjNCbzhyTmF5N2VmMVd1OWxQZkY0UU5RRnZVYWpFak5qb296VQ?oc=5",
+   "title": "한화證 \"삼전·닉스 다시 달린다…美 연준 내년 1월 마지막 금리 인상\"",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6SWJWMk9TMTBmYVNSYXBXekhQNEYySVlPUl9Pa0JlXzZHRE5POGFoNHZDSG1DbVBCSnZpSFF6UktQMGtRYTd6ZGZuMklKcTMwZ2hMUGUyakh2bW12dW9Hb9IBeEFVX3lxTFBjV0ZKVjlheFFEUGlibkNCTFRvdW1QQk93c1NTdnhfcmRRVGZiVWEyMnJFRmVVRGFVeXl0VXZyd0gzT1NqeFFybWhIbXVrSEI5WEFBRmt1VDEwM25QdGFLYzFTTkk1cmo0Y0ZDVGFZdUV4OEhiU1pvdQ?oc=5",
    "source": "뉴시스",
-   "time": "12/22 15:51",
-   "dir": "neutral",
-   "strength": 0
+   "time": "12/23 08:20",
+   "dir": "up",
+   "strength": 1
   },
   {
    "title": "한은 “내년 연준 2회 긴축…美성장률, AI덕에 2%대 예상”[마켓무버]",
@@ -76,14 +84,6 @@
    "source": "이데일리",
    "time": "12/21 11:39",
    "dir": "down",
-   "strength": 1
-  },
-  {
-   "title": "'매파' 연준에 달러 6주째 강세…환율 1350원대 타진하나[외환브리핑]",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQSEk4aVNia1JEX094My1JSVZNeVU3bHJ4c2cwcEdqNFNXVTF0cWl2NFpKWWh4UWRCamYzdGVmeXVqTlBsOVVpR1lLNjV6UTQ1aWxyOC1BWjUyMXdzdi0yemlUMnZBMU5ESFRwSEtoVURFQmtlNzV6d0xOU095U1l0dw?oc=5",
-   "source": "이데일리",
-   "time": "12/21 08:19",
-   "dir": "up",
    "strength": 1
   },
   {
