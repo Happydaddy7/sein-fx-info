@@ -1,33 +1,57 @@
 {
- "updated": "2026-12-23 12:55",
+ "updated": "2026-12-23 20:01",
  "summary": {
-  "up": 7,
-  "down": 1,
-  "neutral": 2
+  "up": 5,
+  "down": 4,
+  "neutral": 1
  },
  "outlook": {
   "dir": "up",
   "lines": [
-   "상승요인 우세 (상승 7 vs 하락 1).",
+   "상승요인 우세 (상승 5 vs 하락 4).",
    "원화 약세·달러 강세 압력 → 조달비용 상승 방향.",
    "환율 오름세 대비, 필요분 조기 확보 검토."
   ]
  },
  "items": [
   {
-   "title": "[한창헌의 단상] 엔화의 굴욕, 원화는 안전한가",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4dFhVRHI4cUV6X1NITlNFd0RtaHRQU0VRZlAtdTNKWV9xVFBuNk0zNTZwaTBzNFdsT1lPd3JuZm1MM05NdWNJeXVEV25ubUt0c1lJUl9tbXdUT1oxNWYya3hxZkUwUDFYd0R2YXRoeF8?oc=5",
-   "source": "연합인포맥스",
-   "time": "12/23 11:09",
+   "title": "‘킹달러’도 중국에선 맥 못 췄다…위안화 나홀로 강세, 무슨 일이",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oaVN5U09EM2NXMDd0bElzVDM5cHZRZzFfOU9aU21yLW5ZTnhucUgyZm1MODNLbnVMT0FTWnYwMXNQdFEzakc0azVtMXhkX1R6NjEyMm9B?oc=5",
+   "source": "헤럴드경제",
+   "time": "12/23 19:00",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "내년 1인당 GDP 5만 달러 시대 열릴까… 원화 강세에 달렸다",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DZlhmMWxnblc4UjVrVmNjSXdRcU92Zm01TUFudDR1Z0oxREs2emhlVUtha0p0QnlEcHRkQTU4ZDd1MkNtV1pSWVlNcC1kVnlzWElXVjhIUDR3czFWWHJNODJ2dUpBMkpvbHd4VF9R0gFzQVVfeXFMTVcxbWpXVFBIc212QVg0UG04OUN3VnZVRWVrai05UXJzTkFuRVNkUUFvVkNNUTdmX3VIcGdBcUFZR0UzUnBQQVUtYkRYQWF6Sy1zX01HVTlWbHFRSHd4OVUyWVMySVhxSkxjMVExT1dIVEU5OA?oc=5",
+   "source": "한국일보",
+   "time": "12/23 16:22",
+   "dir": "down",
+   "strength": 1
+  },
+  {
+   "title": "원/달러 환율, 코스피 반등에 소폭 하락…1,338.9원",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VTmtPdGRTZHlkNlVPbDBfY282SS1qaU5JcllxM0VOZ3JTTWVMR0RYdEZiTzAyNFF4S2VETWVqZUI5NEpSRW5tYXFfNm5pYUlVU2c?oc=5",
+   "source": "매일경제 마켓",
+   "time": "12/23 16:07",
    "dir": "neutral",
    "strength": 0
   },
   {
-   "title": "하반기 3차례 기준금리 인상…저신용 자영업자 이자부담 20% 뛰었다",
-   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DSjlXVDlJX3dZaGlSRTFLVmhGYlNYVnhvRk5oQW1qcUdvSDhRVVdOU0hqY0pIMFlJRTgzTVNPVE1sZnRLd29jTkltUzRWaGhxUXlHR01n?oc=5",
-   "source": "헤럴드경제",
-   "time": "12/23 11:00",
-   "dir": "up",
+   "title": "달러·원 1338원 '소폭 하락'…외인 코스피 매도 압력 '완화'",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tTzJJaDBjaUllSW9SUklKeXowbXgwb2ZwdVNsbHRkbDdNUy16Ym43a2lHTVpKUDQteE1UU3Q0N1NrMXRGM0dqTTdwMTB1V3lSUWRjb2ZaMzdFTlU?oc=5",
+   "source": "뉴스1",
+   "time": "12/23 15:54",
+   "dir": "down",
+   "strength": 1
+  },
+  {
+   "title": "내년 위안화 강세 지속 전망…골드만삭스 \"달러당 6.3위안\"",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92Vl8tcDZKVjlCLVZkMVZ2VE1jRndaVzdPUHdWWlFhUHl5cjlkU1dSYzZWZzlCOFktMDc1dVppNTJIRkVLbHROUXk2WnY5MjRua0tMYko3dV9kVkNPU2xTQllMX0ZBV3ZXdnFFX1hXeHpJSU01?oc=5",
+   "source": "연합뉴스 한민족센터",
+   "time": "12/23 15:14",
+   "dir": "down",
    "strength": 1
   },
   {
@@ -39,26 +63,10 @@
    "strength": 1
   },
   {
-   "title": "1인당 GDP 5만달러 넘본다…‘K자 성장’ 숙제",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VbFZ1anFJcERHaklSY003bF9wUnlwbVQ4WU9SN3Q2SzZ0ZDJjaE8yWUpVcWdOVXdUd1NDdXl3X0dlOHRyWXhPUGl2NklGWjhjX2xMcUV3NUh1X1NUR3I5SHBXTUk?oc=5",
-   "source": "서울경제TV",
-   "time": "12/23 08:43",
-   "dir": "neutral",
-   "strength": 0
-  },
-  {
    "title": "한화證 \"삼전·닉스 다시 달린다…美 연준 내년 1월 마지막 금리 인상\"",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6SWJWMk9TMTBmYVNSYXBXekhQNEYySVlPUl9Pa0JlXzZHRE5POGFoNHZDSG1DbVBCSnZpSFF6UktQMGtRYTd6ZGZuMklKcTMwZ2hMUGUyakh2bW12dW9Hb9IBeEFVX3lxTFBjV0ZKVjlheFFEUGlibkNCTFRvdW1QQk93c1NTdnhfcmRRVGZiVWEyMnJFRmVVRGFVeXl0VXZyd0gzT1NqeFFybWhIbXVrSEI5WEFBRmt1VDEwM25QdGFLYzFTTkk1cmo0Y0ZDVGFZdUV4OEhiU1pvdQ?oc=5",
    "source": "뉴시스",
    "time": "12/23 08:20",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "한은 “내년 연준 2회 긴축…美성장률, AI덕에 2%대 예상”[마켓무버]",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95YTQzS1pPNzBZcHVFY1Nvd0xjWTFHZGM4VnVoQlNMTXVSUkNrUXRtM2R4X2FBVHJ2UVhwejA5MXA4MThfdFFibXEzUlpfWi13RHfSAVNBVV95cUxQUlRjaUE3RnBOS1VVM015WnFtcF9kQlV6MUZrOWdXeEFxNmdGU1JYNGFtUHF5ZmpVNVRjVENUOWRsT2g2NUQ5SE9sdGF5Q01kc1htYw?oc=5",
-   "source": "서울경제",
-   "time": "12/22 14:24",
    "dir": "up",
    "strength": 1
   },
@@ -79,18 +87,10 @@
    "strength": 1
   },
   {
-   "title": "\"엔 캐리 청산에도 엔화 약세…개입 없다면 달러-엔 180엔\"",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90T2UxeFVPOWpZeEdYYy10cU5adW5rRmlVWFhfZWViR252XzByYlJCN1NrMzFmQ1hzOXdrSFRPdVVyaFhUUFY3TExMMW9YMEY0eFA4ZEd3RXR6aG1TNkVORER2OElKalplWXVCcm8tckw?oc=5",
-   "source": "연합인포맥스",
-   "time": "12/21 13:14",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "\"달러 약세에도 원화는 2027년 추가 약세 유력…반도체·신용이 변수\"",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA3TElsSWZ4Z09BQnVZbmNGdl9NZDVrenNTTm9TSDhmT0kxTm1raXNMMU5ha0FLMWxOdGdrd2x3bHJGX2FhaDdsSWJZVXBtaVNtblpvSU1ZUVkyRHhVRUFBWtIBeEFVX3lxTE5LOC01LTZUMC01YlJqR3dEZUJwRUY5UVlhaGpkQnBkUUM3dXZPRzhSQ1lSOFpYMWl0cmNVdG1wWi1IeHpGbl92d0lIUThHbFd1dExkZXFUTTBDdURWeWxLZVgyM1hHa1FRdW55bV8zOXhTQ3ZaM3locA?oc=5",
-   "source": "뉴시스",
-   "time": "12/20 13:11",
+   "title": "내수 부진에도 금리 인하 주저, 중국 사실상 기준금리 19개월째 동결",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUmwydUExZFNwV1Zxemc2R0RWQmM0Mld5a1k2eTI0b0lSUUdnMGRlTlA3ZEtPWGRJSFQtWnFDQVpmcFVzeXBJTWJNOWdTWkpxWnRPaVB2dFE1T3N6Y0M0YXhybnZFLUt5ck0wNHpHV1VOUHpQRkttWXBjcjd5dVVDWA?oc=5",
+   "source": "이데일리",
+   "time": "12/21 11:39",
    "dir": "down",
    "strength": 1
   }
