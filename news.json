@@ -1,19 +1,35 @@
 {
- "updated": "2026-12-23 11:00",
+ "updated": "2026-12-23 12:55",
  "summary": {
-  "up": 6,
-  "down": 2,
+  "up": 7,
+  "down": 1,
   "neutral": 2
  },
  "outlook": {
   "dir": "up",
   "lines": [
-   "상승요인 우세 (상승 6 vs 하락 2).",
+   "상승요인 우세 (상승 7 vs 하락 1).",
    "원화 약세·달러 강세 압력 → 조달비용 상승 방향.",
    "환율 오름세 대비, 필요분 조기 확보 검토."
   ]
  },
  "items": [
+  {
+   "title": "[한창헌의 단상] 엔화의 굴욕, 원화는 안전한가",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4dFhVRHI4cUV6X1NITlNFd0RtaHRQU0VRZlAtdTNKWV9xVFBuNk0zNTZwaTBzNFdsT1lPd3JuZm1MM05NdWNJeXVEV25ubUt0c1lJUl9tbXdUT1oxNWYya3hxZkUwUDFYd0R2YXRoeF8?oc=5",
+   "source": "연합인포맥스",
+   "time": "12/23 11:09",
+   "dir": "neutral",
+   "strength": 0
+  },
+  {
+   "title": "하반기 3차례 기준금리 인상…저신용 자영업자 이자부담 20% 뛰었다",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5DSjlXVDlJX3dZaGlSRTFLVmhGYlNYVnhvRk5oQW1qcUdvSDhRVVdOU0hqY0pIMFlJRTgzTVNPVE1sZnRLd29jTkltUzRWaGhxUXlHR01n?oc=5",
+   "source": "헤럴드경제",
+   "time": "12/23 11:00",
+   "dir": "up",
+   "strength": 1
+  },
   {
    "title": "환율 22원 급등한 날, 블랙록 ETF 달러 매수 계약 2.4조원↑",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2NzBZNFkzTFBibGIta1lSeUJBbkZPZlFfMkZ2TVI4cHJMSlo1LTdOLWZycVFWYmw3dFhCQ3VvR1JnUDY1WDlhVXFlR2IzX2xzMUg3dXdaVnAtbDd4SEcyTGYxd3VkVVRZbjhGSGVPOE0?oc=5",
@@ -27,14 +43,6 @@
    "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9VbFZ1anFJcERHaklSY003bF9wUnlwbVQ4WU9SN3Q2SzZ0ZDJjaE8yWUpVcWdOVXdUd1NDdXl3X0dlOHRyWXhPUGl2NklGWjhjX2xMcUV3NUh1X1NUR3I5SHBXTUk?oc=5",
    "source": "서울경제TV",
    "time": "12/23 08:43",
-   "dir": "neutral",
-   "strength": 0
-  },
-  {
-   "title": "[뉴욕환시] 달러, PCE 대기·연말 장세에 소폭 약세",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBYbUZkajhBYTBzVVNmYi1Ib2p4VHpZbFhMdEtjc3laZU5jNDk5enp5eHZWRzdQRlBBbUxnT3NydHBocGFlUF9iSm5jNkV6WVlHVGp6MWJ1Q2NveEI2dm5aT2tuRHB5a1V6ak9OdEVyQlg?oc=5",
-   "source": "연합인포맥스",
-   "time": "12/23 08:22",
    "dir": "neutral",
    "strength": 0
   },
@@ -76,14 +84,6 @@
    "source": "연합인포맥스",
    "time": "12/21 13:14",
    "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "내수 부진에도 금리 인하 주저, 중국 사실상 기준금리 19개월째 동결",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUmwydUExZFNwV1Zxemc2R0RWQmM0Mld5a1k2eTI0b0lSUUdnMGRlTlA3ZEtPWGRJSFQtWnFDQVpmcFVzeXBJTWJNOWdTWkpxWnRPaVB2dFE1T3N6Y0M0YXhybnZFLUt5ck0wNHpHV1VOUHpQRkttWXBjcjd5dVVDWA?oc=5",
-   "source": "이데일리",
-   "time": "12/21 11:39",
-   "dir": "down",
    "strength": 1
   },
   {
