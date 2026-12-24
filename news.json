@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 12:58",
+ "updated": "2026-12-24 20:10",
  "summary": {
   "up": 6,
   "down": 2,
@@ -15,20 +15,52 @@
  },
  "items": [
   {
-   "title": "'취임 7개월' 워시 연준 의장 성적표는…독립성 호평·물가와 소통은 과제",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRN2tCUmtLbE5hd0w5NlNKTUM0dUg0MUQxTUJSdTZhZk9kSnRjaUg0Y25fQ0lDOU42NTZpdGxlMmFBUjdIM29sZTNVcENTQlNyN2xEZWRTbW02ZUp5TFJScklaN3pJN0FQcmhrZ0d2MDQ?oc=5",
-   "source": "연합인포맥스",
-   "time": "12/24 11:07",
+   "title": "한국은행 이전 논란, 국가적 ‘대의’와 독립성 [세상읽기]",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rR3g0R3l3NjJ0eWEtRXNQbUxIQ2hiN29NcHY5SmFMM2dXOUU2WEJ1cmNSdFBZYkxqaDNVTWR3RlFWcmV5NWpqeFRUaE9CMEdubEFCa1V6SG5YOXAwWi1faGVvMnhtQQ?oc=5",
+   "source": "한겨레",
+   "time": "12/24 18:49",
    "dir": "neutral",
    "strength": 0
   },
   {
-   "title": "트럼프 \"美 최대 문제는 중국 아닌 연준…금리 세계 최저 수준이어야\"",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5udDRoZjhvbjNCdzY0Y1BRUHlkdEdhWENwaGNBa0x5b0VycTVERjhuaTI4Tzl1NVpTS0NmWFNxanQ1NUNVT1pmUlRCVVVQVVM3MG5KN241Ni1CY0xIcTBoaW00Snh1RWhjNmhyOXQzR1jSAXRBVV95cUxNQjd2Rk5ENEY3ZmFCdFlHdy1OVU1Dclo1R0FORC1XNkZPNUNrY09yZzJGSGU3a211dXFIOE51VWpJWGQyQ2hkMkNDSjBXbFZKXzdUNHROSXpOV2Y5QmUwUGVZblZFTTVYWUEzamxzLUxxeHgxUQ?oc=5",
-   "source": "연합인포맥스",
-   "time": "12/24 10:52",
+   "title": "달러-원 환율, 연휴 앞두고 1,330원대 중반 하락",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9oSDRTdkI5WWpGMWM3VzJaRkhaRWtONHItR25mTUNKZVJuSWhSNzBpTWI1LXJGUHlPaGpETlJaejVvRHFtWkpvY2VTc250VGVrNHBZ0gFYQVVfeXFMTlBUcVR3ejYzNEY1Y0JrUmoxbVJPUVlWTHBmUGVtMkdFUVhNUFM0YXQ3UnlwZ1pnTE10U3d3TE5TUklnRUExdE9vYjhGVjM1eWZhalpJTmpPdQ?oc=5",
+   "source": "SBS Biz",
+   "time": "12/24 17:53",
    "dir": "neutral",
    "strength": 0
+  },
+  {
+   "title": "월가 전문가 \"연준, AI 투자 붐을 경기 과열로 오판…금리 인상은 이중 긴축\"",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1iQndBZ1Vra3NvVzZoSUk0VFB4dHlMUW91cUVDYkFHMzFqVGhWakJfd3g5SE0wNC1pNnlVaXYxa285cmZpck5OVmdnUC15ZkN3X3RLbUh4YTNRbWtFMTlCekpmTDFIcWxKYWpvc2RGNVnSAXRBVV95cUxOaVF1SkIxZTM3RXVYZFZZNmE4YlBCckxoSjR2UFVLSGJjUGE5djZHLXBveHNwNEhwMmdrQm1CZ2VSRS1EalpxY29TM3E2aS1IeXQzUkRqeDFiLUphN1lMNldZVVdncVV4RGt2WDZDeEtVYXdkbw?oc=5",
+   "source": "연합인포맥스",
+   "time": "12/24 17:00",
+   "dir": "up",
+   "strength": 2
+  },
+  {
+   "title": "환율, 유가 상승에도 기업 달러 매도에 9.5원 내린 1,336.1원",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JNkNxbld2LS1OUGh5R3lLaVZHUWw4ZGNUN3F1NWZXN0pYdFkweGswSlY4SFhxLXVyNTRUU19pMHBSVzVTcjBBNWlKeFdxajJSUFE?oc=5",
+   "source": "매일경제 마켓",
+   "time": "12/24 13:54",
+   "dir": "down",
+   "strength": 1
+  },
+  {
+   "title": "美 물가에 연준 또 칼 빼나…월가 10곳 모두 '1월 금리 인상' 전망",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5TzNGSWxqOXluN3pLcGgzMkU2NDd1QkM3LVBsUWVkc252T3ZrM2VOa2NrQTNEdk16MmcyY1NkdTVOY29QYWtpeFZMbGY3NWY5akY00gFYQVVfeXFMTjYyOUpSdXdsdFJRYnp3Uk03c3pXcTh2T2FoUDljXzVaRlBtb2VWVVZxZHBMcG9PMnlyNVloTGdtSnYtSGRKUFEtR0lHeW1wNVZPZmstV1JfWQ?oc=5",
+   "source": "SBS Biz",
+   "time": "12/24 13:44",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "PCE 확인한 美연준, 다음 기준금리 인상 시점은? [직설]",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nOUh5YUhjRElKcjExbHFjU2diNDhtY2VOeWdiUWVMM2tBZ2E2Z21Zdm1LcVBUcnAya2RXMzdWTjg1RWNnZEVXTE1WSFVCNEpzWVQw0gFYQVVfeXFMT0RUamp4ODhLOURUd29GN2pVVER6MGVpdU04bWpGV2pOTXBQNzBGTmxfUWdZMkZfdG1pd0pKU1VzaGF3dUlzaXY3cUthbWZRN3JnVklqZUdKaA?oc=5",
+   "source": "SBS Biz",
+   "time": "12/24 09:51",
+   "dir": "up",
+   "strength": 1
   },
   {
    "title": "\"연준 금리 인상에 S&P500 내년 상반기 더 하락할 수도…배당주·금 등 주목\"",
@@ -47,14 +79,6 @@
    "strength": 1
   },
   {
-   "title": "내년 1인당 GDP 5만 달러 시대 열릴까… 원화 강세에 달렸다",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DZlhmMWxnblc4UjVrVmNjSXdRcU92Zm01TUFudDR1Z0oxREs2emhlVUtha0p0QnlEcHRkQTU4ZDd1MkNtV1pSWVlNcC1kVnlzWElXVjhIUDR3czFWWHJNODJ2dUpBMkpvbHd4VF9R0gFzQVVfeXFMTVcxbWpXVFBIc212QVg0UG04OUN3VnZVRWVrai05UXJzTkFuRVNkUUFvVkNNUTdmX3VIcGdBcUFZR0UzUnBQQVUtYkRYQWF6Sy1zX01HVTlWbHFRSHd4OVUyWVMySVhxSkxjMVExT1dIVEU5OA?oc=5",
-   "source": "한국일보",
-   "time": "12/23 16:22",
-   "dir": "down",
-   "strength": 1
-  },
-  {
    "title": "내년 위안화 강세 지속 전망…골드만삭스 \"달러당 6.3위안\"",
    "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92Vl8tcDZKVjlCLVZkMVZ2VE1jRndaVzdPUHdWWlFhUHl5cjlkU1dSYzZWZzlCOFktMDc1dVppNTJIRkVLbHROUXk2WnY5MjRua0tMYko3dV9kVkNPU2xTQllMX0ZBV3ZXdnFFX1hXeHpJSU01?oc=5",
    "source": "연합뉴스 한민족센터",
@@ -63,34 +87,10 @@
    "strength": 1
   },
   {
-   "title": "환율 22원 급등한 날, 블랙록 ETF 달러 매수 계약 2.4조원↑",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA2NzBZNFkzTFBibGIta1lSeUJBbkZPZlFfMkZ2TVI4cHJMSlo1LTdOLWZycVFWYmw3dFhCQ3VvR1JnUDY1WDlhVXFlR2IzX2xzMUg3dXdaVnAtbDd4SEcyTGYxd3VkVVRZbjhGSGVPOE0?oc=5",
-   "source": "연합인포맥스",
-   "time": "12/23 10:54",
-   "dir": "up",
-   "strength": 1
-  },
-  {
    "title": "한화證 \"삼전·닉스 다시 달린다…美 연준 내년 1월 마지막 금리 인상\"",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB6SWJWMk9TMTBmYVNSYXBXekhQNEYySVlPUl9Pa0JlXzZHRE5POGFoNHZDSG1DbVBCSnZpSFF6UktQMGtRYTd6ZGZuMklKcTMwZ2hMUGUyakh2bW12dW9Hb9IBeEFVX3lxTFBjV0ZKVjlheFFEUGlibkNCTFRvdW1QQk93c1NTdnhfcmRRVGZiVWEyMnJFRmVVRGFVeXl0VXZyd0gzT1NqeFFybWhIbXVrSEI5WEFBRmt1VDEwM25QdGFLYzFTTkk1cmo0Y0ZDVGFZdUV4OEhiU1pvdQ?oc=5",
    "source": "뉴시스",
    "time": "12/23 08:20",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "엘-에리언 \"연준 인사들, 1월 금리 인상 기대 강화…정책 딜레마 심화\"",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zR1ZZUklRRkpCTVdPREdGQkdyelhRQU5fa3BoQTVQU1VDeHVWX0lfQnNyckRncVBWa1FwOUlwb0d4b05ReFNidWEzZjNLWFg1WTFhSnRXUGlkbHNxNUpRbmZzN0pXNE5SelpFRkVkaHA?oc=5",
-   "source": "연합인포맥스",
-   "time": "12/21 16:11",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "\"엔 캐리 청산에도 엔화 약세…개입 없다면 달러-엔 180엔\"",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90T2UxeFVPOWpZeEdYYy10cU5adW5rRmlVWFhfZWViR252XzByYlJCN1NrMzFmQ1hzOXdrSFRPdVVyaFhUUFY3TExMMW9YMEY0eFA4ZEd3RXR6aG1TNkVORER2OElKalplWXVCcm8tckw?oc=5",
-   "source": "연합인포맥스",
-   "time": "12/21 13:14",
    "dir": "up",
    "strength": 1
   }
