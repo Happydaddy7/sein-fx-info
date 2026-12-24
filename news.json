@@ -1,19 +1,43 @@
 {
- "updated": "2026-12-23 20:01",
+ "updated": "2026-12-24 11:18",
  "summary": {
-  "up": 5,
-  "down": 4,
-  "neutral": 1
+  "up": 6,
+  "down": 2,
+  "neutral": 2
  },
  "outlook": {
   "dir": "up",
   "lines": [
-   "상승요인 우세 (상승 5 vs 하락 4).",
+   "상승요인 우세 (상승 6 vs 하락 2).",
    "원화 약세·달러 강세 압력 → 조달비용 상승 방향.",
    "환율 오름세 대비, 필요분 조기 확보 검토."
   ]
  },
  "items": [
+  {
+   "title": "'취임 7개월' 워시 연준 의장 성적표는…독립성 호평·물가와 소통은 과제",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBRN2tCUmtLbE5hd0w5NlNKTUM0dUg0MUQxTUJSdTZhZk9kSnRjaUg0Y25fQ0lDOU42NTZpdGxlMmFBUjdIM29sZTNVcENTQlNyN2xEZWRTbW02ZUp5TFJScklaN3pJN0FQcmhrZ0d2MDQ?oc=5",
+   "source": "연합인포맥스",
+   "time": "12/24 11:07",
+   "dir": "neutral",
+   "strength": 0
+  },
+  {
+   "title": "트럼프 \"美 최대 문제는 중국 아닌 연준…금리 세계 최저 수준이어야\"",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5udDRoZjhvbjNCdzY0Y1BRUHlkdEdhWENwaGNBa0x5b0VycTVERjhuaTI4Tzl1NVpTS0NmWFNxanQ1NUNVT1pmUlRCVVVQVVM3MG5KN241Ni1CY0xIcTBoaW00Snh1RWhjNmhyOXQzR1jSAXRBVV95cUxNQjd2Rk5ENEY3ZmFCdFlHdy1OVU1Dclo1R0FORC1XNkZPNUNrY09yZzJGSGU3a211dXFIOE51VWpJWGQyQ2hkMkNDSjBXbFZKXzdUNHROSXpOV2Y5QmUwUGVZblZFTTVYWUEzamxzLUxxeHgxUQ?oc=5",
+   "source": "연합인포맥스",
+   "time": "12/24 10:52",
+   "dir": "neutral",
+   "strength": 0
+  },
+  {
+   "title": "\"연준 금리 인상에 S&P500 내년 상반기 더 하락할 수도…배당주·금 등 주목\"",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8wS1A0OHFDRUpQTURiOHdZYVd5RG9DUmNZaks4bGtwRUdrcmotNWd1M0VKY0Utd2pkWmxEVzBVSjV6Z0VWMTd1a2FjNkdUT09Qa0Q0VVN6TnFyRWp6UDdIR2xaTVRSOFJEYm1XbS14SkM?oc=5",
+   "source": "연합인포맥스",
+   "time": "12/24 09:24",
+   "dir": "up",
+   "strength": 1
+  },
   {
    "title": "‘킹달러’도 중국에선 맥 못 췄다…위안화 나홀로 강세, 무슨 일이",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oaVN5U09EM2NXMDd0bElzVDM5cHZRZzFfOU9aU21yLW5ZTnhucUgyZm1MODNLbnVMT0FTWnYwMXNQdFEzakc0azVtMXhkX1R6NjEyMm9B?oc=5",
@@ -27,22 +51,6 @@
    "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1DZlhmMWxnblc4UjVrVmNjSXdRcU92Zm01TUFudDR1Z0oxREs2emhlVUtha0p0QnlEcHRkQTU4ZDd1MkNtV1pSWVlNcC1kVnlzWElXVjhIUDR3czFWWHJNODJ2dUpBMkpvbHd4VF9R0gFzQVVfeXFMTVcxbWpXVFBIc212QVg0UG04OUN3VnZVRWVrai05UXJzTkFuRVNkUUFvVkNNUTdmX3VIcGdBcUFZR0UzUnBQQVUtYkRYQWF6Sy1zX01HVTlWbHFRSHd4OVUyWVMySVhxSkxjMVExT1dIVEU5OA?oc=5",
    "source": "한국일보",
    "time": "12/23 16:22",
-   "dir": "down",
-   "strength": 1
-  },
-  {
-   "title": "원/달러 환율, 코스피 반등에 소폭 하락…1,338.9원",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5VTmtPdGRTZHlkNlVPbDBfY282SS1qaU5JcllxM0VOZ3JTTWVMR0RYdEZiTzAyNFF4S2VETWVqZUI5NEpSRW5tYXFfNm5pYUlVU2c?oc=5",
-   "source": "매일경제 마켓",
-   "time": "12/23 16:07",
-   "dir": "neutral",
-   "strength": 0
-  },
-  {
-   "title": "달러·원 1338원 '소폭 하락'…외인 코스피 매도 압력 '완화'",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8tTzJJaDBjaUllSW9SUklKeXowbXgwb2ZwdVNsbHRkbDdNUy16Ym43a2lHTVpKUDQteE1UU3Q0N1NrMXRGM0dqTTdwMTB1V3lSUWRjb2ZaMzdFTlU?oc=5",
-   "source": "뉴스1",
-   "time": "12/23 15:54",
    "dir": "down",
    "strength": 1
   },
@@ -71,14 +79,6 @@
    "strength": 1
   },
   {
-   "title": "“내년 1월 연준 금리 인상 없다”…매파 총재들 투표권 상실과 ‘구두 개입’의 숨은 의도 [ 매크로 인사이트]",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE51X2pkMndwdDk1TUlEQ0VubEVBaVFxbWU3OEdlb3MtRFY2Z3NoLWNXRDBFejJJZzBFNVV0WEJ3WE1qcE1LOU82eEpUanNuazliUkxJYkt1bGdvZXZfdmhvdkJkLXdySGc3M1JTaUFTUnBtZnVVaDRN?oc=5",
-   "source": "한국경제TV",
-   "time": "12/21 19:00",
-   "dir": "up",
-   "strength": 2
-  },
-  {
    "title": "엘-에리언 \"연준 인사들, 1월 금리 인상 기대 강화…정책 딜레마 심화\"",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0zR1ZZUklRRkpCTVdPREdGQkdyelhRQU5fa3BoQTVQU1VDeHVWX0lfQnNyckRncVBWa1FwOUlwb0d4b05ReFNidWEzZjNLWFg1WTFhSnRXUGlkbHNxNUpRbmZzN0pXNE5SelpFRkVkaHA?oc=5",
    "source": "연합인포맥스",
@@ -87,11 +87,11 @@
    "strength": 1
   },
   {
-   "title": "내수 부진에도 금리 인하 주저, 중국 사실상 기준금리 19개월째 동결",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPUmwydUExZFNwV1Zxemc2R0RWQmM0Mld5a1k2eTI0b0lSUUdnMGRlTlA3ZEtPWGRJSFQtWnFDQVpmcFVzeXBJTWJNOWdTWkpxWnRPaVB2dFE1T3N6Y0M0YXhybnZFLUt5ck0wNHpHV1VOUHpQRkttWXBjcjd5dVVDWA?oc=5",
-   "source": "이데일리",
-   "time": "12/21 11:39",
-   "dir": "down",
+   "title": "\"엔 캐리 청산에도 엔화 약세…개입 없다면 달러-엔 180엔\"",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE90T2UxeFVPOWpZeEdYYy10cU5adW5rRmlVWFhfZWViR252XzByYlJCN1NrMzFmQ1hzOXdrSFRPdVVyaFhUUFY3TExMMW9YMEY0eFA4ZEd3RXR6aG1TNkVORER2OElKalplWXVCcm8tckw?oc=5",
+   "source": "연합인포맥스",
+   "time": "12/21 13:14",
+   "dir": "up",
    "strength": 1
   }
  ]
