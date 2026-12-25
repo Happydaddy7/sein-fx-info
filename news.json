@@ -1,19 +1,27 @@
 {
- "updated": "2026-12-25 12:44",
+ "updated": "2026-12-25 20:12",
  "summary": {
-  "up": 7,
-  "down": 3,
+  "up": 6,
+  "down": 4,
   "neutral": 0
  },
  "outlook": {
   "dir": "up",
   "lines": [
-   "상승요인 우세 (상승 7 vs 하락 3).",
+   "상승요인 우세 (상승 6 vs 하락 4).",
    "원화 약세·달러 강세 압력 → 조달비용 상승 방향.",
    "환율 오름세 대비, 필요분 조기 확보 검토."
   ]
  },
  "items": [
+  {
+   "title": "[올댓차이나] 미중 무역휴전 연장에 위안화 강세…1달러=6.67위안대 급등",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1ua3lHTXVmbzNxVGpnNVYycV8wOWVyVV9Id1FRTmxlLU9qOFczNGRKckY3dV9uWXN4d0pEbjFrTTM0SVVha3M5d1VYRHNwZWhPWGhqTDEyR210c1BSc2ItYmpJYmpFT3hrX1loOE9LSzZPV19ad0F6SdIBeEFVX3lxTE1ua3lHTXVmbzNxVGpnNVYycV8wOWVyVV9Id1FRTmxlLU9qOFczNGRKckY3dV9uWXN4d0pEbjFrTTM0SVVha3M5d1VYRHNwZWhPWGhqTDEyR210c1BSc2ItYmpJYmpFT3hrX1loOE9LSzZPV19ad0F6SQ?oc=5",
+   "source": "뉴시스",
+   "time": "12/25 18:09",
+   "dir": "down",
+   "strength": 1
+  },
   {
    "title": "월가 “미 연준 내년 1월 금리 인상” 예상…한은에도 압박요인 될 듯",
    "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE11NjB0NEdobHBYSVBHNDl0MjJyUlNzSE9WbXBLS0tqSm5wNzh5MlV1RXJUNTMxbWdxU3VBTUZ2cWRLSWlER2hFT29tdldHTkFZc1djOHdTTXhnOVZtUVpWa3B2VGJoMkJOMmJ5bjhHakZsQQ?oc=5",
@@ -55,22 +63,6 @@
    "strength": 2
   },
   {
-   "title": "환율, 유가 상승에도 기업 달러 매도에 9.5원 내린 1,336.1원",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9JNkNxbld2LS1OUGh5R3lLaVZHUWw4ZGNUN3F1NWZXN0pYdFkweGswSlY4SFhxLXVyNTRUU19pMHBSVzVTcjBBNWlKeFdxajJSUFE?oc=5",
-   "source": "매일경제 마켓",
-   "time": "12/24 13:54",
-   "dir": "down",
-   "strength": 1
-  },
-  {
-   "title": "美 물가에 연준 또 칼 빼나…월가 10곳 모두 '1월 금리 인상' 전망",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA5TzNGSWxqOXluN3pLcGgzMkU2NDd1QkM3LVBsUWVkc252T3ZrM2VOa2NrQTNEdk16MmcyY1NkdTVOY29QYWtpeFZMbGY3NWY5akY00gFYQVVfeXFMTjYyOUpSdXdsdFJRYnp3Uk03c3pXcTh2T2FoUDljXzVaRlBtb2VWVVZxZHBMcG9PMnlyNVloTGdtSnYtSGRKUFEtR0lHeW1wNVZPZmstV1JfWQ?oc=5",
-   "source": "SBS Biz",
-   "time": "12/24 13:44",
-   "dir": "up",
-   "strength": 1
-  },
-  {
    "title": "PCE 확인한 美연준, 다음 기준금리 인상 시점은? [직설]",
    "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5nOUh5YUhjRElKcjExbHFjU2diNDhtY2VOeWdiUWVMM2tBZ2E2Z21Zdm1LcVBUcnAya2RXMzdWTjg1RWNnZEVXTE1WSFVCNEpzWVQw0gFYQVVfeXFMT0RUamp4ODhLOURUd29GN2pVVER6MGVpdU04bWpGV2pOTXBQNzBGTmxfUWdZMkZfdG1pd0pKU1VzaGF3dUlzaXY3cUthbWZRN3JnVklqZUdKaA?oc=5",
    "source": "SBS Biz",
@@ -92,6 +84,14 @@
    "source": "헤럴드경제",
    "time": "12/23 19:00",
    "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "내년 위안화 강세 지속 전망…골드만삭스 \"달러당 6.3위안\"",
+   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92Vl8tcDZKVjlCLVZkMVZ2VE1jRndaVzdPUHdWWlFhUHl5cjlkU1dSYzZWZzlCOFktMDc1dVppNTJIRkVLbHROUXk2WnY5MjRua0tMYko3dV9kVkNPU2xTQllMX0ZBV3ZXdnFFX1hXeHpJSU01?oc=5",
+   "source": "연합뉴스 한민족센터",
+   "time": "12/23 15:14",
+   "dir": "down",
    "strength": 1
   }
  ]
