@@ -1,19 +1,27 @@
 {
- "updated": "2026-12-25 11:16",
+ "updated": "2026-12-25 12:44",
  "summary": {
-  "up": 6,
-  "down": 4,
+  "up": 7,
+  "down": 3,
   "neutral": 0
  },
  "outlook": {
   "dir": "up",
   "lines": [
-   "상승요인 우세 (상승 6 vs 하락 4).",
+   "상승요인 우세 (상승 7 vs 하락 3).",
    "원화 약세·달러 강세 압력 → 조달비용 상승 방향.",
    "환율 오름세 대비, 필요분 조기 확보 검토."
   ]
  },
  "items": [
+  {
+   "title": "월가 “미 연준 내년 1월 금리 인상” 예상…한은에도 압박요인 될 듯",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE11NjB0NEdobHBYSVBHNDl0MjJyUlNzSE9WbXBLS0tqSm5wNzh5MlV1RXJUNTMxbWdxU3VBTUZ2cWRLSWlER2hFT29tdldHTkFZc1djOHdTTXhnOVZtUVpWa3B2VGJoMkJOMmJ5bjhHakZsQQ?oc=5",
+   "source": "한겨레",
+   "time": "12/25 11:30",
+   "dir": "up",
+   "strength": 1
+  },
   {
    "title": "[외환] 미중 무역 휴전 연장에 달러 약세…1,330원 중반대 거래",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9ISE9tT19HT19hejNlenQzblViaXhHVG9xdWVpVDBQLV9USVBMLVZIRmUzUmRkV19oNjBDRm5XNFZjemdDaVEzM1hVX3FSOGdPbWpyeXJIY0Z4SF8zaEV6dzYxam1SY3JMRWt2WVo1TXU?oc=5",
@@ -84,14 +92,6 @@
    "source": "헤럴드경제",
    "time": "12/23 19:00",
    "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "내년 위안화 강세 지속 전망…골드만삭스 \"달러당 6.3위안\"",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE92Vl8tcDZKVjlCLVZkMVZ2VE1jRndaVzdPUHdWWlFhUHl5cjlkU1dSYzZWZzlCOFktMDc1dVppNTJIRkVLbHROUXk2WnY5MjRua0tMYko3dV9kVkNPU2xTQllMX0ZBV3ZXdnFFX1hXeHpJSU01?oc=5",
-   "source": "연합뉴스 한민족센터",
-   "time": "12/23 15:14",
-   "dir": "down",
    "strength": 1
   }
  ]
