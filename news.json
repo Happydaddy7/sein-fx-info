@@ -1,19 +1,35 @@
 {
- "updated": "2026-12-28 10:58",
+ "updated": "2026-12-28 12:46",
  "summary": {
-  "up": 3,
-  "down": 2,
+  "up": 2,
+  "down": 3,
   "neutral": 5
  },
  "outlook": {
   "dir": "neutral",
   "lines": [
-   "상승·하락 요인 혼재 (상승 3 vs 하락 2).",
+   "상승·하락 요인 혼재 (상승 2 vs 하락 3).",
    "뚜렷한 방향성 없이 등락 반복 가능성.",
    "평소 페이스 유지하며 지표 발표 주시."
   ]
  },
  "items": [
+  {
+   "title": "트럼프 \"中·러 아닌 연준이 美 최대의 적\"…금리 인하 재차 압박",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94SXRNQy1lZDhCMEZ3ZGZGekRtVUVDbDgtdmZPS2ZJVXJXVVE4RzF3cTJ6ekl5WmJKaXl3WFFDdDhNRERic0pVTkE1c2F5Tmk5NEZCR2psNFRNNG9HWlNRbNIBeEFVX3lxTE5pT2lidkdId3p0NVFfUF9jeS1GQThzbHdaR1RiejRnR1pXU3A1UEhrMUJFMXJaenFCU0VaQVpyVTBCcnpUZ3hKWWVJS3NOZmthSkM1c3ZGNDk5eUxNVWNQcWNtbFdtWVdKTzlkX3BYWFh4RlNPUVVUSg?oc=5",
+   "source": "뉴시스",
+   "time": "12/28 12:40",
+   "dir": "down",
+   "strength": 1
+  },
+  {
+   "title": "[올댓차이나] 위안화 기준치 1달러=6.7017위안…0.019% 절하",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xX01jNlY1bmVEZlp0Ry00cEtKeUFpa09BeUxOeDZOcXZNQ2NkZ0Q2S0YzaS0zajhmZ2k4dlJoMW9scUNqeFc2Mkw5ZGJweUJzZjQzR29lWDZwc0NMaGNTctIBeEFVX3lxTE1pMWRUT0p6ZXZfb3NSTnJvZWV0UmU4ZXl6MG00d01WZUhnTUM4c1psc3BTWFBsSGhiMk9faE80YVU2Y1A4SFU4RjgzcXd0U2pMbzE5M3lFU0xHWF9HdTJzcEd1TkozT3F2WGM0Z2oyanhNZVpjVDMwLQ?oc=5",
+   "source": "뉴시스",
+   "time": "12/28 10:49",
+   "dir": "neutral",
+   "strength": 0
+  },
   {
    "title": "트럼프 ″美 최대 적은 中·러시아 아닌 연준…세계 최저금리 돼야″",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jUFh5M05uYjA0RzczV2xjV2cxMEhTb09SRzk2bDBhSFhYNV9iTEJpV2U1LTNnVGZPdUpSNzlFRTRmN0VQNWlPTVZtTWt5RXhiSkxhd3NvSV9HUQ?oc=5",
@@ -47,14 +63,6 @@
    "strength": 0
   },
   {
-   "title": "트럼프 \"연준은 美 최대의 적…금리, 세계에서 가장 낮아야\"(상보)",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56Q2tsZTV2Z2Z3QnlpWjVpWXRtOWl4ZTZmN0dfMkNVeHBuSGhUejhTYXRRcG1pZnNPc3MwaW51NEQyell0M0FOQ3c1ejF3Y1FOZ3VCaHZmMHhuZkl6NGp2OXBzYzVRMjZjSThHVGZfUHI?oc=5",
-   "source": "연합인포맥스",
-   "time": "12/28 09:32",
-   "dir": "neutral",
-   "strength": 0
-  },
-  {
    "title": "\"확전·고유가 없으면 하반기 달러 약세\"…내년 외환시장 시나리오",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfVloxLTJmLXlTNlZjdmJZMy1UZnZRVC1OOUdlT1pJUXhZenhVUWs5bk1xal9aTHVQWm14QlRzWE9WUkVPUWF4NFl6VDZNbS01UFUzeFBzRE5wRkhCV3NKWNIBeEFVX3lxTFB0VmM5SElidWtxSlNLSl9sSjdkaFpIZDhXZFVjNkQxT2dIXzR5dTNUVnZIS18yeXpCNjAxanVnQXFnN21nOEJCVWJFRGE5Sl9EQi1aRW4xT0k1NkdWN09aU2VvMVF5QUpIUHZtZkhJeDlFWlN1X05wSg?oc=5",
    "source": "뉴시스",
@@ -84,14 +92,6 @@
    "source": "뉴시스",
    "time": "12/25 18:09",
    "dir": "down",
-   "strength": 1
-  },
-  {
-   "title": "월가 “미 연준 내년 1월 금리 인상” 예상…한은에도 압박요인 될 듯",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE11NjB0NEdobHBYSVBHNDl0MjJyUlNzSE9WbXBLS0tqSm5wNzh5MlV1RXJUNTMxbWdxU3VBTUZ2cWRLSWlER2hFT29tdldHTkFZc1djOHdTTXhnOVZtUVpWa3B2VGJoMkJOMmJ5bjhHakZsQQ?oc=5",
-   "source": "한겨레",
-   "time": "12/25 11:30",
-   "dir": "up",
    "strength": 1
   }
  ]
