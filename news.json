@@ -1,19 +1,59 @@
 {
- "updated": "2026-12-28 12:46",
+ "updated": "2026-12-28 21:38",
  "summary": {
-  "up": 2,
-  "down": 3,
-  "neutral": 5
+  "up": 5,
+  "down": 2,
+  "neutral": 3
  },
  "outlook": {
-  "dir": "neutral",
+  "dir": "up",
   "lines": [
-   "상승·하락 요인 혼재 (상승 2 vs 하락 3).",
-   "뚜렷한 방향성 없이 등락 반복 가능성.",
-   "평소 페이스 유지하며 지표 발표 주시."
+   "상승요인 우세 (상승 5 vs 하락 2).",
+   "원화 약세·달러 강세 압력 → 조달비용 상승 방향.",
+   "환율 오름세 대비, 필요분 조기 확보 검토."
   ]
  },
  "items": [
+  {
+   "title": "미 쿠바 공습에 원·달러 환율 1,340선 돌파",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaOFpqeFVGNEFOeldPYzFlVDNibnZCODI1UGJKRy1IQVo4ZzVXTU4tbDJEdmZwSlZRXzFod3A0YXdCUm9hV0NOaVpjTFBoS2lrb1Nqdk1GeEZXQVdtanU2aUJ4dlI4dVE?oc=5",
+   "source": "연합뉴스TV",
+   "time": "12/28 20:51",
+   "dir": "neutral",
+   "strength": 0
+  },
+  {
+   "title": "엔·달러 환율 한때 162엔대 후반…미일 공동 개입 후 최고",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82SWp5c1YyTlJpNWlnRWhXWDZDdjcySXAzNEJBaFRiRURNZzJFWWVXMk4wcjhLN0tIaksybzZJMThSUUNvUmRqTGY2cXFCN3JlM3JqQW92VmU4S3VkOWxwQtIBeEFVX3lxTE4tX0lEUHZ6U3VpTThUczR2SUR4QXl0eGt4cmFxVHEwLVlmcjgzVkZaVzdkUmxDOUZXeXFQQTI2ek9yVGMwRTNGUngxYy1WQlAtRVlFR2FlU2JhZ1FfWFZ4UFZ2NmF4d0JMZFozd3dRQTF4eFFObVAtSg?oc=5",
+   "source": "뉴시스",
+   "time": "12/28 17:26",
+   "dir": "neutral",
+   "strength": 0
+  },
+  {
+   "title": "쿠바 공습에 원/달러 환율 1,340원 넘어",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE13MWt5VnhsLXRIWkF3S09jUENyTC11T1NBM2RDUlZtYzNFcUNFR2VwcjZiWlRNRWdUbkRCX2hDcnl2V2ZHdVFuc09NTHVtSWtJQ0FmSmJOMUlPTl9hYm5yUWQzUUdSMDR5bEIzWGlMbEotYTNGVGfSAXZBVV95cUxNOEg4T2F0WWFfY3pNRVZaS2pRcWpWSGx2a0xOWHBwVXdNWlo1MUsxNWRpSjE5UlJBQllheXYwNDZsSW9PR0F2ZkxuNWk0VXVTb0hXcXVoRmp4ZXV3WWhyR2NqLTJtWTdkQzZoeWtDRVZrcW54NFRB?oc=5",
+   "source": "MBC 뉴스",
+   "time": "12/28 17:17",
+   "dir": "neutral",
+   "strength": 0
+  },
+  {
+   "title": "21년 만에 연준 1월 금리 인상하나…월가 ‘오버킬’ 경계주의보[마켓무버]",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvZkRremJ4UUlyLTF0NFB3ZXZfM1o1TzRIQ183ajJrc3Bra3R0Q0k5MUh6X0hlTnVDRU40bU1lRzN4TFpTTFVvUjlhUnRHaUd0dmfSAVNBVV95cUxPOERVaGZ6VFNQRmQ2RXpmYlNaWEE5eVNSVndQcXpVbHpaaTdoNmRiVDA0VzdzU0NaWDZNdHhBYW5hMl92MjlKbU9qQW1YUEdJQWNkSQ?oc=5",
+   "source": "서울경제",
+   "time": "12/28 15:51",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "트럼프 “연준은 美 최대의 적”…금리 인상 18일 만에 또 인하 압박",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQamJEN0RiZWhvM3REakQtdGxrMlFTY0ZkOWFaVlQ2ZnBOY3psNVBkcFQyN1VsMVJUY2lkNmVZNFFBaEpxM3dRX09TNktIamZ4Ykw0SERvYUVNZHlDSVRPSUpvRjNKTjA3V3hQczg1dFVya2ZDWGFFa3RXTFh6U3FCbA?oc=5",
+   "source": "이데일리",
+   "time": "12/28 15:41",
+   "dir": "up",
+   "strength": 1
+  },
   {
    "title": "트럼프 \"中·러 아닌 연준이 美 최대의 적\"…금리 인하 재차 압박",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94SXRNQy1lZDhCMEZ3ZGZGekRtVUVDbDgtdmZPS2ZJVXJXVVE4RzF3cTJ6ekl5WmJKaXl3WFFDdDhNRERic0pVTkE1c2F5Tmk5NEZCR2psNFRNNG9HWlNRbNIBeEFVX3lxTE5pT2lidkdId3p0NVFfUF9jeS1GQThzbHdaR1RiejRnR1pXU3A1UEhrMUJFMXJaenFCU0VaQVpyVTBCcnpUZ3hKWWVJS3NOZmthSkM1c3ZGNDk5eUxNVWNQcWNtbFdtWVdKTzlkX3BYWFh4RlNPUVVUSg?oc=5",
@@ -23,44 +63,12 @@
    "strength": 1
   },
   {
-   "title": "[올댓차이나] 위안화 기준치 1달러=6.7017위안…0.019% 절하",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0xX01jNlY1bmVEZlp0Ry00cEtKeUFpa09BeUxOeDZOcXZNQ2NkZ0Q2S0YzaS0zajhmZ2k4dlJoMW9scUNqeFc2Mkw5ZGJweUJzZjQzR29lWDZwc0NMaGNTctIBeEFVX3lxTE1pMWRUT0p6ZXZfb3NSTnJvZWV0UmU4ZXl6MG00d01WZUhnTUM4c1psc3BTWFBsSGhiMk9faE80YVU2Y1A4SFU4RjgzcXd0U2pMbzE5M3lFU0xHWF9HdTJzcEd1TkozT3F2WGM0Z2oyanhNZVpjVDMwLQ?oc=5",
-   "source": "뉴시스",
-   "time": "12/28 10:49",
-   "dir": "neutral",
-   "strength": 0
-  },
-  {
-   "title": "트럼프 ″美 최대 적은 中·러시아 아닌 연준…세계 최저금리 돼야″",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9jUFh5M05uYjA0RzczV2xjV2cxMEhTb09SRzk2bDBhSFhYNV9iTEJpV2U1LTNnVGZPdUpSNzlFRTRmN0VQNWlPTVZtTWt5RXhiSkxhd3NvSV9HUQ?oc=5",
-   "source": "파이낸셜뉴스",
-   "time": "12/28 10:43",
-   "dir": "neutral",
-   "strength": 0
-  },
-  {
-   "title": "[주간 뉴욕증시] 올해 마지막 거래 주간…FOMC 의사록·산타 랠리 주목",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAydV9tM2lJemRQMzdXajhNTXpWMHg5RjE1ZDRYNWJ5UkxacDNEZmVaOTJQQmRrMVF0ZmpNbEdyZTBCUG5LckZhUkdqYy0wMklhQ0ZFaXZnRWtsZ1NKR29keNIBeEFVX3lxTFBuWmF3N1EyM2VxRTdIVVNMbHg4UWhRSlZ3Y2xBaTRhZ3cwcUszamxSSGtUSk5ZMVZLUjluMXBHbkh5OGhpNGdhbWxSTHlKQTlGNEo2bXZ0RzA4aEdxdlRlWUhzUlVpZDlQb1VRLW1KTWRFb0IxazYzMw?oc=5",
-   "source": "뉴시스",
-   "time": "12/28 10:06",
-   "dir": "neutral",
-   "strength": 0
-  },
-  {
-   "title": "원·달러 환율, 1330원대 중반 등락",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBiY0t3MXhSYUtVc0NtVnVOdHJiYUs3S2l5M2RyS290Y1FHLVdSNkg0UUdnclVYWnBkaHVDVDNhaEZXU1VURUhCRUl4QlZZNGNxbzY5LW5iN2ExMUlVYUd2c9IBeEFVX3lxTFAyaDJ2TmNJc3puaHlPYjhEc2lmbGEydks2THkwaWJ6dGI5ZTBhTXFsejhzX3g2MVJsaVNKUkZmZWQ4VW4xYmJqSG85OW9lQnUxYW9Ka25mMVZuUTd5cU44S2QtamFENUFwSUk0bmc5LUd4NWVZQnUzLQ?oc=5",
-   "source": "뉴시스",
-   "time": "12/28 09:45",
-   "dir": "neutral",
-   "strength": 0
-  },
-  {
-   "title": "달러·원 환율, 1335원선 보합…미중 반도체 갈등 경계",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBTWUpyd2lrQm9UU202ZzFDcFBldE1ZRkZrMEJZbUFZR1ZaM0FydDh5eFRjTlViYTdtbmVEa1BXV0JEN1p6OEcwVUE4b3R5WF82aXlrWnpoTGdHWUk?oc=5",
-   "source": "뉴스1",
-   "time": "12/28 09:42",
-   "dir": "neutral",
-   "strength": 0
+   "title": "한은 \"대내외 여건 따라 기준금리 인상 시기·속도 결정\"",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9qWUpUdE1BT0wwRGs2YnZFcFI2d1JnZjZGZzRoZ01SNXdJSUhBb2dxYnNNYVd2Mml0aHdfc3VLOG13cWxwRnB2TW5STXJKQ2NnUGc?oc=5",
+   "source": "매일경제 마켓",
+   "time": "12/28 09:40",
+   "dir": "up",
+   "strength": 1
   },
   {
    "title": "\"확전·고유가 없으면 하반기 달러 약세\"…내년 외환시장 시나리오",
@@ -84,14 +92,6 @@
    "source": "연합뉴스",
    "time": "12/27 07:02",
    "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "[올댓차이나] 미중 무역휴전 연장에 위안화 강세…1달러=6.67위안대 급등",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5vLXY4aXEySGdVQjFsVzFzaFpJZU52a181LVpfTGFYYUJ5Zlp2YW1wUnREYzZSUTZzQ2tjVTJuS2pJemNCTWhHUFhJUm1PZnB5OEdSMWxIX0pnZmVVOUdWaNIBeEFVX3lxTE1ua3lHTXVmbzNxVGpnNVYycV8wOWVyVV9Id1FRTmxlLU9qOFczNGRKckY3dV9uWXN4d0pEbjFrTTM0SVVha3M5d1VYRHNwZWhPWGhqTDEyR210c1BSc2ItYmpJYmpFT3hrX1loOE9LSzZPV19ad0F6SQ?oc=5",
-   "source": "뉴시스",
-   "time": "12/25 18:09",
-   "dir": "down",
    "strength": 1
   }
  ]
