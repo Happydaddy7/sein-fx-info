@@ -1,19 +1,27 @@
 {
- "updated": "2026-12-29 13:09",
+ "updated": "2026-12-29 14:10",
  "summary": {
-  "up": 6,
-  "down": 4,
+  "up": 7,
+  "down": 3,
   "neutral": 0
  },
  "outlook": {
   "dir": "up",
   "lines": [
-   "상승요인 우세 (상승 6 vs 하락 4).",
+   "상승요인 우세 (상승 7 vs 하락 3).",
    "원화 약세·달러 강세 압력 → 조달비용 상승 방향.",
    "환율 오름세 대비, 필요분 조기 확보 검토."
   ]
  },
  "items": [
+  {
+   "title": "트럼프 “중·러 아닌 연준이 가장 위험한 적”···또 금리 인하 압박",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vOXFfU0Nqdmt1dXVYa2FXbE0xdEJFd2NBTm80dFF1RDZfWnV6a0N2YVplcElSMDdFR3ljUlJUa3B5NzF6MXBqNEw4UWxxTmZBVHV0ODhMNy0zQdIBX0FVX3lxTE5mYkktV0wyYVVqTTlXR3JJa3JUMnFCcjI4SWxXdEF6VkFmNDR1OWQ0aHZuWm93dG9XR3VvM2dKbGpkS1BKcmhTeW1HcVZ2M3p3UnNSd0dTV3E3OTkwZ21J?oc=5",
+   "source": "경향신문",
+   "time": "12/29 13:56",
+   "dir": "down",
+   "strength": 1
+  },
   {
    "title": "골드만삭스 \"美 연준, 내년 1월 금리 인상…11월 인하 가능성\"",
    "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzdkVRbjg4TlJyeUI4OG9SWjRrLTg5NldSaUx1Ujg0UXNIMkhNTDBEN005cmVubXlmcFVpMDliUG9uN3RPRGVyczFIZ3pYa0ZNSnhfWDhWTnluMVJhTjNPUdIBeEFVX3lxTFA5cW9UN0IyeVMybzRNdDQtNzV2U21fMXpGZ2NXVXhHX2R1YXlENVlWZjJfTE1rX2NsblVxanpXZzVVTFRIS3lVekRGY21lcldDeGtxTGpwZDl3OExLam9HYUZJaGxNSGZudVNVSTRqWTZ2SmZGSmZMUg?oc=5",
@@ -55,6 +63,14 @@
    "strength": 1
   },
   {
+   "title": "美 금리 인상, 지정학적 갈등에 ‘강달러’…달러에 밀린 금값은 뒷걸음",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORGVuVFBFemZtUVFOVlc2cVh2REpXSW5iMkQtb0oydHdJVEhuWk1pa3dxRFNUaDk4VkVhVU14aHl6UFF1SDNFeTVXQ2NZN2xrTFpzTEh2WFdEWEpva1JWTnVwQmswRzFyczVzT3pDRWtsQXd4M3BFZzhXOF9RLUpSbA?oc=5",
+   "source": "조선일보",
+   "time": "12/29 08:56",
+   "dir": "up",
+   "strength": 2
+  },
+  {
    "title": "美 쿠바 공습에 달러 강세…환율 1340원대 등락[외환브리핑]",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUmJDWWFKVHExb3JUallDTTF5dkRrcDZaZTJ5cjRIcTFyWHBhMTM5WEE4ZGVpS01RZnAyLVhVaDRVZkFUNENDUmJwWWdxX1paZkZjMGh4bzk3Q2wwNjRNanJVVU03Y09DZVBNS1dCMDZJekZBWU41WkJhaHBWeTA1dQ?oc=5",
    "source": "이데일리",
@@ -76,22 +92,6 @@
    "source": "이데일리",
    "time": "12/28 15:41",
    "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "트럼프 \"中·러 아닌 연준이 美 최대의 적\"…금리 인하 재차 압박",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE94SXRNQy1lZDhCMEZ3ZGZGekRtVUVDbDgtdmZPS2ZJVXJXVVE4RzF3cTJ6ekl5WmJKaXl3WFFDdDhNRERic0pVTkE1c2F5Tmk5NEZCR2psNFRNNG9HWlNRbNIBeEFVX3lxTE5pT2lidkdId3p0NVFfUF9jeS1GQThzbHdaR1RiejRnR1pXU3A1UEhrMUJFMXJaenFCU0VaQVpyVTBCcnpUZ3hKWWVJS3NOZmthSkM1c3ZGNDk5eUxNVWNQcWNtbFdtWVdKTzlkX3BYWFh4RlNPUVVUSg?oc=5",
-   "source": "뉴시스",
-   "time": "12/28 12:40",
-   "dir": "down",
-   "strength": 1
-  },
-  {
-   "title": "\"확전·고유가 없으면 하반기 달러 약세\"…내년 외환시장 시나리오",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfVloxLTJmLXlTNlZjdmJZMy1UZnZRVC1OOUdlT1pJUXhZenhVUWs5bk1xal9aTHVQWm14QlRzWE9WUkVPUWF4NFl6VDZNbS01UFUzeFBzRE5wRkhCV3NKWNIBeEFVX3lxTFB0VmM5SElidWtxSlNLSl9sSjdkaFpIZDhXZFVjNkQxT2dIXzR5dTNUVnZIS18yeXpCNjAxanVnQXFnN21nOEJCVWJFRGE5Sl9EQi1aRW4xT0k1NkdWN09aU2VvMVF5QUpIUHZtZkhJeDlFWlN1X05wSg?oc=5",
-   "source": "뉴시스",
-   "time": "12/27 17:01",
-   "dir": "down",
    "strength": 1
   }
  ]
