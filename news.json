@@ -1,98 +1,17 @@
 {
- "updated": "2026-12-29 14:10",
+ "updated": "2026-12-29 23:09",
  "summary": {
-  "up": 7,
-  "down": 3,
+  "up": 0,
+  "down": 0,
   "neutral": 0
  },
  "outlook": {
-  "dir": "up",
+  "dir": "neutral",
   "lines": [
-   "상승요인 우세 (상승 7 vs 하락 3).",
-   "원화 약세·달러 강세 압력 → 조달비용 상승 방향.",
-   "환율 오름세 대비, 필요분 조기 확보 검토."
+   "상승·하락 요인 혼재 (상승 0 vs 하락 0).",
+   "뚜렷한 방향성 없이 등락 반복 가능성.",
+   "평소 페이스 유지하며 지표 발표 주시."
   ]
  },
- "items": [
-  {
-   "title": "트럼프 “중·러 아닌 연준이 가장 위험한 적”···또 금리 인하 압박",
-   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vOXFfU0Nqdmt1dXVYa2FXbE0xdEJFd2NBTm80dFF1RDZfWnV6a0N2YVplcElSMDdFR3ljUlJUa3B5NzF6MXBqNEw4UWxxTmZBVHV0ODhMNy0zQdIBX0FVX3lxTE5mYkktV0wyYVVqTTlXR3JJa3JUMnFCcjI4SWxXdEF6VkFmNDR1OWQ0aHZuWm93dG9XR3VvM2dKbGpkS1BKcmhTeW1HcVZ2M3p3UnNSd0dTV3E3OTkwZ21J?oc=5",
-   "source": "경향신문",
-   "time": "12/29 13:56",
-   "dir": "down",
-   "strength": 1
-  },
-  {
-   "title": "골드만삭스 \"美 연준, 내년 1월 금리 인상…11월 인하 가능성\"",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzdkVRbjg4TlJyeUI4OG9SWjRrLTg5NldSaUx1Ujg0UXNIMkhNTDBEN005cmVubXlmcFVpMDliUG9uN3RPRGVyczFIZ3pYa0ZNSnhfWDhWTnluMVJhTjNPUdIBeEFVX3lxTFA5cW9UN0IyeVMybzRNdDQtNzV2U21fMXpGZ2NXVXhHX2R1YXlENVlWZjJfTE1rX2NsblVxanpXZzVVTFRIS3lVekRGY21lcldDeGtxTGpwZDl3OExLam9HYUZJaGxNSGZudVNVSTRqWTZ2SmZGSmZMUg?oc=5",
-   "source": "뉴시스",
-   "time": "12/29 12:05",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "트럼프 \"美 최대의 적은 중국·러시아 아닌 연준\"…금리 인하 압박",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1Sb3NKd2Rsc2lpTjFPUDdGUWc4eUpOdExveUVjUnZFNjlqOGx5el9qZFBmSk9UTW5FRzBoNk1qNnVTR1lMMUhXRlZpTUFTLXFwYXFPTVBwSVFoM2Qwb2tSdEJJYV9uQWhZdE13aVNiZk1UV3Q0bVloadIBeEFVX3lxTE1Sb3NKd2Rsc2lpTjFPUDdGUWc4eUpOdExveUVjUnZFNjlqOGx5el9qZFBmSk9UTW5FRzBoNk1qNnVTR1lMMUhXRlZpTUFTLXFwYXFPTVBwSVFoM2Qwb2tSdEJJYV9uQWhZdE13aVNiZk1UV3Q0bVloaQ?oc=5",
-   "source": "뉴시스",
-   "time": "12/29 10:21",
-   "dir": "down",
-   "strength": 1
-  },
-  {
-   "title": "골드만삭스 \"연준, 내년에 2번 금리 인상 뒤 11월엔 인하\"",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SOG8zeEx3OXBib2c3aTREeW5NNTdVMjM5WjA2dE9aMkxBbWI4R1RMNUx6YTFXSTh0NjJPYXBXSHNkaElkRllkOVpGWVFOZTlKYkE4bE9ldDRwNVdKTjJnLXNkRUU0bXFa0gFuQVVfeXFMTTJVU0R6VENITnVKWHhCTUtyQWJ4TlBzSHB0dUhUSHJyZzdfazY0MWlVbWtFbkNVXzR4VEEybUQtQnRYV0FtWEloTkxaNVJYcVgxOVRhNEwtQWxkbnNhTnBod3VWSktwbXJGUlBsRFE?oc=5",
-   "source": "머니투데이",
-   "time": "12/29 10:00",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "골드만 \"연준, 예상보다 덜 매파적…내년 금리인상 1회\"",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yWWRPejJSenNobjN5VVJJREJtdnhxWjQ5cWdlYlF4WDRVa20yS0ZSQjVhd09NZk10SnNCR3ZNMzRsUk5qSk1SS1JETG9VUUxoN2wwVG9HbXpPUFRiWjIxX3dhb0M2VWp4eVpwdFN6MGE?oc=5",
-   "source": "연합인포맥스",
-   "time": "12/29 09:49",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "트럼프, 연준에 \"중·러보다 위험한 적\" 맹비난...금리 인하 재차 압박",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pUW1hT2M0U29QSzV2N0NxNWV6NEFXSncxUnhyVWFPWHdtZVJpWVNPc1ZPclNWZHNKcnliY0E5SWVZVEF2MFpDQ0lZZl9MVW10QktJNFo0bmNLSks2MWpZdXVWb09FWXNTdVlSM0s4aw?oc=5",
-   "source": "YTN",
-   "time": "12/29 09:05",
-   "dir": "down",
-   "strength": 1
-  },
-  {
-   "title": "美 금리 인상, 지정학적 갈등에 ‘강달러’…달러에 밀린 금값은 뒷걸음",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORGVuVFBFemZtUVFOVlc2cVh2REpXSW5iMkQtb0oydHdJVEhuWk1pa3dxRFNUaDk4VkVhVU14aHl6UFF1SDNFeTVXQ2NZN2xrTFpzTEh2WFdEWEpva1JWTnVwQmswRzFyczVzT3pDRWtsQXd4M3BFZzhXOF9RLUpSbA?oc=5",
-   "source": "조선일보",
-   "time": "12/29 08:56",
-   "dir": "up",
-   "strength": 2
-  },
-  {
-   "title": "美 쿠바 공습에 달러 강세…환율 1340원대 등락[외환브리핑]",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUmJDWWFKVHExb3JUallDTTF5dkRrcDZaZTJ5cjRIcTFyWHBhMTM5WEE4ZGVpS01RZnAyLVhVaDRVZkFUNENDUmJwWWdxX1paZkZjMGh4bzk3Q2wwNjRNanJVVU03Y09DZVBNS1dCMDZJekZBWU41WkJhaHBWeTA1dQ?oc=5",
-   "source": "이데일리",
-   "time": "12/29 08:08",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "21년 만에 연준 1월 금리 인상하나…월가 ‘오버킬’ 경계주의보[마켓무버]",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvZkRremJ4UUlyLTF0NFB3ZXZfM1o1TzRIQ183ajJrc3Bra3R0Q0k5MUh6X0hlTnVDRU40bU1lRzN4TFpTTFVvUjlhUnRHaUd0dmfSAVNBVV95cUxPOERVaGZ6VFNQRmQ2RXpmYlNaWEE5eVNSVndQcXpVbHpaaTdoNmRiVDA0VzdzU0NaWDZNdHhBYW5hMl92MjlKbU9qQW1YUEdJQWNkSQ?oc=5",
-   "source": "서울경제",
-   "time": "12/28 15:51",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "트럼프 “연준은 美 최대의 적”…금리 인상 18일 만에 또 인하 압박",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQamJEN0RiZWhvM3REakQtdGxrMlFTY0ZkOWFaVlQ2ZnBOY3psNVBkcFQyN1VsMVJUY2lkNmVZNFFBaEpxM3dRX09TNktIamZ4Ykw0SERvYUVNZHlDSVRPSUpvRjNKTjA3V3hQczg1dFVya2ZDWGFFa3RXTFh6U3FCbA?oc=5",
-   "source": "이데일리",
-   "time": "12/28 15:41",
-   "dir": "up",
-   "strength": 1
-  }
- ]
+ "items": []
 }
