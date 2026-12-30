@@ -1,19 +1,27 @@
 {
- "updated": "2026-12-30 12:59",
+ "updated": "2026-12-30 20:36",
  "summary": {
-  "up": 7,
-  "down": 3,
+  "up": 8,
+  "down": 2,
   "neutral": 0
  },
  "outlook": {
   "dir": "up",
   "lines": [
-   "상승요인 우세 (상승 7 vs 하락 3).",
+   "상승요인 우세 (상승 8 vs 하락 2).",
    "원화 약세·달러 강세 압력 → 조달비용 상승 방향.",
    "환율 오름세 대비, 필요분 조기 확보 검토."
   ]
  },
  "items": [
+  {
+   "title": "원/달러 환율, 달러 강세에 1,333원…미국 FOMC 의사록 주목",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FNlM5dE1mTDJienZRNE9yTE94M0V5OWJ0azczbmdFU3ZaalJtZkhVYVh2dmlydXhkeFRodmMtYWllM2lISFNYQzRSSWR4bzlJb0FTWVI3VDBKZDA?oc=5",
+   "source": "연합뉴스",
+   "time": "12/30 16:13",
+   "dir": "up",
+   "strength": 1
+  },
   {
    "title": "마크 잔디 \"연준의 금리 인상 가속은 실책…경기 침체 위험 높여\"",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EaHhMaFFaQXVZUXAyYXVma2YzSWpfYkhZVTVnT2Q5ZC1YNy12bnhKT0ktR21kY1lneFFkXzFIVjlWWnc1RThfbGNvcXdkdnc0eTFPX2tZT2g0WDZ4YWliSGhQNjRDcm5SYUNpSloxdWPSAXRBVV95cUxPcURCTVRFQURVNzR6aUdUOWpmNERjXy1tQ1BFVEJqS1dXWFYzZFNwNVgzM3lkOTg5elM4RkpNSTU1WmRFZ0Uwc3NuQzBOMWp5M200MmZpYTBDeWktOTNFY3FqTFRzQ2p6bm9lQk1aRXdLU3dOTQ?oc=5",
@@ -71,27 +79,19 @@
    "strength": 1
   },
   {
+   "title": "美 금리 인상, 지정학적 갈등에 ‘강달러’…달러에 밀린 금값은 뒷걸음",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORGVuVFBFemZtUVFOVlc2cVh2REpXSW5iMkQtb0oydHdJVEhuWk1pa3dxRFNUaDk4VkVhVU14aHl6UFF1SDNFeTVXQ2NZN2xrTFpzTEh2WFdEWEpva1JWTnVwQmswRzFyczVzT3pDRWtsQXd4M3BFZzhXOF9RLUpSbA?oc=5",
+   "source": "조선일보",
+   "time": "12/29 08:59",
+   "dir": "up",
+   "strength": 2
+  },
+  {
    "title": "21년 만에 연준 1월 금리 인상하나…월가 ‘오버킬’ 경계주의보[마켓무버]",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvZkRremJ4UUlyLTF0NFB3ZXZfM1o1TzRIQ183ajJrc3Bra3R0Q0k5MUh6X0hlTnVDRU40bU1lRzN4TFpTTFVvUjlhUnRHaUd0dmfSAVNBVV95cUxPOERVaGZ6VFNQRmQ2RXpmYlNaWEE5eVNSVndQcXpVbHpaaTdoNmRiVDA0VzdzU0NaWDZNdHhBYW5hMl92MjlKbU9qQW1YUEdJQWNkSQ?oc=5",
    "source": "서울경제",
    "time": "12/28 15:51",
    "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "트럼프 “연준은 美 최대의 적”…금리 인상 18일 만에 또 인하 압박",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQamJEN0RiZWhvM3REakQtdGxrMlFTY0ZkOWFaVlQ2ZnBOY3psNVBkcFQyN1VsMVJUY2lkNmVZNFFBaEpxM3dRX09TNktIamZ4Ykw0SERvYUVNZHlDSVRPSUpvRjNKTjA3V3hQczg1dFVya2ZDWGFFa3RXTFh6U3FCbA?oc=5",
-   "source": "이데일리",
-   "time": "12/28 15:41",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "\"확전·고유가 없으면 하반기 달러 약세\"…내년 외환시장 시나리오",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBfVloxLTJmLXlTNlZjdmJZMy1UZnZRVC1OOUdlT1pJUXhZenhVUWs5bk1xal9aTHVQWm14QlRzWE9WUkVPUWF4NFl6VDZNbS01UFUzeFBzRE5wRkhCV3NKWNIBeEFVX3lxTFB0VmM5SElidWtxSlNLSl9sSjdkaFpIZDhXZFVjNkQxT2dIXzR5dTNUVnZIS18yeXpCNjAxanVnQXFnN21nOEJCVWJFRGE5Sl9EQi1aRW4xT0k1NkdWN09aU2VvMVF5QUpIUHZtZkhJeDlFWlN1X05wSg?oc=5",
-   "source": "뉴시스",
-   "time": "12/27 17:01",
-   "dir": "down",
    "strength": 1
   }
  ]
