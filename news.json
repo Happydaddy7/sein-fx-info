@@ -1,50 +1,26 @@
 {
- "updated": "2026-12-30 11:31",
+ "updated": "2026-12-30 12:59",
  "summary": {
-  "up": 1,
-  "down": 1,
-  "neutral": 8
+  "up": 7,
+  "down": 3,
+  "neutral": 0
  },
  "outlook": {
-  "dir": "neutral",
+  "dir": "up",
   "lines": [
-   "상승·하락 요인 혼재 (상승 1 vs 하락 1).",
-   "뚜렷한 방향성 없이 등락 반복 가능성.",
-   "평소 페이스 유지하며 지표 발표 주시."
+   "상승요인 우세 (상승 7 vs 하락 3).",
+   "원화 약세·달러 강세 압력 → 조달비용 상승 방향.",
+   "환율 오름세 대비, 필요분 조기 확보 검토."
   ]
  },
  "items": [
   {
-   "title": "원·달러 환율, 1330원대 초반 등락",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBNdzR5R2FSRERfQ2lqOXU5eXg2OU4zODNBeUM0dVg2LVVSUnFYNndQc2dSek53dUhJRE5mMXJhRmQ5MEY5elU0ZDhTM3JZMkFOT1A3ZDlEZFhrNDNMME5SN9IBeEFVX3lxTE8xY0xSaHlmVXNfMkRBT3dZY2Y2VWdrc2J6RXlXYk1oNWxxSmxOeUJyck15MVdxSkdtMU1iU19aemZ3UzZWbEFqYUM4SW1KaHdaVzJTd1RWNFFaMmlSYXhPOGZDWHZlb1NIdkVQSjdtMm9Ucks1ZERrMg?oc=5",
-   "source": "뉴시스",
-   "time": "12/30 10:19",
-   "dir": "neutral",
-   "strength": 0
-  },
-  {
-   "title": "달러·원 환율, 1334원대로 상승…美 FOMC 의사록 앞두고 강달러",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBPV1hIamR5MGpEelNqeGVzUHhCcGtxbWRQaXpuZ1pJYWE4bUpTek1ZQ19zNjJ5TXduSHg0ajF0ZUNpUjdhdmJjVjd0T05jRWptVkk5aVg0dW02bjQ?oc=5",
-   "source": "뉴스1",
-   "time": "12/30 09:23",
-   "dir": "neutral",
-   "strength": 0
-  },
-  {
-   "title": "강달러도 누른 연말 네고…환율 1330원대 등락[외환브리핑]",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZW5vMWRpMGpKSW5DVVBPSUNwYUZ4SWliRFNYRkRqM1FILUxFMTBJUVJqUFl1Y3BsSUhuT3ZENldmYzFWX1g5V3N3Zm5SR01zbHpEZWZhNmVmaXN1N0tiNUx3SHNjQXgtaFdTRTBBTDJLbmtNWFlkem5sNkRRTG8tNQ?oc=5",
-   "source": "이데일리",
-   "time": "12/30 08:11",
-   "dir": "neutral",
-   "strength": 0
-  },
-  {
-   "title": "기업 과반 “내년 환율, 감내 수준보다 높을 것”",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9GZGt1dW1vc3dYWnJmeHlITzZyaTZzTHBOZ1NURmN6UlVfeVBDajRIeDY4Q1VTNjJOYkhVQS11MVlqOXRxUVRsbmFTVE1pWjlwMVHSAVNBVV95cUxPYld1WjBKT3laRDZhMmVGWHFDVlNGU0s0M3hha0c2WjVZRkRZdlI5eXgwRFpxUXRFbTJUOFhQNUhYSzdvNjZiSnlOZm1CaVROSUFpYw?oc=5",
-   "source": "서울경제",
-   "time": "12/29 18:22",
-   "dir": "neutral",
-   "strength": 0
+   "title": "마크 잔디 \"연준의 금리 인상 가속은 실책…경기 침체 위험 높여\"",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EaHhMaFFaQXVZUXAyYXVma2YzSWpfYkhZVTVnT2Q5ZC1YNy12bnhKT0ktR21kY1lneFFkXzFIVjlWWnc1RThfbGNvcXdkdnc0eTFPX2tZT2g0WDZ4YWliSGhQNjRDcm5SYUNpSloxdWPSAXRBVV95cUxPcURCTVRFQURVNzR6aUdUOWpmNERjXy1tQ1BFVEJqS1dXWFYzZFNwNVgzM3lkOTg5elM4RkpNSTU1WmRFZ0Uwc3NuQzBOMWp5M200MmZpYTBDeWktOTNFY3FqTFRzQ2p6bm9lQk1aRXdLU3dOTQ?oc=5",
+   "source": "연합인포맥스",
+   "time": "12/30 10:20",
+   "dir": "up",
+   "strength": 1
   },
   {
    "title": "221조 퍼부었는데…쿠바 공습에 달러 강세, 엔달러 163엔 눈앞",
@@ -55,36 +31,60 @@
    "strength": 1
   },
   {
-   "title": "환율 1330원대로 하락…장중 2주 만에 최저",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1kNnFPcDNjM1NoNTdWd1poQzkwYWlVbWdZV2g1ZV9xQXhDZzl6ajRFTTlCT2V5bzUyRDhSTTVOeEFwSFF1OFY5b2dEVWR3ZmotaGk40gFYQVVfeXFMUGFGV0tSM0l2RDZDMUp1LTZNTUtDU29OTXc2SmpuM1c0SjBZNEdkZXp1Wk9BU0ZXZjg1UVA5X2EtYWhKYWR1YWxUb2hBUHIxVzJ4dEF4MWtTbQ?oc=5",
-   "source": "SBS Biz",
-   "time": "12/29 16:31",
-   "dir": "neutral",
-   "strength": 0
+   "title": "골드만삭스 \"美 연준, 내년 1월 금리 인상…11월 인하 가능성\"",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBzdkVRbjg4TlJyeUI4OG9SWjRrLTg5NldSaUx1Ujg0UXNIMkhNTDBEN005cmVubXlmcFVpMDliUG9uN3RPRGVyczFIZ3pYa0ZNSnhfWDhWTnluMVJhTjNPUdIBeEFVX3lxTFA5cW9UN0IyeVMybzRNdDQtNzV2U21fMXpGZ2NXVXhHX2R1YXlENVlWZjJfTE1rX2NsblVxanpXZzVVTFRIS3lVekRGY21lcldDeGtxTGpwZDl3OExLam9HYUZJaGxNSGZudVNVSTRqWTZ2SmZGSmZMUg?oc=5",
+   "source": "뉴시스",
+   "time": "12/29 12:05",
+   "dir": "up",
+   "strength": 1
   },
   {
-   "title": "美 쿠바 공습에도 원·달러 환율 5.5원 하락…1330.3원 [김혜란의 FX]",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1SZzRlSFRJWlJ5NXJNR0t1SFBFQkFqUzFzcnZjemhia2Y3Y0ZySXlwUUlFTHZtQnVxZEdEV21TWUZ1T3NQU1RQSEtlN09JWmd1R0HSAVNBVV95cUxQc0I0MnNsalZWTnktaGlHbkhLcFBRcFNDQmtwMV9GUzlfSU9xQXB0NC1pdWlQTUQ3eEp6bC1JYVh0dU92OEFTdjhyeTMyQVdITllPZw?oc=5",
+   "title": "트럼프 \"美 최대의 적은 중국·러시아 아닌 연준\"…금리 인하 압박",
+   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAtUTVsb1NIdUQ3Q1RPNzFmLU5UblkzRU1HeF9WOTc5aDh3OWwwNXdudkpiejdoTDFNdkktbDdmOWRLUWZwRDBOOWRUSDMwU19tNDdUQWhiZDlZaDZvbWMyT9IBeEFVX3lxTE1Sb3NKd2Rsc2lpTjFPUDdGUWc4eUpOdExveUVjUnZFNjlqOGx5el9qZFBmSk9UTW5FRzBoNk1qNnVTR1lMMUhXRlZpTUFTLXFwYXFPTVBwSVFoM2Qwb2tSdEJJYV9uQWhZdE13aVNiZk1UV3Q0bVloaQ?oc=5",
+   "source": "뉴시스",
+   "time": "12/29 10:21",
+   "dir": "down",
+   "strength": 1
+  },
+  {
+   "title": "골드만삭스 \"연준, 내년에 2번 금리 인상 뒤 11월엔 인하\"",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SOG8zeEx3OXBib2c3aTREeW5NNTdVMjM5WjA2dE9aMkxBbWI4R1RMNUx6YTFXSTh0NjJPYXBXSHNkaElkRllkOVpGWVFOZTlKYkE4bE9ldDRwNVdKTjJnLXNkRUU0bXFa0gFuQVVfeXFMTTJVU0R6VENITnVKWHhCTUtyQWJ4TlBzSHB0dUhUSHJyZzdfazY0MWlVbWtFbkNVXzR4VEEybUQtQnRYV0FtWEloTkxaNVJYcVgxOVRhNEwtQWxkbnNhTnBod3VWSktwbXJGUlBsRFE?oc=5",
+   "source": "머니투데이",
+   "time": "12/29 10:00",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "골드만 \"연준, 예상보다 덜 매파적…내년 금리인상 1회\"",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yWWRPejJSenNobjN5VVJJREJtdnhxWjQ5cWdlYlF4WDRVa20yS0ZSQjVhd09NZk10SnNCR3ZNMzRsUk5qSk1SS1JETG9VUUxoN2wwVG9HbXpPUFRiWjIxX3dhb0M2VWp4eVpwdFN6MGE?oc=5",
+   "source": "연합인포맥스",
+   "time": "12/29 09:49",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "트럼프, 연준에 \"중·러보다 위험한 적\" 맹비난...금리 인하 재차 압박",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1pUW1hT2M0U29QSzV2N0NxNWV6NEFXSncxUnhyVWFPWHdtZVJpWVNPc1ZPclNWZHNKcnliY0E5SWVZVEF2MFpDQ0lZZl9MVW10QktJNFo0bmNLSks2MWpZdXVWb09FWXNTdVlSM0s4aw?oc=5",
+   "source": "YTN",
+   "time": "12/29 09:05",
+   "dir": "down",
+   "strength": 1
+  },
+  {
+   "title": "21년 만에 연준 1월 금리 인상하나…월가 ‘오버킬’ 경계주의보[마켓무버]",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvZkRremJ4UUlyLTF0NFB3ZXZfM1o1TzRIQ183ajJrc3Bra3R0Q0k5MUh6X0hlTnVDRU40bU1lRzN4TFpTTFVvUjlhUnRHaUd0dmfSAVNBVV95cUxPOERVaGZ6VFNQRmQ2RXpmYlNaWEE5eVNSVndQcXpVbHpaaTdoNmRiVDA0VzdzU0NaWDZNdHhBYW5hMl92MjlKbU9qQW1YUEdJQWNkSQ?oc=5",
    "source": "서울경제",
-   "time": "12/29 16:14",
-   "dir": "neutral",
-   "strength": 0
+   "time": "12/28 15:51",
+   "dir": "up",
+   "strength": 1
   },
   {
-   "title": "원/달러 환율 5.5원 내린 1,330.3원…장중 2주 만에 최저",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81MXJqaGNmX09wNzRiTWZkWTJKRVFyd3YtbTBuNzV1em9PT0JGaGFjd0FlYl90VUhWQ0x1eC1WOC12UnZXRzI3UXBobmxSVnQxTDV6YjB5ZU5WcVHSAWBBVV95cUxOU1BCWFN0Z3pBQVYzNWI0N0oydjFmRkxPQmFDQ1BMTVB0S1dWWjJjSzVTdWwxZVpOdzVmejRLYXJIVWRhUWJfcmpZZXVWOUtRT1ZKNDV0M2FYeVZvZ1BwR18?oc=5",
-   "source": "연합뉴스",
-   "time": "12/29 16:10",
-   "dir": "neutral",
-   "strength": 0
-  },
-  {
-   "title": "원·달러 환율, 5.5원 내린 1330.3원 (오후 3시30분)",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5WNm00NjZKNFAya0V2c3ZkcVdoZERPUnB5NDFpQWpOQjdFZWt0bW5fVzlxMXc0c3NUeFg0eDcxTndlaXAwZXdGNUFZZ3BIWDI5dkxwZmduM1VEVWxURG5Rdw?oc=5",
-   "source": "아시아경제",
-   "time": "12/29 15:47",
-   "dir": "neutral",
-   "strength": 0
+   "title": "트럼프 “연준은 美 최대의 적”…금리 인상 18일 만에 또 인하 압박",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQamJEN0RiZWhvM3REakQtdGxrMlFTY0ZkOWFaVlQ2ZnBOY3psNVBkcFQyN1VsMVJUY2lkNmVZNFFBaEpxM3dRX09TNktIamZ4Ykw0SERvYUVNZHlDSVRPSUpvRjNKTjA3V3hQczg1dFVya2ZDWGFFa3RXTFh6U3FCbA?oc=5",
+   "source": "이데일리",
+   "time": "12/28 15:41",
+   "dir": "up",
+   "strength": 1
   },
   {
    "title": "\"확전·고유가 없으면 하반기 달러 약세\"…내년 외환시장 시나리오",
