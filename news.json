@@ -1,19 +1,83 @@
 {
- "updated": "2026-12-31 13:11",
+ "updated": "2026-12-31 22:37",
  "summary": {
-  "up": 10,
-  "down": 0,
+  "up": 7,
+  "down": 3,
   "neutral": 0
  },
  "outlook": {
   "dir": "up",
   "lines": [
-   "상승요인 우세 (상승 10 vs 하락 0).",
+   "상승요인 우세 (상승 7 vs 하락 3).",
    "원화 약세·달러 강세 압력 → 조달비용 상승 방향.",
    "환율 오름세 대비, 필요분 조기 확보 검토."
   ]
  },
  "items": [
+  {
+   "title": "[단독] \"반도체 수출 호조로 원화 강세… 2028년말 환율 1200원대\"",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5KSlAyVk9DYTVrakJ4Ymg0RWxXSDFNU0RXemhIQjA5V2thb1VfbEx1ak1fZEp4YkJwN1FzV0VEOEJfc094aHNkQ3RUejhYcDJvU3R2anFZaDVfUQ?oc=5",
+   "source": "파이낸셜뉴스",
+   "time": "12/31 21:42",
+   "dir": "down",
+   "strength": 2
+  },
+  {
+   "title": "환율 하락에 외환당국 3분기 180억달러 순매수…역대 최대",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5UUWxld2VDc0J4R05qdndGWElfVWl6Znp1VTdsZDgxVmFmclJZbTdCRTVkQ1FnWVdNT3B3MFRPWTN2ZXpVUTlGSlc3WkdCSEdZZUJ6bmhsTmtFcWvSAWBBVV95cUxOLUFfRTlhT2RVX3pWbTU0U2VPWGZzUjM1OEVJeUFLZ1FLbDNpMTF4dUdsa1RkalhPYWhsV09jajhKSXk1WmNVcXR0SlRWMTByc0M5S255ekdWMUtfWGVMZE0?oc=5",
+   "source": "연합뉴스",
+   "time": "12/31 18:46",
+   "dir": "down",
+   "strength": 1
+  },
+  {
+   "title": "물가 못 잡은 연준…새해 벽두부터 금리 인상 예고(종합)",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPcFJDd2dLUVJFRlc2eTlhNW1lOEQtdmhyQUtEd29kYzlsQmZSblJGMmloVDBJOXRRYXVBNGVMazRxY3lXaWRLM2ZWaGFYblBYY0RRRm1saDR2aHpyX2pMRm5TNmpWT3JXVXdnVERNZmRRWTVpRFdnVlVBbktKX1c3QQ?oc=5",
+   "source": "이데일리",
+   "time": "12/31 18:26",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "외환당국, 3분기 180억달러 매수 ‘역대 최대’",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9WLThmTDBPNm41cFJjT2ZMMlJWYlNxX2hpa1gtQVdzNElqaEh4SDM3SGNkVW1GRXp1dld1YmZxdzRVakkxOVdHWkpsMTJxRDJZRkHSAVNBVV95cUxNOVNwakJ2RGZVQzhPT0VVVUNObk1vTFAxZnF0eVVQU00yOENQM19MYjZjdW5hNDR1T3RzdHZfekdTQ2d6UEZ0UHdMSWljcENCOFFzNA?oc=5",
+   "source": "서울경제",
+   "time": "12/31 18:10",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "美연준, 내년 추가 금리 인상 공감대…일부 ‘빅스텝’ 언급도",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1McFNUdDh2eWdBNHZfSTg1aGh1WF9NNGhRVTVuVGdSN2U3TWtrS0pzZ2g2WElVTC1CLUN5MDJCbk5rcTVWRmZQUVowa24zNkpOa2fSAVNBVV95cUxOU19qbTRqUUE2ZUo5R29RZl9IbHBZY0Y4WnhCUHFHbUttM2hiaU9pZkRTZ05qLWhrNlBXbU1LUHhweF82WHlKLUNiU0NOZHRld1MyUQ?oc=5",
+   "source": "서울경제",
+   "time": "12/31 17:38",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "AI 열풍에 물가 잡기 어려워진 美연준… 내년 금리 인상 가속화 가능성",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBpUFo2ZlRtTDhZZW92d21PQWVwU1kyWnhFUEtXdFBkM2V3VDJKbERXWUpJNi1tRjFuV0NUU0dOb2JKWGYyclUtWDRmQUJrUllLZzJSUU5YZ3lhbjdRYzRfbmg1d2NfRFFBcDRZcjZn0gFzQVVfeXFMTlBUc2ZzLVExVlZEWTVJaHJYazFmS1NiSDhKTkVpTW1DRjN1RWU1M203YzRtQTg2TW1YU2NKekRWVVZmbzRib2NuNEJreWZ5NlBRMjctQjhncHhmcWJrbmVYVUpWYVJTZ0Z4R3JuU0VBbHByZw?oc=5",
+   "source": "한국일보",
+   "time": "12/31 15:35",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "연준 “내년에도 금리 인상…물가 안 잡히면 ‘빅스텝’ 가능”",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9ZeDNGSDJKdlVab0ZTRi1KU1FJSm5oRWZlN3FLR2dZQmk0V095eWs5SHZmOG4xVUd6VjY4d0dsaGJzMHlDWTJ6N01tZXFKQ1k0RlRJM2ExT3Z4eWdQYlp0dS04d2prQQ?oc=5",
+   "source": "KBS 뉴스",
+   "time": "12/31 15:25",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "세헤 추가 금리 인상 등 긴축 기조 돌입한다.... 12월 FOMC, '빅스텝' 불씨도 살아남았다",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HVjBTMkJTQ1JoTjh0X3RSRWxpYVFfSXJxSXJEdlBQaTRBTk5iNkRiQUdONWdfQ2N0MXRsS1VLeXAtYVpEOG1yb1p6WWcwUnpiRzdSOG5SWTlkUQ?oc=5",
+   "source": "파이낸셜뉴스",
+   "time": "12/31 15:10",
+   "dir": "up",
+   "strength": 2
+  },
   {
    "title": "연준, AI·물가 고려 새해에도 미국 기준금리 인상 시사...'빅스텝' 언급도 나와",
    "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5naTUzcmdjNE9BdUtBUENFSmRnTmpGdlRQVmhtR1M2eGpOX05fdktTcmVBMHV3aEFiYWQyc1UwRnk4WHhONkJTa0VidmFBTlUzU0pocjI1eHVMMTE3MXc?oc=5",
@@ -23,75 +87,11 @@
    "strength": 1
   },
   {
-   "title": "'빅스텝 만지작' 연준 추가 금리 인상 우려에 사흘째 하락 [뉴욕마감]",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tLVE2c2htREVYbW9kR0RZWW1YeVRWMGc2UjR1OExKWXZvVGxaQ1QtWTEyZkRQUXh1QUhHbjIzaHJFY091N29RS0FBcmtJU2E3NGkwT0pWSHdQZnJDOXF3?oc=5",
-   "source": "MTN 머니투데이방송",
-   "time": "12/31 06:52",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "연준 “내년에도 금리 인상…물가 안 잡히면 ‘빅스텝’ 가능”",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TTzZ2VFpkZnQ2Y1AwaFlrTUJjamZmS0V5ZFBoUklIb1RaNmxHRFRPTnJjdTAzLWt3bkFPY29iTkRpTFVHQTVkS25MQlE0SWt6cGFSR05hcE11STA?oc=5",
-   "source": "KBS 뉴스",
-   "time": "12/31 06:19",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "연준, 내년 추가 금리 인상 공감대...‘빅스텝’ 언급도",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rOUNlM1pEakt3Z1pyb2xpSnFoY2dfdUF6d185enJoN0pOeFNLelc0MGQ4dUJuSVo5dVBOb3JlM3FRM3RreVljTlMzRTNnb3VCOHfSAVNBVV95cUxPU2R1bFVVZkhNek5xVTVzMi1NaFhWMDZhbzNkRUxtdExYNTZyRy1sRU1aZkE1ZkUwWUZnTlhpUnRaUm5rUzVTaVloSk0yMzlJTU9UYw?oc=5",
-   "source": "서울경제",
-   "time": "12/31 06:13",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "[속보] 美연준 매파 본색에 뉴욕증시 사흘 연속 하락",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOU1UbzNGNWl1d2tsSjJpMDdzcFpGdEF6bDExS0pLMjdXeExkbnF1dE41T0Q3a2I1SHU0VnFHMWt0SmlpWm1BcnNtQjRUS2xsS1RsbHJ4MElqWk1WYXVoYWhKdjBUTFF6RnhDWkotQ0dGWmFhZDViZTJmcm8xM0pESA?oc=5",
-   "source": "이데일리",
-   "time": "12/31 06:10",
-   "dir": "up",
-   "strength": 2
-  },
-  {
-   "title": "美 연준, 12월 금리 인상 전원 찬성…“추가 인상 필요”",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOT1hEdWV4MzVua1FDUk5fNDBfLWVZSUF3LVZnVTBoN1RIY1I5bmxtRzduMTJaRnNYZ2hlTlBnY3RMdnNjVktNM2Nna09RVEp2X2ZIb2h1VmwyUmtrR1BoZWpGOTRZLWtGdkg2cnhPdzZLcFJPOVgtNUVMQkdDTGJPeQ?oc=5",
-   "source": "이데일리",
-   "time": "12/31 05:59",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "월가 전망 “연준 금리 인상은 1분기에 끝 … 내년 증시 더 오른다” [2027 대예측]",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBKQ3FiSzc1djV4U3ItX3ZOS2pBVS1oeDM3eUdkZU1BU1RSQzI0TDk4UTBxZkIzOWxLY0gxVGNNQmJMLXI2WllGTjB3Zi1mR3V4U1AxQg?oc=5",
-   "source": "매일경제",
-   "time": "12/31 04:30",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "[속보] 연준, 12월 금리 인상 만장일치…내년 추가 인상 시사｜Global Money Club",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85OU1lY0QtOUhjU25RUWRwZXp0TngzRmRvYVVuZU5HRFBwdWwyWHhaM21JOVhwN1BneFUtaDNTUkxHdklaRVdzMVEtNTgzaHRfOHg2UW13Y0lIaUU?oc=5",
-   "source": "중앙일보",
-   "time": "12/31 04:19",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "원/달러 환율, 달러 강세에 1,333원…미국 FOMC 의사록 주목",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1FNlM5dE1mTDJienZRNE9yTE94M0V5OWJ0azczbmdFU3ZaalJtZkhVYVh2dmlydXhkeFRodmMtYWllM2lISFNYQzRSSWR4bzlJb0FTWVI3VDBKZDA?oc=5",
-   "source": "연합뉴스",
-   "time": "12/30 16:13",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "마크 잔디 \"연준의 금리 인상 가속은 실책…경기 침체 위험 높여\"",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EaHhMaFFaQXVZUXAyYXVma2YzSWpfYkhZVTVnT2Q5ZC1YNy12bnhKT0ktR21kY1lneFFkXzFIVjlWWnc1RThfbGNvcXdkdnc0eTFPX2tZT2g0WDZ4YWliSGhQNjRDcm5SYUNpSloxdWPSAXRBVV95cUxPcURCTVRFQURVNzR6aUdUOWpmNERjXy1tQ1BFVEJqS1dXWFYzZFNwNVgzM3lkOTg5elM4RkpNSTU1WmRFZ0Uwc3NuQzBOMWp5M200MmZpYTBDeWktOTNFY3FqTFRzQ2p6bm9lQk1aRXdLU3dOTQ?oc=5",
-   "source": "연합인포맥스",
-   "time": "12/30 10:20",
-   "dir": "up",
+   "title": "환율 하락에 8월 수출물가 3.7%↓…3년 8개월 만에 최대폭",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDdHdhNUVKenhkcmEtOE02VEpwYmtmdWg3TFBkZDkyYVgtVGdGSUFLb3NKR1hOZzRNdGN3d25lbmFOZVdYWE1SZ3dxQVYxaWFZaVE?oc=5",
+   "source": "매일경제 마켓",
+   "time": "12/31 11:56",
+   "dir": "down",
    "strength": 1
   }
  ]
