@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 11:18",
+ "updated": "2026-12-31 13:11",
  "summary": {
   "up": 10,
   "down": 0,
@@ -15,6 +15,14 @@
  },
  "items": [
   {
+   "title": "연준, AI·물가 고려 새해에도 미국 기준금리 인상 시사...'빅스텝' 언급도 나와",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5naTUzcmdjNE9BdUtBUENFSmRnTmpGdlRQVmhtR1M2eGpOX05fdktTcmVBMHV3aEFiYWQyc1UwRnk4WHhONkJTa0VidmFBTlUzU0pocjI1eHVMMTE3MXc?oc=5",
+   "source": "YTN",
+   "time": "12/31 12:13",
+   "dir": "up",
+   "strength": 1
+  },
+  {
    "title": "'빅스텝 만지작' 연준 추가 금리 인상 우려에 사흘째 하락 [뉴욕마감]",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE4tLVE2c2htREVYbW9kR0RZWW1YeVRWMGc2UjR1OExKWXZvVGxaQ1QtWTEyZkRQUXh1QUhHbjIzaHJFY091N29RS0FBcmtJU2E3NGkwT0pWSHdQZnJDOXF3?oc=5",
    "source": "MTN 머니투데이방송",
@@ -27,6 +35,14 @@
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1TTzZ2VFpkZnQ2Y1AwaFlrTUJjamZmS0V5ZFBoUklIb1RaNmxHRFRPTnJjdTAzLWt3bkFPY29iTkRpTFVHQTVkS25MQlE0SWt6cGFSR05hcE11STA?oc=5",
    "source": "KBS 뉴스",
    "time": "12/31 06:19",
+   "dir": "up",
+   "strength": 1
+  },
+  {
+   "title": "연준, 내년 추가 금리 인상 공감대...‘빅스텝’ 언급도",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1rOUNlM1pEakt3Z1pyb2xpSnFoY2dfdUF6d185enJoN0pOeFNLelc0MGQ4dUJuSVo5dVBOb3JlM3FRM3RreVljTlMzRTNnb3VCOHfSAVNBVV95cUxPU2R1bFVVZkhNek5xVTVzMi1NaFhWMDZhbzNkRUxtdExYNTZyRy1sRU1aZkE1ZkUwWUZnTlhpUnRaUm5rUzVTaVloSk0yMzlJTU9UYw?oc=5",
+   "source": "서울경제",
+   "time": "12/31 06:13",
    "dir": "up",
    "strength": 1
   },
@@ -75,22 +91,6 @@
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9EaHhMaFFaQXVZUXAyYXVma2YzSWpfYkhZVTVnT2Q5ZC1YNy12bnhKT0ktR21kY1lneFFkXzFIVjlWWnc1RThfbGNvcXdkdnc0eTFPX2tZT2g0WDZ4YWliSGhQNjRDcm5SYUNpSloxdWPSAXRBVV95cUxPcURCTVRFQURVNzR6aUdUOWpmNERjXy1tQ1BFVEJqS1dXWFYzZFNwNVgzM3lkOTg5elM4RkpNSTU1WmRFZ0Uwc3NuQzBOMWp5M200MmZpYTBDeWktOTNFY3FqTFRzQ2p6bm9lQk1aRXdLU3dOTQ?oc=5",
    "source": "연합인포맥스",
    "time": "12/30 10:20",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "221조 퍼부었는데…쿠바 공습에 달러 강세, 엔달러 163엔 눈앞",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE42UmNGNm94OE5aU0x1THJpX0txb3FpXzRtcFpjMFpya1gxMWFqd0tJaG9XTnl6Vm93b05mMDNmS3o1ZFVsLWNNLUdQLTZ0WHNOSE5RaTdFbmx6OVV1Zy15UTRJTHJ6dGx20gFuQVVfeXFMUGJLUFFqTGV0emI1cEpZcG0xclhXcUV6c3Y2Zi1kNmVWNV9SYTFZNjlJYnFKU3BEcHZub3VfOFJ3eFdacThNSlNjRkxtWHNORzNZNVhrUFBSSFNKaXk4dzdwVDRSMlJQQVgzMW12TFE?oc=5",
-   "source": "머니투데이",
-   "time": "12/29 16:44",
-   "dir": "up",
-   "strength": 1
-  },
-  {
-   "title": "골드만 \"연준, 예상보다 덜 매파적…내년 금리인상 1회\"",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yWWRPejJSenNobjN5VVJJREJtdnhxWjQ5cWdlYlF4WDRVa20yS0ZSQjVhd09NZk10SnNCR3ZNMzRsUk5qSk1SS1JETG9VUUxoN2wwVG9HbXpPUFRiWjIxX3dhb0M2VWp4eVpwdFN6MGE?oc=5",
-   "source": "연합인포맥스",
-   "time": "12/29 09:49",
    "dir": "up",
    "strength": 1
   }
